@@ -74,7 +74,7 @@
         <lemma xml:id="bernstein-1918-lemma-preliminary">
             <statement>
                 <p>
-                    Si <m>f(x)</m> est une fonction continue sur <m>0\,1</m>, analytique<!-- Original: footnote *), page 2 --><fn xml:id="bernstein-1918-fn-quasi">On a évidemment une proposition analogue (mutatis mutandis) pour les fonctions quasi-analytiques.</fn> sur une partie <m>\left(\frac{1}{2} - c, \frac{1}{2} + c\right)</m> de ce segment, les polynomes interpolateurs <m>P_{n_k}(x)</m> correspondant à <m>(n_k+1)</m> nœuds équidistants, fournissent dans un intervalle fixe assez petit <m>\left(\frac{1}{2} - \delta, \frac{1}{2} + \delta\right)</m> une approximation égale à <m>\varrho^{n_k}</m>, où <m>\varrho \lt 1</m>.
+                    Si <m>f(x)</m> est une fonction continue sur <m>0\,1</m>, analytique<!-- Original: footnote *), page 2 --><fn xml:id="bernstein-1918-fn-quasi">On a évidemment une proposition analogue (mutatis mutandis) pour les fonctions quasi-analytiques.</fn> sur une partie <m>\left(\frac{1}{2} - c, \frac{1}{2} + c\right)</m> de ce segment, les polynomes interpolateurs <m>P_{n_k}(x)</m> correspondant à <m>(n_k+1)</m> nœuds équidistants, fournissent dans un intervalle fixe asses<!-- Misprint for "assez", kept as printed: the last letter has the shape of the s before it. --> petit <m>\left(\frac{1}{2} - \delta, \frac{1}{2} + \delta\right)</m> une approximation égale à <m>\varrho^{n_k}</m>, où <m>\varrho \lt 1</m>.
                 </p>
             </statement>
         </lemma>
@@ -260,7 +260,7 @@
         </p>
 
         <p>
-            Pour la démonstration on pourra consulter<!-- Original: footnote *), page 6 --><fn xml:id="bernstein-1918-fn-jackson">Voir aussi D. Jackson, <q>On the accuracy of trigonometric interpolation</q>. <pubtitle>Transactions of the American Mathematical Society</pubtitle> 1913.</fn> les pages 54<ndash/>56 de mon Mémoire <q>Sur l'ordre de meilleure approximation etc.</q> (Publié par l'Académie de Belgique, t. 4, 1912).
+            Pour la démonstration on pourra consulter<!-- Original: footnote *), page 6 --><fn xml:id="bernstein-1918-fn-jackson">Voir aussi D. Jackson, <q>On the accuracy of trigonometric interpolation</q>. <pubtitle>Transactions of the American Mathematical Society</pubtitle> 1913.</fn> les pages 54<ndash/>56<!-- XREF: outside this book (pages 54–56 of Bernstein, "Sur l'ordre de la meilleure approximation des fonctions continues", Mém. Acad. Belgique t. 4, 1912) --> de mon Mémoire <q>Sur l'ordre de meilleure approximation etc.</q> (Publié par l'Académie de Belgique, t. 4, 1912).
         </p>
 
         <p>
@@ -433,7 +433,7 @@
             <md>
                 <mrow xml:id="bernstein-1918-eq-5" number="yes">|I - I_{n+1}| \lt \frac{1}{2(3+2\sqrt{2})^{2n+1}}.</mrow>
             </md>
-            L'évaluation bien connue de l'erreur d'après M. A. Markoff<!-- Original: footnote *), page 10 --><fn xml:id="bernstein-1918-fn-markoff">Voir, p. ex. <pubtitle>Encyklop. der math. Wissenschaften</pubtitle> II A 2, p. 125.</fn> donnerait
+            L'évaluation bien connue de l'erreur d'après M. A. Markoff<!-- Original: footnote *), page 10 --><fn xml:id="bernstein-1918-fn-markoff">Voir, p. ex. <pubtitle>Encyklop. der math. Wissenschaften</pubtitle> II A 2, p. 125.<!-- XREF: outside this book (Encyklopädie der mathematischen Wissenschaften II A 2, p. 125) --></fn> donnerait
             <md>
                 <mrow>I - I_{n+1} = \frac{2^{2n+3}}{(2n+3)!}\left\{\frac{1 \cdot 2 \cdots (n+1)}{(n+2)\cdots(2n+2)}\right\}^2 [\log(3-x)]^{(2n+2)},</mrow>
             </md>
@@ -502,8 +502,8 @@
             <md>
                 <mrow>\int_{-1}^{+1} \frac{dx}{3-x} = \int_0^1 \frac{dx}{1+x} = \log 2,</mrow>
             </md>
-            <!-- The first "3" of the bound is broken in the print and looks like a 5; read 3, as in the second fraction. -->
-            on commet une erreur inférieure à <m>\frac{4}{8[3+2\sqrt{2}]^9} = \frac{1}{2(3+2\sqrt{2})^9} \lt \frac{1}{10^7}</m>.
+            <!-- Misprint kept as printed: the first denominator prints "5" (flat top bar, like the 5 in "n = 1, 2, ..., 9" above), where the equality and E_n = 1/(8(3+2√2)^n) need 3, as in the second fraction. -->
+            on commet une erreur inférieure à <m>\frac{4}{8[5+2\sqrt{2}]^9} = \frac{1}{2(3+2\sqrt{2})^9} \lt \frac{1}{10^7}</m>.
         </p>
 
         <p>

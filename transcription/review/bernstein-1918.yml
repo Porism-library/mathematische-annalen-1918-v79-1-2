@@ -1,0 +1,66 @@
+entry: bernstein-1918
+decisions:
+  - pdf_page: 5
+    where: "byline beneath the title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "a chapter's author element holds a name only, with no place for a location; 'à Charkow' stays in the comment giving the byline as printed. new rule: byline handling added to conventions.md (PDF 5)"
+  - pdf_page: 6
+    where: "§ 2, lemma statement, 'asses petit'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "at 300 dpi the last letter has the same shape as the s before it, as the OCR also reads it; the misprint 'asses' is now kept as printed, with a comment"
+  - pdf_page: 7
+    where: "§ 2, last display of the lemma's proof, exponents of ϱ', ϱ_1, ϱ"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "zoomed, the k of all three exponents sits below the n, a subscript as in n_k elsewhere, unlike the flat 'nk' over 2 in the earlier display; n_k is right"
+  - pdf_page: 7
+    where: "every \\geqq in the entry (e.g. h/2n_k ≧ c')"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "the sign has two bars (zoomed), and the conventions' first glyph rule names geqq for the barred form"
+  - pdf_page: 10
+    where: "§ 4, 'les pages 54–56 de mon Mémoire'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "added an XREF 'outside this book' comment after the printed words, matching the entry's other references to places in cited works; no xref, since the target is not in the book. new rule: external references (conventions.md, PDF 10, 14)"
+  - pdf_page: 11
+    where: "§ 5, 'les notations du numéro précédent'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "a reference in words with no printed label to link; the printed words stay as they are (recorded in conventions.md, References)"
+  - pdf_page: 14
+    where: "footnote to A. Markoff, Encyklop. II A 2, p. 125"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "added an XREF 'outside this book' comment inside the footnote; the target lies outside the book, so no xref"
+  - pdf_page: 15
+    where: "display (6), every \\sim in the entry"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page prints a single wavy line, meaning 'asymptotic to', so \\sim is right. new rule: ∼ written \\sim (conventions.md, PDF 15)"
+  - pdf_page: 16
+    where: "§ 8, the bound after 'on commet une erreur inférieure à'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "zoomed, the first base digit has the flat top bar of a 5, unlike the round 3 of the second fraction. It is a misprint (the equality and E_n need 3) and is now kept as printed, 8[5+2√2]^9, with a comment giving the needed 3"
+summary: "Nine findings settled on the scan. Fixed: two quiet corrections of misprints are now kept as printed ('asses', the 5 in the Cotes bound), and two XREF comments for references to works outside the book were added. Rejected: five findings that were already right, settled by the conventions, or not expressible in PreTeXt. Three new rules (∼, bylines, external references) were added to conventions.md."
