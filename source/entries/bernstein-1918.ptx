@@ -496,7 +496,7 @@
             Tant que <m>n</m> n'est pas très grand, on a <m>A_i \gt 0</m>, et par conséquent, <m>\sum |A_i| = 1</m>. Dans ce cas, la formule de Cotes qui est d'un emploi facile n'est pas à dédaigner, car on a alors (<m>n = 1, 2, 3, 4, 5, 6, 7, 9</m>)
             <!-- Original: (8^(bis)) -->
             <md>
-                <mrow xml:id="bernstein-1918-eq-8bis">|C - C_{n+1}| \lt 2E_n f(x). \tag{8^{(\text{bis})}}</mrow>
+                <mrow xml:id="bernstein-1918-eq-8bis">|C - C_{n+1}| \lt 2E_n f(x). \tag{$8^{(\text{bis})}$}</mrow>
             </md>
             Ainsi, en faisant <m>n = 9</m> pour calculer l'intégrale
             <md>
