@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Mathematische Annalen, Leipzig, B. G. Teubner, 1918. -->
+<!-- Catalog record: books/mathematische-annalen-1918-v79-1-2.yml.  Scan: internet-archive sim_mathematische-annalen_1918_79_1-2. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-mathematische-annalen-1918-v79-1-2">
+        <title>Mathematische Annalen</title>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+
+        </frontmatter>
+
+        <!-- Original: Quelques remarques sur l'interpolation, printed pages 1-12 -->
+        <xi:include href="entries/bernstein-1918.ptx"/>
+        <!-- Original: Über zwei neue projektive natürliche Geometrien, printed pages 13-39 -->
+        <xi:include href="entries/berliner-1918.ptx"/>
+        <!-- Original: Über wohlgeordnete Mengen, printed pages 40-55 -->
+        <xi:include href="entries/dingler-1918.ptx"/>
+        <!-- Original: Zur Theorie der primären Punktmoduln, printed pages 56-75 -->
+        <xi:include href="entries/schmeidler-1918.ptx"/>
+        <!-- Original: Die Reduktions- und Reziprozitätstheoreme bei den Riemannschen Transzendenten, printed pages 76-135 -->
+        <xi:include href="entries/konig-1918.ptx"/>
+        <!-- Original: Zur Theorie der allgemeinen Dirichletschen Reihen, printed pages 136-156 -->
+        <xi:include href="entries/bohr-1918.ptx"/>
+        <!-- Original: Dimension und äußeres Maß, printed pages 157-179 -->
+        <xi:include href="entries/hausdorff-1918.ptx"/>
+        <!-- Original: Über die Graßmannschen Doppelverhältnisse von vier geraden Linien im Raum, printed pages 180-197 -->
+        <xi:include href="entries/mohrmann-1918.ptx"/>
+        <!-- Original: Die Symmetrieachsen des Nullraums und seines linearen Strahlenkomplexes, printed pages 198-200 -->
+        <xi:include href="entries/reye-1918.ptx"/>
+        <!-- Original: Eine ganze Funktion, für die jede komplexe Zahl Konvergenzwert ist, printed pages 201-208 -->
+        <xi:include href="entries/gross-1918.ptx"/>
+
+    </book>
+</pretext>
