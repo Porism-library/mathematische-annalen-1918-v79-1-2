@@ -15,3 +15,12 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **𝔐 / 𝔑, σ / τ, breve (König)**: Fraktur M (two arches with a closing stroke) and Fraktur N (one arch); paired with σ (round, with a flat top stroke) and τ; a breve over a letter marks the complementary class. Write: `\mathfrak{M}, \mathfrak{N}, \sigma, \tau, \breve{\mathfrak{M}}`. (see PDF 91)
 - **𝔘 / U, 𝔙 / V (Hausdorff)**: Fraktur 𝔘 (two open strokes, like 'll') is the system of sets, italic U a member; Fraktur 𝔙 (closed, B-like loops) is a second system, italic V its members. Not 𝔄 or 𝔅: the text names 'jede Menge U' and 'jede Menge V'. Write: `\mathfrak{U}, U, \mathfrak{V}, V`. (see PDF 163)
 - **ϱ / ε, 𝔖 (Hausdorff)**: Hausdorff's small positive number is the open-tailed rho ϱ, not ε; 𝔖 (Fraktur S) is the sum of a sequence of sets. Write: `\varrho, \mathfrak{S}`. (see PDF 163)
+- **∼ (asymptotic)**: a single wavy line on the axis between two expressions ("is asymptotic to") is `\sim`; not `\approx` (two waves) or `\simeq`. Write: `\sim`. (see PDF 15)
+
+## Front matter of an entry
+
+- **Byline**: the printed byline "Par / Von NAME à / in PLACE" goes into `<author>` as the name alone (a chapter's `author` holds a name, with no institution or location), and the whole printed byline is kept in an XML comment just above it: `<!-- Byline as printed: "Par Serge Bernstein à Charkow." -->`. (see PDF 5)
+
+## References
+
+- **Places in works outside this book** (a page, section or formula of a cited memoir): keep the printed words and add after them `<!-- XREF: outside this book (what and where) -->`; no `xref`. A reference in words to another part of the same entry with no printed label ("du numéro précédent") stays as plain words. (see PDF 10, 14)
