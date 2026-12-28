@@ -1,8 +1,328 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<chapter xml:id="gross-1918" xmlns:xi="http://www.w3.org/2001/XInclude">
+<chapter xml:id="gross-1918" xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Eine ganze Funktion, für die jede komplexe Zahl Konvergenzwert ist</title>
+    <!-- Byline as printed: "Von Wilhelm Gross in Wien." -->
     <author>Wilhelm Gross</author>
-    <p>
-        Not yet transcribed (printed pages 201-208).
-    </p>
+
+    <!-- page 201 (PDF 205) -->
+    <!-- Original: 1. -->
+    <section xml:id="gross-1918-art-1">
+        <title/>
+
+        <p>
+            Wir bezeichnen eine Zahl <m>\alpha</m> als <em>Konvergenzwert</em> einer ganzen Funktion <m>f(z)</m>, wenn es einen ins Unendliche gehenden Weg gibt,<!-- The page prints a doubled comma here ("gibt,,"); the second is read as a speck. --> so daß auf ihm <m>\lim_{z=\infty} f(z) = \alpha</m>. So ist der Wert unendlich, da er von der Funktion <m>f(z)</m> nicht angenommen wird, stets Konvergenzwert.<!-- Original: footnote *), page 201 --><fn xml:id="gross-1918-fn-iversen-diss">F. Iversen, <pubtitle>Recherches sur les fonctions inverses des fonctions meromorphes</pubtitle>. Diss. Helsingfors 1914, S. 23.<!-- XREF: outside this book (Iversen, Recherches sur les fonctions inverses des fonctions méromorphes, Diss. Helsingfors 1914, p. 23) --></fn><!-- Original: footnote **), page 201 --><fn xml:id="gross-1918-fn-gross-monatsh">Wilh. Groß, <articletitle>Über die Singularitäten analytischer Funktionen</articletitle>, <pubtitle>Monatsh. f. Math. u. Physik</pubtitle> 1918.</fn> <m>e^z</m> besitzt Null und Unendlich und nur diese als Konvergenzwerte. Sire<!-- Original: footnote ***), page 201 --><fn xml:id="gross-1918-fn-sire">P. Sire, <articletitle>Sur la puissance de l'ensemble de points singuliers transcendants des fonctions inverses des fonctions entières</articletitle>. <pubtitle>Bull. de la soc. math. de France</pubtitle>, XLI, 1913, S. 148.</fn> hat nun nachgewiesen, daß die Konvergenzwerte einer ganzen Funktion die Mächtigkeit des Kontinuums besitzen können und Iversen<!-- Original: footnote †), page 201 --><fn xml:id="gross-1918-fn-iversen-1915">F. Iversen, <articletitle>Sur une fonction entière, dont la fonction inverse présente un ensemble des singularités transcendantes de la puissance du continu</articletitle>. <pubtitle>Öfversigt af Finska Vet. Soc. Förhandlingar</pubtitle> LVIII. Afd. A. nº 3, 1915.<!-- "nº": the page prints n with a raised small o (numéro); written with the ordinal indicator U+00BA, not a degree sign. --></fn> hat sodann mit Hilfe der Funktion <m>\int_0^z e^{-z^2}\,dz</m> ein einfacheres Beispiel einer derartigen Funktion hergestellt. Bei diesen Beispielen läßt sich über die Natur der Menge der <em>nachgewiesenen</em> Konvergenzwerte nicht allzuviel aussagen, bzw. diese Menge ist eine perfekte nirgendsdichte Menge, die wohl das lineare Maß Null zu besitzen scheint.
+        </p>
+
+        <p>
+            Im folgenden wird das Beispiel <em>einer ganzen Funktion</em> gegeben, <em>für die jeder komplexe Wert Konvergenzwert ist</em> und es wird sich hierbei obendrein ergeben, daß <em>es topologisch verschiedene ins Unendliche führende Wege von der Mächtigkeit des Kontinuums gibt, auf denen die Funktion für <m>z \to \infty</m> gegen ein und denselben beliebig gewählten Wert strebt.</em> In Hinblick<!-- page 202 (PDF 206) --> auf dieses Ergebnis sind die Sätze, die ich an anderer Stelle<!-- Original: footnote *), page 202 --><fn xml:id="gross-1918-fn-aao">A. a. O.<!-- "A. a. O." (am angeführten Orte) points to the paper of footnote **) on page 201: Groß, Über die Singularitäten analytischer Funktionen, Monatsh. f. Math. u. Physik 1918. --></fn> über die Konvergenzwerte im endlichen meromorpher Funktionen aufgestellt habe, zu beachten.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="gross-1918-art-2">
+        <title/>
+
+        <p>
+            Ich gehe von folgender Funktion aus:
+            <md>
+                <mrow xml:id="gross-1918-eq-1" number="yes">\varphi_0(z) = \frac{1}{2}\left[\frac{2}{\sqrt{\pi}} \int_0^z e^{-z^2}\,dz - e^{-z^2} + 1\right].</mrow>
+            </md>
+            Von den Eigenschaften dieser ganzen Funktion kommen für unsere Zwecke folgende in Betracht:
+            <dl width="narrow">
+                <li xml:id="gross-1918-E1">
+                    <title>E. 1)</title>
+                    <p>
+                        <m>\varphi_0(z)</m> besitzt für <m>z = 0</m> eine Nullstelle.
+                    </p>
+                </li>
+                <li xml:id="gross-1918-E2">
+                    <title>E. 2)</title>
+                    <p>
+                        Bezeichne ich <m>z</m> mit <m>re^{i\psi}</m>, so geht <m>\varphi_0(z)</m> in jedem Winkelraum <m>-\frac{\pi}{4} + \varepsilon \leqq \psi \leqq +\frac{\pi}{4} - \varepsilon</m>, <m>\left(0 \lt \varepsilon \lt \frac{\pi}{4}\right)</m> für <m>z \to \infty</m> gleichmäßig gegen eins, während es im Winkel <m>\frac{3\pi}{4} + \varepsilon \leqq \psi \leqq \frac{5\pi}{4} - \varepsilon</m>, <m>\left(0 \lt \varepsilon \lt \frac{\pi}{4}\right)</m> für <m>z \to \infty</m> gleichmäßig gegen Null strebt.
+                    </p>
+                </li>
+                <li xml:id="gross-1918-E3">
+                    <title>E. 3)</title>
+                    <p>
+                        <m>\varphi_0(z)</m> geht auf der reellen positiven Achse durch lauter reelle positive Werte monoton wachsend von Null nach eins.
+                    </p>
+                </li>
+                <li xml:id="gross-1918-E4">
+                    <title>E. 4)</title>
+                    <p>
+                        Auf der negativen reellen Achse nimmt <m>\varphi_0(z)</m> lauter reelle (negative) Werte an, deren absoluter Betrag kleiner als <m>\frac{1}{2}</m> ist. Am leichtesten sieht man dies ein, wenn man bedenkt, daß <m>\frac{2}{\sqrt{\pi}} \int_0^z e^{-z^2}\,dz</m> und <m>e^{-z^2} - 1</m> monoton abnehmend von Null gegen <m>-1</m> gehen (und daß hierbei <m>\frac{2}{\sqrt{\pi}} \int_0^z e^{-z^2}\,dz \lt e^{-z^2} - 1</m>).
+                    </p>
+                </li>
+            </dl>
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="gross-1918-art-3">
+        <title/>
+
+        <p>
+            Infolge der Eigenschaften <xref ref="gross-1918-E2" text="custom">E. 2</xref>, <xref ref="gross-1918-E3" text="custom">3</xref> können wir einen Winkelraum <m>\Gamma_0^0 : |\psi - \pi| \leqq \frac{\pi}{2^{l_0}}</m> <m>(l_0 \geqq 3)</m> bestimmen, so daß in <m>\Gamma_0^0</m>
+            <md>
+                <mrow xml:id="gross-1918-eq-2" number="yes">|\varphi_0(z)| \lt \mu \lt 1.</mrow>
+            </md>
+            In dem zentrisch-symmetrischen Winkelraum <m>\Gamma_1^0 : |\psi| \leqq \frac{\pi}{2^{l_0}}</m> gilt infolge <xref ref="gross-1918-E2" text="custom">E. 2</xref>
+            <md>
+                <mrow xml:id="gross-1918-eq-3" number="yes">|\varphi_0(z)| \lt M,</mrow>
+            </md>
+            wobei <m>M</m> eine endliche Größe bedeutet. Infolge <xref ref="gross-1918-E2" text="custom">E. 2</xref>, <xref ref="gross-1918-E4" text="custom">4</xref> läßt sich eine Folge von ganzen Zahlen <m>l_0 \leqq l_1 \leqq l_2 \lt l_3 \leqq \cdots</m><!-- The sign between l_2 and l_3 is printed without bars (zoomed at 1000 dpi), the others with two. --> bestimmen, so daß in dem Winkelraum <m>\Gamma_1^{(h)} : |\psi| \leqq \frac{\pi}{2^{l_h}}</m> die Ungleichung gilt
+            <md>
+                <mrow xml:id="gross-1918-eq-4" number="yes">|\varphi_0(z)| \lt M^{\frac{1}{h+1}},</mrow>
+            </md>
+            und
+            <!-- page 203 (PDF 207) -->
+            <md>
+                <mrow xml:id="gross-1918-eq-5" number="yes">|\Psi_0| \lt \frac{\pi}{4} \frac{1}{h+1}, \quad \text{wobei} \quad \varphi_0(z) = R_0 e^{i\Psi_0},</mrow>
+            </md>
+            während in dem zentrisymmetrischen Winkelraum <m>\Gamma_0^{(h)} : |\psi - \pi| \leqq \frac{\pi}{2^{l_h}}</m> selbstverständlich die Ungleichung <xref ref="gross-1918-eq-2"/> gilt.
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="gross-1918-art-4">
+        <title/>
+
+        <p>
+            Wir bezeichnen jetzt in der <m>z</m>-Ebene den Winkelraum <m>\Gamma_0^0</m> mit <m>G_0</m>, den Winkelraum <m>\Gamma_1^0</m> mit <m>G_1</m>. Durch die Transformation <m>\zeta = iz^{2^{l_0}}</m> entspricht dem Winkelraum <m>\Gamma_0^{(1)}</m>, bzw. <m>\Gamma_1^{(1)}</m> der <m>\zeta</m>-Ebene in der <m>z</m>-Ebene sowohl in <m>G_0</m> als auch in <m>G_1</m> je ein Winkelraum; für diese Winkelräume führen wir entsprechend die Bezeichnung <m>G_{00}</m>, <m>G_{01}</m>, <m>G_{10}</m>, <m>G_{11}</m> ein. In diesen Winkelräumen liegt bei der Transformation <m>\zeta = iz^{2^{l_0+l_1}}</m> je ein Bild von den Winkelräumen <m>\Gamma_0^{(2)}</m>, <m>\Gamma_1^{(2)}</m> der <m>\zeta</m>-Ebene; diese Bilder bezeichnen wir mit <m>G_{000}</m>, <m>G_{001}</m>, <m>G_{010}</m>, <m>G_{011}</m>, <m>G_{100}</m>, <m>G_{101}</m>, <m>G_{110}</m>, <m>G_{111}</m>. Entsprechend fahren wir fort. In dem Winkelraum <m>G_{i_0 i_1 \cdots i_h}</m> liegt bei der Transformation <m>\zeta = iz^{2^{l_0+l_1+\cdots+l_h}}</m> je ein Bild des Winkels <m>\Gamma_0^{(h+1)}</m> der <m>\zeta</m>-Ebene, das wir mit <m>G_{i_0 i_1 \cdots i_h 0}</m> bezeichnen, und des Winkels <m>\Gamma_1^{(h+1)}</m>, das wir mit <m>G_{i_0 i_1 \cdots i_h 1}</m> benennen; bei dieser Transformation wird nämlich <m>G_{i_0 i_1 \cdots i_h}</m> von dem Bilde der <m>\zeta</m>-Ebene gerade einmal überdeckt, wobei den Randstrahlen die eine Hälfte der imaginären Achse entspricht.<!-- Original: footnote *), page 203 --><fn xml:id="gross-1918-fn-sukzessive">Man sieht dies vielleicht am einfachsten, wenn man die Transformation sukzessive ausführt <m>\zeta_1 = iz_1^{2^{l_0}}</m>, <m>\zeta_2 = i\zeta_1^{2^{l_1}}</m>, <m>\cdots</m>, <m>\zeta_h = i\zeta_{h-1}^{2^{l_{h-1}}}</m>, <m>\zeta = i\zeta_h^{2^{l_h}}</m>.<!-- The footnote sets the formulas on a line of their own; a footnote holds no display, so they are inline. The first is printed with a subscript 1 under z ("z_1"), kept as printed. In the third, the "-1" of the exponent sits at the level of the subscript h, read as l_{h-1}. --></fn> Bei diesem Schritte erhalten wir eine Schar <m>\mathfrak{G}_{h+1}</m> von <m>2^{h+2}</m> Winkelräumen, deren jeder mit <m>h + 2</m> Indizes bezeichnet ist; von diesen Winkelräumen sind je zwei in einem der <m>2^{h+1}</m> Winkelräume der Schar <m>\mathfrak{G}_h</m> eingebettet, deren jeder <m>h + 1</m> Indizes besitzt.
+        </p>
+
+        <p>
+            Da die <m>\mathfrak{G}_h</m> im endlichen abgeschlossen sind und die Beziehung besteht
+            <md>
+                <mrow>\mathfrak{G}_0 \gt \mathfrak{G}_1 \gt \mathfrak{G}_2 \gt \cdots,</mrow>
+            </md>
+            so ist der Durchschnitt dieser unendlich vielen Mengen eine (im Endlichen) perfekte, nirgendsdichte Menge von Halbstrahlen, die vom Ursprung ausgehen. Jeder dieser Halbstrahlen ist eindeutig durch eine Belegung der unendlichen Zahlenreihe <m>0, 1, 2, \cdots, n, \cdots</m> mit den Ziffern <m>0</m> und <m>1</m> festgelegt
+            <md>
+                <mrow>S(i_0 i_1 i_2 \cdots i_n \cdots),</mrow>
+            </md>
+            wobei durch die Indizes <m>i_0</m>, <m>i_1</m>, <m>\cdots</m>, <m>i_n</m> gesagt wird, daß dieser Strahl in dem Winkelraum <m>G_{i_0 i_1 i_2 \cdots i_n}</m> von <m>\mathfrak{G}_n</m> liegt.
+        </p>
+
+        <p>
+            Schließlich will ich noch erwähnen, daß bei einer Transformation <m>z = \lambda z'</m>, bei der <m>\lambda</m> eine positive Konstante <m>\neq 0</m><!-- Printed with the old not-equal sign (=|=). --> ist, das System der <m>\mathfrak{G}_0</m>, <m>\mathfrak{G}_1</m>, <m>\cdots</m> und das System der Halbstrahlen <m>S</m> der <m>z'</m>-Ebene in das kongruente System der <m>z</m>-Ebene übergeht. Jeder der Winkelräume von <m>\mathfrak{G}_n</m> und jeder der Strahlen <m>S</m> verschiebt sich nur in sich selbst.
+        </p>
+    </section>
+
+    <!-- page 204 (PDF 208) -->
+    <!-- Original: 5. -->
+    <section xml:id="gross-1918-art-5">
+        <title/>
+
+        <p>
+            <!-- In the exponents l_0 + l_1 + ... + l_{h-1} of this section the "-1" is set small after the subscript h; read as l_{h-1}, as in the footnote on page 203. -->
+            Wir betrachten nun die Funktion <m>\varphi_0\left(iz^{2^{l_0+l_1+\cdots+l_{h-1}}}\right)</m> in <m>G_{i_0 i_1 \cdots i_h}</m>. Ist <m>i_h = 0</m>, so entspricht diesem Winkelraum bei der Transformation <m>\zeta = iz^{2^{l_0+l_1+\cdots+l_{h-1}}}</m> <m>\Gamma_0^{(h)}</m> in der <m>\zeta</m>-Ebene; unsere Funktion bleibt daher dort absolut unter <m>\mu</m>; ist <m>i_h</m> hingegen <m>= 1</m>, so entspricht ihm <m>\Gamma_1^{(h)}</m> in der <m>\zeta</m>-Ebene und infolgedessen bleibt unsere Funktion absolut unter <m>M^{\frac{1}{h+1}}</m>. Es bezeichne <m>\lambda_h</m> eine passend bestimmte positive Konstante, dann setze ich
+            <md>
+                <mrow xml:id="gross-1918-eq-6" number="yes">\varphi_h(z) = \left[\varphi_0\left(i\lambda_h z^{2^{l_0+l_1+\cdots+l_{h-1}}}\right)\right]^{h+1} \qquad (h = 1, 2, \cdots).</mrow>
+            </md>
+            Von dieser ganzen Funktion kommen folgende Eigenschaften für uns in Betracht:
+            <dl width="narrow">
+                <li xml:id="gross-1918-E1s">
+                    <title>E. 1*</title>
+                    <p>
+                        <m>\varphi_h(z)</m> besitzt für <m>z = 0</m> eine Nullstelle.
+                    </p>
+                </li>
+                <li xml:id="gross-1918-E2s">
+                    <title>E. 2*</title>
+                    <p>
+                        In einem Winkelraum von <m>\mathfrak{G}_h</m> mit dem letzten Zeiger Null strebt <m>\varphi_h(z)</m> für <m>z \to \infty</m> gleichmäßig gegen Null und dabei gilt in diesem Winkelraum
+                        <md>
+                            <mrow xml:id="gross-1918-eq-7" number="yes">|\varphi_h(z)| \lt \mu^{h+1}.</mrow>
+                        </md>
+                    </p>
+                </li>
+                <li xml:id="gross-1918-E3s">
+                    <title>E. 3*</title>
+                    <p>
+                        In einem Winkelraum von <m>\mathfrak{G}_h</m> mit dem letzten Zeiger Eins strebt <m>\varphi_h(z)</m> für <m>z \to \infty</m> gleichmäßig gegen Eins. Obendrein gilt in diesem Winkelraum
+                        <md>
+                            <mrow xml:id="gross-1918-eq-8" number="yes">|\varphi_h(z)| \lt M;</mrow>
+                        </md>
+                        und
+                        <md>
+                            <mrow xml:id="gross-1918-eq-9" number="yes">|\Psi_h| \lt \frac{\pi}{4}; \quad \text{wobei} \quad \varphi_h(z) = R_h e^{i\Psi_h}.</mrow>
+                        </md>
+                    </p>
+                </li>
+                <li xml:id="gross-1918-E4s">
+                    <title>E. 4*</title>
+                    <p>
+                        Für <m>|z| \lt 2^h</m> gilt <mdash/> was sich infolge <xref ref="gross-1918-E1s" text="custom">E. 1*</xref>. durch passende Bestimmung von <m>\lambda_h</m> erzielen läßt <mdash/>
+                        <md>
+                            <mrow xml:id="gross-1918-eq-10" number="yes">|\varphi_h(z)| \lt \frac{1}{2^h}.</mrow>
+                        </md>
+                    </p>
+                </li>
+            </dl>
+        </p>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="gross-1918-art-6">
+        <title/>
+
+        <p>
+            Bevor wir aus den <m>\varphi_h(z)</m> die gewünschte Funktion herstellen, müssen wir noch eine Betrachtung einschalten. Es sei
+            <md>
+                <mrow xml:id="gross-1918-eq-11" number="yes">\alpha_0,\ \alpha_1,\ \alpha_2,\ \cdots,\ \alpha_n,\ \cdots</mrow>
+            </md>
+            eine überall dichte, abzählbare Zahlenmenge des Intervalls <m>0 \lt x \lt 1</m>, z. B. deren rationale Zahlen. Ich nehme nun die Zahlenmengen hinzu
+            <md>
+                <mrow xml:id="gross-1918-eq-12" number="yes">-\alpha_0,\ -\alpha_1,\ -\alpha_2,\ \cdots,\ -\alpha_n,\ \cdots</mrow>
+                <mrow xml:id="gross-1918-eq-13" number="yes">\alpha_0 i,\ \alpha_1 i,\ \alpha_2 i,\ \cdots,\ \alpha_n i,\ \cdots,</mrow>
+                <mrow xml:id="gross-1918-eq-14" number="yes">-\alpha_0 i,\ -\alpha_1 i,\ -\alpha_2 i,\ \cdots,\ -\alpha_n i,\ \cdots,</mrow>
+            </md>
+            und ordne diese vier Mengen in eine Reihe
+            <md>
+                <mrow xml:id="gross-1918-eq-15" number="yes">\beta_0,\ \beta_1,\ \beta_2,\ \cdots,\ \beta_n,\ \cdots.</mrow>
+            </md>
+            Ist <m>A + Bi</m> irgendeine endliche komplexe Zahl, so kann ich sie auf unendlich viel Arten als absolut konvergente Teilreihe der <m>\beta</m> darstellen
+            <!-- page 205 (PDF 209) -->
+            <!-- Here and below, the summation index n is printed beside the sigma, at its upper right; written as a subscript (see notes). -->
+            <md>
+                <mrow xml:id="gross-1918-eq-16" number="yes">A + Bi = \sum_{n} \beta_{i_n};</mrow>
+            </md>
+            ist z. B. <m>A \gt 0</m>, <m>B \lt 0</m>, so finde ich unendlich viele Darstellungen <xref ref="gross-1918-eq-16"/>, bei denen die auftretenden <m>\beta</m> nur den Reihen <xref ref="gross-1918-eq-11"/> und <xref ref="gross-1918-eq-14"/> entnommen sind und die daher absolut konvergent sind. Die derartigen verschiedenen Darstellungen für ein und dieselbe Zahl besitzen die Mächtigkeit des Kontinuums.<!-- Original: footnote *), page 205 --><fn xml:id="gross-1918-fn-reelle-zahl">Es ist genug, dies für eine reelle Zahl <m>A \gt 0</m> zu beweisen. Ich wähle <m>\beta_0'</m>, <m>\beta_0''</m> aus <xref ref="gross-1918-eq-11"/>, sodaß <m>\frac{A}{2} \lt \beta_0' \lt \frac{3A}{4}</m>, <m>\frac{3A}{4} \lt \beta_0'' \lt A</m>; die Darstellungen mit <m>\beta_0'</m> sind verschieden von denen mit <m>\beta_0''</m>, wenn ich sorge, daß diese Zahlen an einer späteren Stelle nicht mehr auftreten; dazu brauche ich nur <m>\beta_0'</m>, <m>\beta_0''</m> aus der Menge <xref ref="gross-1918-eq-11"/> zu streichen; anschließend an <m>\beta_0'</m> wähle ich zwei Zahlen aus der geänderten Menge <xref ref="gross-1918-eq-11"/> <m>\beta_1'</m>, <m>\bar{\beta}_1'</m>, so daß <m>\frac{A - \beta_0'}{2} \lt \beta_1' \lt \frac{3(A - \beta_0')}{4}</m>, <m>\frac{3(A - \beta_0')}{4} \lt \bar{\beta}_1' \lt A - \beta_0'</m>; entsprechend bestimme ich aus der geänderten Menge <xref ref="gross-1918-eq-11"/> zwei Zahlen <m>\beta_1''</m>, <m>\bar{\beta}_1''</m>, so daß <m>\frac{A - \beta_0''}{2} \lt \beta_1'' \lt \frac{3(A - \beta_0'')}{4}</m>, <m>\frac{3(A - \beta_0'')}{4} \lt \bar{\beta}_1'' \lt A - \beta_0''</m>. Ich streiche dann <m>\beta_1'</m>, <m>\bar{\beta}_1'</m>, <m>\beta_1''</m>, <m>\bar{\beta}_1''</m> ebenfalls aus der Menge <xref ref="gross-1918-eq-11"/> und bestimme dann aus der so geänderten Menge <xref ref="gross-1918-eq-11"/> in genau derselben Weise zu jeder der vier Zahlen <m>\beta_0' + \beta_1'</m>, <m>\beta_0' + \bar{\beta}_1''</m>, <m>\beta_0' + \beta_1''</m>, <m>\beta_0'' + \beta_1''</m><!-- The four sums are as printed (zoomed at 900 dpi): the second has a bar and two primes, the third and fourth no bar. The sense asks for beta_0' + beta-bar_1', beta_0'' + beta_1'', beta_0'' + beta-bar_1''; kept as printed (see notes). --> zwei Zahlen <m>\beta_2</m>. So gehen wir weiter. Es ist klar, daß jede der so gewonnenen Reihen <m>\beta_0 + \beta_1 + \beta_2 + \cdots</m> absolut konvergent ist und <m>A</m> darstellt, daß je zwei dieser Reihen voneinander verschieden sind und daß diese Reihen infolge der fortwährenden Gabelung die Mächtigkeit des Kontinuums haben.</fn>
+        </p>
+
+        <p>
+            Ebenso können wir aus den <m>\beta</m>, die Zahlen der Menge <xref ref="gross-1918-eq-11"/> entsprechen, unendlich viel verschiedene Reihen von der Mächtigkeit des Kontinuums<!-- Original: footnote **), page 205 --><fn xml:id="gross-1918-fn-beweis">Der Beweis hierfür läßt sich ähnlich gestalten wie vorher.</fn> herstellen, die gegen <m>+\infty</m> gehen.
+        </p>
+    </section>
+
+    <!-- Original: 7. -->
+    <section xml:id="gross-1918-art-7">
+        <title/>
+
+        <p>
+            Ich bilde jetzt die Funktion
+            <md>
+                <mrow xml:id="gross-1918-eq-17" number="yes">\Phi(z) = \sum_0^{\infty} \beta_h \varphi_h(z),</mrow>
+            </md>
+            von der sich leicht zeigen läßt, daß sie eine ganze Funktion ist. Für <m>|z| \lt 2^n</m> haben wir infolge <m>|\beta_h| \lt 1</m>
+            <md>
+                <!-- Kept as printed: the page shows no absolute-value bars round Phi(z) and no closing bar after phi_h(z) (the gaps suggest bars that did not ink); the sense and the next display require |Phi(z)| < sum |phi_h(z)|. -->
+                <mrow>\Phi(z) \lt \sum_0^{\infty} |\varphi_h(z).</mrow>
+            </md>
+            Infolge <xref ref="gross-1918-eq-10"/> gilt
+            <md>
+                <mrow>|\Phi(z)| \lt \sum_0^{n-1} |\varphi_h(z)| + \frac{1}{2^n} + \frac{1}{2^{n+1}} + \frac{1}{2^{n+2}} + \cdots,</mrow>
+            </md>
+            also ist <m>\Phi(z)</m> als gleichmäßig konvergente Reihe analytischer Funktionen für <m>|z| \lt 2^n</m> selbst analytisch und, da <m>n</m> beliebig ist, eine ganze Funktion.
+        </p>
+    </section>
+
+    <!-- page 206 (PDF 210) -->
+    <!-- Original: 8. -->
+    <section xml:id="gross-1918-art-8">
+        <title/>
+
+        <p>
+            Es sei nun <m>\sum_{n} \beta_{i_n}</m> eine absolut konvergente Darstellung der beliebigen Zahl <m>A + iB</m>. Ich teile dann die Funktion <m>\Phi(z)</m> in die Summe zweier ganzer Funktionen
+            <md>
+                <mrow xml:id="gross-1918-eq-18" number="yes">\Phi(z) = \Phi_1(z) + \Phi_2(z),</mrow>
+            </md>
+            wobei
+            <md>
+                <mrow xml:id="gross-1918-eq-19" number="yes">\Phi_1(z) = \sum_{n} \beta_{i_n} \varphi_{i_n}(z); \quad \Phi_2(z) = \sum_{n} \beta_{h_n} \varphi_{h_n}(z).</mrow>
+            </md>
+            Die Indizes <m>i_n</m> in der Summe für <m>\Phi_1(z)</m> sind die gleichen wie in der gewählten Darstellung von <m>A + iB</m>, während die <m>h_n</m> sämtliche anderen Indizes umfassen. Es sei dann <m>j_n = 1</m>, wenn <m>n</m> in der Reihe der <m>i_n</m>, <m>j_n = 0</m>, wenn <m>n</m> in der Reihe der <m>h_n</m> auftritt. Ich betrachte <m>\Phi(z)</m> auf dem Strahle
+            <md>
+                <mrow>S(j_0 j_1 \cdots j_n \cdots).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Nach <xref ref="gross-1918-E3s" text="custom">E. 3*</xref>. konvergiert die Reihe, die <m>\Phi_1(z)</m> darstellt, auf diesem Strahle gleichmäßig; wir haben nämlich
+            <md>
+                <mrow>|\Phi_1(z)| \leqq \sum |\beta_{i_n}| \cdot |\varphi_{i_n}(z)| \leqq M \sum_{n} |\beta_{i_n}|</mrow>
+            </md>
+            und <m>\sum_{n} |\beta_{i_n}|</m> konvergiert. Daraus folgt aber
+            <md>
+                <mrow>\lim_{z=\infty} \Phi_1(z) = A + iB.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Nach <xref ref="gross-1918-E2s" text="custom">E. 2*</xref>. haben wir anderseits
+            <md>
+                <!-- Misprint kept as printed: the third member has phi_{i_n}(z); the sense requires phi_{h_n}(z). -->
+                <mrow>|\Phi_2(z)| \leqq \sum_{n} |\beta_{h_n}| \cdot |\varphi_{h_n}(z)| \leqq \sum |\varphi_{i_n}(z)| \lt \sum_{n} \mu^{h_n+1}</mrow>
+            </md>
+            und da die letzte Reihe wegen <m>\mu \lt 1</m> konvergiert, so konvergiert auch die Reihe für <m>\Phi_2(z)</m> auf unserem Strahle gleichmäßig und wir haben
+            <md>
+                <mrow>\lim_{z=\infty} \Phi_2(z) = 0,</mrow>
+            </md>
+            also auf dem bezeichneten Strahle
+            <md>
+                <mrow>\lim_{z=\infty} \Phi(z) = A + iB,</mrow>
+            </md>
+            d. h. <em>der beliebig gewählte komplexe Wert <m>A + iB</m> ist Konvergenzwert für <m>\Phi(z)</m>.</em>
+        </p>
+    </section>
+
+    <!-- Original: 9.*) (the footnote mark stands after the paragraph number; a title holds no footnote, so it is hung on the first words) -->
+    <section xml:id="gross-1918-art-9">
+        <title/>
+
+        <p>
+            Es sei ferner<!-- Original: footnote *), page 206, marked on the number "9." --><fn xml:id="gross-1918-fn-unendlich">Daß <m>\infty</m> Konvergenzwert für <m>\Phi(z)</m> ist, folgt schon daraus, daß <m>\Phi(z)</m> eine ganze Funktion ist, und es läßt sich aus allgemeinen funktionentheoretischen Sätzen ohne weiteres schließen, daß es für <m>\Phi(z)</m> unendlich viele topologisch verschiedene Wege gibt, auf denen <m>\Phi(z)</m> gegen <m>\infty</m> geht. Die vorstehenden Betrachtungen und entsprechend die Einschränkungen <xref ref="gross-1918-eq-5"/> und <xref ref="gross-1918-eq-9"/> wurden nur gemacht, um nachzuweisen, daß die Menge dieser topologisch verschiedenen Wege die Mächtigkeit des Kontinuums hat.</fn> <m>\sum_{n} \beta_{i_n}</m> eine eigentlich divergente Reihe, deren <m>\beta</m> nur aus der Menge <xref ref="gross-1918-eq-11"/> genommen sind. Zerlege ich dann genau wie oben <m>\Phi(z)</m> in die Summe zweier ganzer Funktionen, indem ich in <xref ref="gross-1918-eq-18"/> die Zeiger <m>i_n</m> mit den Indizes, die in dieser divergenten Reihe auftreten,
+            <!-- page 207 (PDF 211) -->
+            übereinstimmen lasse, so haben wir auf dem entsprechend definierten Strahle <m>S</m> <m>\lim_{z=\infty} \Phi_2(z) = 0</m>. Anderseits geht <m>\sum_{n} \beta_{i_n} |\varphi_{i_n}(z)|</m> für <m>z = \infty</m> auf <m>S</m> gegen <m>+\infty</m> und da nach <xref ref="gross-1918-eq-9"/>
+            <md>
+                <!-- The closing bar after phi_{i_n}(z) is worn to a faint stroke; read as |...|. The footnote mark printed after the comma at the end of this display is attached after the display. -->
+                <mrow>\Re\, \Phi_1(z) \gt \frac{\sqrt{2}}{2} \sum \beta_{i_n} |\varphi_{i_n}(z)|,</mrow>
+            </md>
+            <!-- Original: footnote *), page 207 --><fn xml:id="gross-1918-fn-realteil"><m>\Re\, f(z)</m> bedeutet den reellen Bestandteil von <m>f(z)</m>. Tritt in der Summe <m>\varphi_0(z)</m> auf, so gilt obige Beziehung möglicherweise erst von einem bestimmten <m>z</m> ab.</fn> so <em>strebt</em> <m>\Phi(z)</m> <em>auf <m>S</m> für <m>z \to \infty</m> gegen Unendlich.</em>
+        </p>
+    </section>
+
+    <!-- Original: 10. -->
+    <section xml:id="gross-1918-art-10">
+        <title/>
+
+        <p>
+            Zwei ins Unendliche führende Wege, die von einem Punkte ausgehen und sonst keinen Punkt gemein haben, bezeichnen wir bezüglich der ganzen Funktion <m>f(z)</m> mit Rücksicht auf die Riemannsche Fläche der Umkehrungsfunktion als <em>äquivalent</em>, bzw. <em>als topologisch gleichwertig</em>, wenn <m>f(z)</m> auf ihnen, sowie auf jedem der zwischen ihnen liegenden Wege für <m>z \to \infty</m> gegen denselben Grenzwert strebt, d. h. also wenn <m>f(z)</m> in dem einen der durch die beiden Wege bestimmten Gebiete mit Einschluß der Berandung für <m>z \to \infty</m> gleichmäßig gegen einen endlichen Grenzwert strebt, bzw. gleichmäßig gegen Unendlich geht.
+        </p>
+
+        <p>
+            Es seien nun
+            <md>
+                <mrow>S_1(j_0 j_1 \cdots j_n \cdots) \quad \text{und} \quad S_2(j_0' j_1' \cdots j_n' \cdots)</mrow>
+            </md>
+            die Strahlen, die zwei verschiedenen absolut konvergenten Darstellungen der Zahl <m>A + iB</m> entsprechen. Sei etwa <m>j_n'</m> der erste Index, der von dem entsprechenden Index <m>j_n</m> verschieden ist und zwar sei <m>j_n = 0</m>, <m>j_n' = 1</m>. Ich bilde mir dann zwei neue Strahlen in folgender Art: Es sei <m>m \gt n</m> der erste Index, dem ein <m>\beta_m</m> entspricht, das der Menge <xref ref="gross-1918-eq-11"/> entnommen ist, d. h. eine reelle positive Größe ist, während <m>j_m = 0</m>. Einen derartigen Index muß es geben, weil <m>\sum \alpha_n</m> divergiert, während die dem Strahle <m>S_1</m> entsprechende Reihe der <m>\beta_n</m> konvergiert. Wir setzen jetzt <m>h_0 = j_0</m>, <m>\cdots</m>, <m>h_{m-1} = j_{m-1}</m>, <m>h_m = 1</m>. Weiterhin setzen wir <m>h_k = 1</m>, wenn <m>\beta_k</m> der Menge <xref ref="gross-1918-eq-11"/> angehört, sonst <m>h_k = 0</m>. So bilden wir <m>S_3(h_0 h_1 \cdots h_n \cdots)</m> und entsprechend aus <m>S_2</m> <m>S_4(h_0' h_1' \cdots h_n' \cdots)</m>. Da, wenn wir eine bestimmte Reihenfolge bei der Umkreisung des Nullpunktes mit Zeichen <m>\lt</m> bezeichnen, die Beziehung gilt
+            <md>
+                <!-- First line: the index after the first dots is printed as i_{n-1} (no descender, zoomed at 600 dpi), where the other lines have j_{n-1}; kept as printed. -->
+                <mrow>S_1(j_0 j_1 \cdots i_{n-1}\, 0\, j_{n+1} \cdots j_{m-1}\, 0\, j_{m+1} \cdots)</mrow>
+                <mrow>\lt S_3(j_0 j_1 \cdots j_{n-1}\, 0\, j_{n+1} \cdots j_{m-1}\, 1\, \bar{j}_{m+1} \cdots)</mrow>
+                <mrow>\lt S_2(j_0 j_1 \cdots j_{n-1}\, 1\, j_{n+1}' \cdots j_{p-1}'\, 0\, j_{p+1}' \cdots)</mrow>
+                <mrow>\lt S_4(j_0 j_1 \cdots j_{n-1}\, 1\, j_{n+1}' \cdots j_{p-1}'\, 1\, \bar{j}_{p+1}' \cdots),</mrow>
+            </md>
+            so liegt <m>S_3</m> in dem einen, <m>S_4</m> in dem andern der beiden durch <m>S_1</m> und <m>S_2</m> bestimmten Gebiete. Betrachten wir jetzt die <m>S_3</m> entsprechende Summe
+            <!-- page 208 (PDF 212) -->
+            <m>\sum \beta_{i_n}</m>, in die alle und nur die <m>\beta_{i_n}</m> aufgenommen sind, für die der <m>i_n^{\text{te}}</m> Index in <m>S_3</m> gleich <m>1</m> ist. Da nur endlich viele dieser unendlich vielen <m>\beta_{i_n}</m> den Mengen <xref ref="gross-1918-eq-12"/>, <xref ref="gross-1918-eq-13"/>, <xref ref="gross-1918-eq-14"/> angehören, hingegen alle Elemente der Menge <xref ref="gross-1918-eq-11"/> mit Ausnahme von endlich vielen (höchstens <m>m</m>) in der Summe vorkommen, so ist die Summe divergent und die Schlußweise von <xref ref="gross-1918-art-9" text="custom">9.</xref> zeigt uns, daß <m>\Phi(z)</m> auf <m>S_3</m> und ebenso auf <m>S_4</m> für <m>z \to \infty</m> gegen Unendlich geht. <em>Daher sind <m>S_1</m> und <m>S_2</m> und infolgedessen je zwei der Halbstrahlen, die verschiedenen absolut konvergenten Darstellungen von <m>A + iB</m> entsprechen, topologisch nicht gleichwertig. Solcher Darstellungen gibt es aber eine Menge von der Mächtigkeit des Kontinuums.</em>
+        </p>
+    </section>
+
+    <!-- Original: 11. -->
+    <section xml:id="gross-1918-art-11">
+        <title/>
+
+        <p>
+            Seien sodann <m>\sum_{n} \beta_{i_n}</m> und <m>\sum_{n} \beta_{i_n'}</m> zwei eigentlich divergente Reihen, deren Glieder der Menge <xref ref="gross-1918-eq-11"/> entnommen sind. Es sei nun <m>N</m> der erste Index in beiden Reihen, so daß <m>i_N \neq i_N'</m><!-- Printed with the old not-equal sign (=|=). --> und zwar sei <m>i_N \gt i_N'</m>. Ich bilde dann die endlichen Summen
+            <md>
+                <mrow>\sum_{n}^{N} \beta_{i_n} \quad \text{und} \quad \sum_{n}^{N} \beta_{i_n'}.</mrow>
+            </md>
+            Die diesen vier unendlichen, bzw. endlichen Summen entsprechenden Strahlen <m>S_1</m>, <m>S_2</m>, <m>S_3</m>, <m>S_4</m> stehen wieder in der Beziehung
+            <md>
+                <mrow>S_3 \lt S_1 \lt S_4 \lt S_2 \lt S_3</mrow>
+            </md>
+            d. h. <m>S_1</m>, <m>S_2</m> werden durch <m>S_3</m> und <m>S_4</m> völlig getrennt und da auf <m>S_3</m> <m>\Phi(z)</m> für <m>z \to \infty</m> gegen <m>\sum_{n}^{N} \beta_{i_n}</m>, auf <m>S_4</m> gegen <m>\sum_{n}^{N} \beta_{i_n'}</m> strebt, so sind <m>S_1</m>, <m>S_2</m> topologisch nicht gleichwertig und <em>es gibt daher eine Menge topologisch nicht gleichwertiger Wege von der Mächtigkeit des Kontinuums, auf denen <m>\Phi(z)</m> für <m>z \to \infty</m> gegen Unendlich geht.</em>
+        </p>
+    </section>
 </chapter>
