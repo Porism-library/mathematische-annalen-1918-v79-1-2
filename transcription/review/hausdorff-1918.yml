@@ -1,0 +1,32 @@
+entry: hausdorff-1918
+decisions:
+  - pdf_page: 167
+    where: "Nr. 7, proof of α), last line: \"also ist stets L_{qϱ}(A) ≦ m(A) + ε\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "The \"+ ∈\" stands outside the right edge of the type area. It is lighter than the type and its shapes (a small + and a ∈-shaped epsilon) differ from the article's italic ε. It is a reader's handwritten addition. Dropped, with a comment. The printed \"≦ m(A)\" follows from the line before (the sum exceeds m(A) by arbitrarily little). Judged on the 150 dpi page only: ./scan zoom could not be run in this session."
+  - pdf_page: 172
+    where: "Nr. 9, displays (ζ), (η), (ϑ)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page does print a full stop after each condition, but the file already has \"(x_1 < x_2 < x_3).\", \"(x_1 < x_2, α > 1).\" and \"(α > 1).\""
+  - pdf_page: 179
+    where: "Nr. 12, display (10), after \"(x < ξ)\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "The mark after (x<ξ) shows as a dot with no tail, the same as the full stop of the next display. The comma is changed to a full stop, with a comment. It does not affect the sense. Judged on the 150 dpi page only, since zoom could not be run."
+  - pdf_page: 181
+    pdf_pages: [181, 183]
+    where: "Nr. 13, C = A × B, C_n = A × η_n; PDF 183, A × B × C"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The curved cross is how this typeface prints the ordinary product sign ×. \\times is the same symbol, and the transcription is unchanged. If the project wants it recorded, the book-wide glyph rule is for a person to add to conventions.md."
+summary: "One reviewer, four findings. Two are fixed: a handwritten marginal \"+ ε\" on PDF 167 is removed, and the comma after (10) on PDF 179 becomes a full stop. The full stops after (ζ), (η), (ϑ) were already in the file, and × for the curved product sign stands. The page images were read only at 150 dpi, because the shell (and so ./scan zoom) was not available in this session."

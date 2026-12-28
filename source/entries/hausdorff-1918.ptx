@@ -1,8 +1,1086 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<chapter xml:id="hausdorff-1918" xmlns:xi="http://www.w3.org/2001/XInclude">
+<chapter xml:id="hausdorff-1918" xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Dimension und äußeres Maß</title>
+    <!-- Byline as printed: "Von Felix Hausdorff in Greifswald." -->
     <author>Felix Hausdorff</author>
-    <p>
-        Not yet transcribed (printed pages 157-179).
-    </p>
+
+    <!-- page 157 (PDF 161) -->
+    <!-- Original: an untitled opening paragraph before Nr. 1. -->
+    <introduction xml:id="hausdorff-1918-intro">
+        <p>
+            Herr Carathéodory hat eine hervorragend einfache und allgemeine, die Lebesguesche als Spezialfall enthaltende Maßtheorie entwickelt<!-- Original: footnote *), page 157 --><fn xml:id="hausdorff-1918-fn-caratheodory">C. Carathéodory, <articletitle>Über das lineare Maß von Punktmengen <mdash/> eine Verallgemeinerung des Längenbegriffs</articletitle>, <pubtitle>Gött. Nachr.</pubtitle> 1914, S. 404<ndash/>426. Hierauf beziehen sich unsere Zitate. Die etwas modifizierte Darstellung in den <pubtitle>Vorlesungen über reelle Funktionen</pubtitle> (Teubner 1918) enthält gerade den Teil der Theorie nicht, an den sich unsere Arbeit anschließt, und konnte daher außer Betracht bleiben.<!-- XREF: outside this book (Carathéodory, Über das lineare Maß von Punktmengen, Gött. Nachr. 1914, S. 404–426) --></fn> und damit insbesondere das <m>p</m>-dimensionale Maß einer Punktmenge im <m>q</m>-dimensionalen Raume definiert. Hierzu geben wir im folgenden einen kleinen Beitrag. Nach einleitenden Betrachtungen, die das Carathéodorysche Längenmaß in naheliegender Weise verallgemeinern und einen Überblick über die reiche Fülle analoger Maßbegriffe gestatten, stellen wir eine Erklärung des <m>p</m>-dimensionalen Maßes auf, die sich unmittelbar auf nicht ganzzahlige Werte von <m>p</m> ausdehnen und Mengen <em>gebrochener Dimension</em> als möglich erscheinen läßt, ja sogar solche, deren Dimensionen die Skala der positiven Zahlen zu einer verfeinerten, etwa logarithmischen Skala ausfüllen. Die Dimension wird so zu einem Graduierungsmerkmal wie die <q>Ordnung</q> des Nullwerdens, die <q>Stärke</q> der Konvergenz und verwandte Begriffe. In wesentlich anderer Art hat bekanntlich Herr Fréchet Dimensionstypen definiert, die die Reihe der natürlichen Zahlen interpolieren.<!-- Original: footnote **), page 157 --><fn xml:id="hausdorff-1918-fn-frechet">M. Fréchet, <articletitle>Les dimensions d'un ensemble abstrait</articletitle>, <pubtitle>Math. Ann.</pubtitle> 68 (1910), S. 145<ndash/>168.<!-- XREF: outside this book (Fréchet, Les dimensions d'un ensemble abstrait, Math. Ann. 68 (1910), S. 145–168) --></fn> Nicht so ungezwungen wie unser Dimensionsbegriff ist freilich der Nachweis, daß es Mengen gibt, die genau von vorgeschriebener Dimension sind, d. h. ein entsprechendes Maß besitzen, das weder Null<!-- A speck below the line after "Null" could be a comma; read as a speck. --> noch unendlich ist; wir beschränken uns in dieser Hinsicht auf die einfachsten Beispiele, nämlich gewisse lineare nirgendsdichte perfekte Mengen (auf welche, für abnormes Verhalten aller Art typische, Mengengattung hier ein neues Licht fällt) und die hieraus durch Multiplikation entstehenden ebenen und räumlichen Mengen.
+        </p>
+    </introduction>
+
+    <!-- page 158 (PDF 162) -->
+    <!-- Original: 1. -->
+    <section xml:id="hausdorff-1918-art-1">
+        <title/>
+
+        <p>
+            Die Voraussetzungen der Carathéodoryschen Maßtheorie sind:
+            <ol marker="I.">
+                <li xml:id="hausdorff-1918-cond-I">
+                    <p>
+                        Jeder Punktmenge <m>A</m> eines <m>q</m>-dimensionalen euklidischen Raumes ist eine Zahl <m>L(A)</m> eindeutig zugeordnet, die entweder Null oder positiv oder unendlich ist <m>(0 \leqq L(A) \leqq \infty)</m>.
+                    </p>
+                </li>
+                <li xml:id="hausdorff-1918-cond-II">
+                    <p>
+                        Für eine Teilmenge <m>B</m> von <m>A</m> ist <m>L(B) \leqq L(A)</m>.
+                    </p>
+                </li>
+                <li xml:id="hausdorff-1918-cond-III">
+                    <p>
+                        Ist <m>A</m> die Summe von endlich oder abzählbar vielen Mengen <m>A_1, A_2, \cdots</m>, so ist
+                        <md>
+                            <mrow>L(A) \leqq L(A_1) + L(A_2) + \cdots.</mrow>
+                        </md>
+                    </p>
+                </li>
+                <li xml:id="hausdorff-1918-cond-IV">
+                    <p>
+                        Sind <m>A</m> und <m>B</m> zwei Mengen, deren Entfernung positiv ist, so ist
+                        <md>
+                            <mrow>L(A + B) = L(A) + L(B).</mrow>
+                        </md>
+                    </p>
+                </li>
+                <li xml:id="hausdorff-1918-cond-V">
+                    <p>
+                        <m>L(A)</m> ist die untere Grenze von <m>L(B)</m> für die meßbaren Mengen <m>B</m> über <m>A</m> (d. h. die <m>A</m> als Teilmenge enthalten).
+                    </p>
+                </li>
+            </ol>
+        </p>
+
+        <p>
+            Meßbar (bezüglich <m>L</m>) heißt eine Menge <m>A</m>, wenn für jede Menge <m>W</m> die Gleichung gilt
+            <md>
+                <mrow>L(W) = L(AW) + L(W - AW).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Jede Mengenfunktion <m>L(A)</m>, die diesen fünf Bedingungen genügt, heiße ein <em>äußeres Maß</em>; ihr entspricht ein System meßbarer Mengen und eine Maßtheorie mit den von Herrn Carathéodory entwickelten Eigenschaften. Auf Grund von <xref ref="hausdorff-1918-cond-IV" text="custom">IV.</xref> sind die Würfel des <m>q</m>-dimensionalen Raumes, die abgeschlossenen Mengen, die offenen Mengen oder Gebiete und die (hieraus durch wiederholte Summen- und Durchschnittsbildung über Mengenfolgen entstehenden) <em>Borelschen Mengen</em> stets meßbar.
+        </p>
+
+        <p>
+            Wenn <m>L(A)</m> nur die vier ersten Bedingungen erfüllt, so definiere man <m>M(A)</m> resp. <m>N(A)</m> als untere Grenze von <m>L(B)</m> für die (bezüglich <m>L</m>) meßbaren resp. Borelschen Mengen <m>B</m> über <m>A</m>. Diese beiden Funktionen erfüllen dann alle fünf Bedingungen und sind also äußere Maße. Wir unterdrücken den einfachen Beweis dieser Bemerkung, von der wir im folgenden keinen Gebrauch machen.
+        </p>
+
+        <p>
+            Wir werden uns naturgemäß auf äußere Maße beschränken, die für kongruente Mengen gleich ausfallen. Wenn überdies <m>L(B) = m^p L(A)</m> ist, sobald <m>B</m> zu <m>A</m> im Verhältnis <m>m : 1</m> ähnlich ist, so nennen wir <m>L</m> ein äußeres Maß <em>von der Dimension <m>p</m></em>.
+        </p>
+
+        <p>
+            Wenn zwei äußere Maße <m>L(A)</m>, <m>M(A)</m> für jede Menge <m>A</m> gleichzeitig Null oder positiv oder unendlich sind, so nennen wir sie <em>von gleicher Ordnung</em>; das ist insbesondere der Fall, wenn mit zwei positiven Konstanten <m>h</m>, <m>k</m> stets
+            <md>
+                <mrow>h L(A) \leqq M(A) \leqq k L(A)</mrow>
+            </md>
+            gilt. Wenn <m>M(A)</m> stets <m>0</m> ist, sobald <m>L(A)</m> endlich ausfällt (oder <m>L(A)</m> stets <m>\infty</m>, sobald <m>M(A)</m> von Null verschieden ist), so heiße <m>L</m> <em>von niederer</em>, <m>M</m> <em>von höherer Ordnung</em>; das ist insbesondere der Fall, wenn für jedes positive <m>\varepsilon</m>
+            <md>
+                <mrow>M(A) \leqq \varepsilon L(A)</mrow>
+            </md>
+            gilt.
+        </p>
+    </section>
+
+    <!-- page 159 (PDF 163) -->
+    <!-- Original: 2. -->
+    <section xml:id="hausdorff-1918-art-2">
+        <title/>
+
+        <p>
+            Es sei <m>\mathfrak{U}</m> ein System beschränkter Punktmengen <m>U</m> des <m>q</m>-dimensionalen Raumes von der Art, daß man jede beliebige Menge <m>A</m> dieses Raumes in endlich oder abzählbar viele Mengen <m>U</m> <em>mit beliebig kleinen Durchmessern</em> <m>d(U)</m> einschließen kann; jeder Menge <m>U</m> sei eine endliche, nicht negative Zahl <m>l(U)</m> zugeordnet. Schließen wir, bei gegebenem positiven <m>\varrho</m>, <m>A</m> in <m>\mathfrak{S} U_n</m> ein mit <m>d(U_n) \lt \varrho</m>; die untere Grenze der bei allen solchen Mengenfolgen auftretenden Summen <m>\sum l(U_n)</m> heiße <m>L_\varrho(A)</m>; sie kann Null, positiv oder unendlich sein. Nimmt <m>\varrho</m> ab, so verschärfen sich die Bedingungen, <m>L_\varrho(A)</m> nimmt nicht ab und hat einen endlichen oder unendlichen Grenzwert
+            <md>
+                <mrow>L(A) \amp = \lim_{\varrho \to 0} L_\varrho(A)</mrow>
+                <mrow>\amp = \mathop{\mathrm{lim\,inf.}}_{\varrho \to 0} \sum l(U_n)</mrow>
+                <mrow>\amp \geqq L_\varrho(A).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: unnumbered statement set in italics, page 159 -->
+        <theorem xml:id="hausdorff-1918-thm-outer-measure">
+            <statement>
+                <p>
+                    Diese Mengenfunktion erfüllt, ohne weitere Einschränkung über <m>l(U)</m>, die vier ersten Carathéodoryschen Bedingungen und, wenn die <m>U</m> Borelsche Mengen sind, auch die fünfte.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Der Beweis mag unterdrückt werden, da er fast wörtlich wie der Carathéodorysche (S. 17 ff.)<!-- XREF: outside this book (Carathéodory, Über das lineare Maß von Punktmengen, Gött. Nachr. 1914, S. 17 ff., as printed) --> für das lineare Maß verläuft. Zur fünften Bedingung sei bemerkt, daß es über jeder Menge <m>A</m> eine Menge <m>W</m> mit <m>L(W) = L(A)</m> von folgender besonderer Form gibt: <m>W</m> ist Durchschnitt abzählbar vieler Mengen <m>V</m>, die ihrerseits Summen abzählbar vieler Mengen <m>U</m> sind. Mit den <m>U</m> ist also auch <m>W</m> eine Borelsche, insbesondere meßbare Menge, und die Bedingung <xref ref="hausdorff-1918-cond-V" text="custom">V.</xref> ist erfüllt.
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="hausdorff-1918-art-3">
+        <title/>
+
+        <p>
+            Sei <m>\mathfrak{V}</m> ein zweites Mengensystem wie <m>\mathfrak{U}</m> und jeder Menge <m>V</m> dieses Systems eine endliche Zahl <m>m(V) \geqq 0</m> zugeordnet; wir definieren damit analog wie zuvor die Zahlen <m>M_\varrho(A)</m>, <m>M(A)</m>. Nehmen wir an, zwischen diesen Systemen und zugeordneten Funktionen <m>l</m>, <m>m</m> bestehe die folgende Beziehung:
+        </p>
+
+        <p xml:id="hausdorff-1918-rel-alpha">
+            <m>\alpha</m>) Zu jeder Menge <m>U</m> und jedem positiven <m>\varepsilon</m> gibt es eine Menge <m>V</m> über <m>U</m> derart, daß
+            <md>
+                <mrow>d(V) \lt r d(U) + \varepsilon, \quad m(V) \lt k l(U) + \varepsilon,</mrow>
+            </md>
+            wo <m>r</m>, <m>k</m> zwei positive Konstanten sind.
+        </p>
+
+        <p>
+            Man schließt leicht, daß dann für jede Menge <m>A</m>
+            <md>
+                <mrow>M_{r\varrho}(A) \leqq k L_\varrho(A), \quad M(A) \leqq k L(A)</mrow>
+            </md>
+            ist. Ein besonderer Fall dieses Verhaltens (mit <m>r = k = 1</m>) ist der, daß <m>\mathfrak{U}</m> Teilsystem von <m>\mathfrak{V}</m> und <m>l(U) = m(U)</m> ist; dann ist also <m>M(A) \leqq L(A)</m>.
+        </p>
+
+        <!-- page 160 (PDF 164) -->
+        <p>
+            Steht <em>jedes</em> der beiden Systeme zum andern in einer solchen Beziehung, so ist mit zwei positiven Konstanten <m>h</m>, <m>k</m>
+            <md>
+                <mrow>h L(A) \leqq M(A) \leqq k L(A),</mrow>
+            </md>
+            die beiden Mengenfunktionen sind von gleicher Ordnung. Ist überdies <m>h = k</m>, <m>M(A)</m> mit <m>L(A)</m> proportional, und besteht <m>\mathfrak{V}</m> aus Borelschen Mengen, so ist auch für die auf <m>\mathfrak{U}</m> beruhende Mengenfunktion <m>L(A)</m> die fünfte Carathéodorysche Bedingung erfüllt und es gibt über jeder Menge <m>A</m> eine Borelsche Menge <m>B</m> mit <m>L(B) = L(A)</m>.
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="hausdorff-1918-art-4">
+        <title/>
+
+        <p>
+            Die Funktion <m>l(U) \geqq 0</m>, die wir uns übrigens für jede beschränkte Menge definiert denken, habe eine der folgenden Eigenschaften:
+            <dl width="narrow">
+                <li xml:id="hausdorff-1918-prop-A">
+                    <title>A)</title>
+                    <p>
+                        Für die kleinste abgeschlossene Menge <m>U_\alpha</m> über <m>U</m> ist
+                        <md>
+                            <mrow>l(U_\alpha) = l(U).</mrow>
+                        </md>
+                    </p>
+                </li>
+                <li xml:id="hausdorff-1918-prop-B">
+                    <title>B)</title>
+                    <p>
+                        Umgibt man jeden Punkt von <m>U</m> als Mittelpunkt mit einer Kugel vom Radius <m>\beta</m> und ist <m>U_\beta</m> die Menge der inneren Punkte dieser Kugeln, so ist für beliebiges <m>\varepsilon \gt 0</m> und hinreichend kleines <m>\beta</m>
+                        <md>
+                            <mrow>l(U_\beta) \lt l(U) + \varepsilon.</mrow>
+                        </md>
+                    </p>
+                </li>
+            </dl>
+        </p>
+
+        <p>
+            Wir wollen die Funktion <m>l(U)</m> im Falle <xref ref="hausdorff-1918-prop-A" text="custom">A)</xref> <em>abschließbar</em>, im Falle <xref ref="hausdorff-1918-prop-B" text="custom">B)</xref> <em>stetig</em> nennen.
+        </p>
+
+        <p>
+            Sei nun <m>\mathfrak{U}</m> wieder ein Mengensystem von der bekannten Art; unter <m>\mathfrak{V}</m> verstehen wir entweder das System der abgeschlossenen Mengen <m>U_\alpha</m> oder das der offenen Mengen <m>U_\beta</m> (wo <m>\beta</m> alle positiven Zahlen oder eine Menge solcher mit der Häufungsstelle <m>0</m> durchläuft). Da auch der Durchmesser <m>d(U)</m> eine abschließbare und stetige Mengenfunktion ist, so kann man zu gegebenem <m>U</m> und <m>\varepsilon</m> ein <m>V = U_\alpha</m> oder <m>V = U_\beta</m> so bestimmen, daß entweder
+            <md>
+                <mrow>d(V) = d(U), \quad l(V) = l(U)</mrow>
+            </md>
+            oder wenigstens
+            <md>
+                <mrow>d(V) \lt d(U) + \varepsilon, \quad l(V) \lt l(U) + \varepsilon.</mrow>
+            </md>
+            Das ist eine Beziehung von der Form <xref ref="hausdorff-1918-rel-alpha" text="custom"><m>\alpha</m>)</xref> und demnach
+            <md>
+                <mrow>M(A) \leqq L(A),</mrow>
+            </md>
+            wo das äußere Maß <m>M</m> sich auf das System <m>\mathfrak{V}</m> und die gleiche Funktion <m>l(V)</m> bezieht.
+        </p>
+
+        <p>
+            Ist <m>\mathfrak{U}</m> das System <em>aller</em> beschränkten Mengen, also <m>\mathfrak{V}</m> Teilsystem von <m>\mathfrak{U}</m>, so ist andererseits
+            <md>
+                <mrow>L(A) \leqq M(A)</mrow>
+            </md>
+            und <m>L(A) = M(A)</m> ist ein äußeres Maß, das auch die fünfte Carathéodorysche Bedingung erfüllt und zu jeder Menge <m>A</m> die Existenz einer Borelschen Menge <m>B</m> über <m>A</m> mit <m>L(B) = L(A)</m> sichert. Wir können also den Satz aussprechen:
+        </p>
+
+        <!-- page 161 (PDF 165) -->
+        <!-- Original: unnumbered "Satz", set in roman type without a heading, page 161 -->
+        <theorem xml:id="hausdorff-1918-thm-satz">
+            <statement>
+                <p>
+                    Ist <m>l(U) \geqq 0</m> eine für beschränktes <m>U</m> definierte, abschließbare oder stetige Mengenfunktion und schließt man <m>A</m> in endlich oder abzählbar viele beschränkte Mengen <m>U_n</m> mit Durchmessern <m>\lt \varrho</m> ein, so ist
+                    <md>
+                        <!-- The arrow under "lim inf." does not show on the page (only "ϱ 0"); read as ϱ → 0, as in the same expression on page 159. -->
+                        <mrow>L(A) = \mathop{\mathrm{lim\,inf.}}_{\varrho \to 0} \sum l(U_n)</mrow>
+                    </md>
+                    ein äußeres Maß.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="hausdorff-1918-art-5">
+        <title/>
+
+        <p>
+            Die Funktion <m>l(U)</m> sei <em>stetig</em> und überdies <em>monoton</em>, d. h. ist <m>U</m> Teilmenge von <m>V</m>, so ist <m>l(U) \leqq l(V)</m>.
+        </p>
+
+        <p>
+            Sie ist dann auch abschließbar, denn <m>U_\alpha</m> ist der Durchschnitt der Mengen <m>U_\beta</m>.
+        </p>
+
+        <p>
+            Es seien dann <m>\mathfrak{U}</m>, <m>\mathfrak{V}</m> zwei Mengensysteme von folgender Art:
+        </p>
+
+        <p>
+            Zwischen <m>U</m> und <m>U_\beta</m> liegt stets ein <m>V</m>; zwischen <m>V</m> und <m>V_\beta</m> liegt stets ein <m>U</m>.
+        </p>
+
+        <p>
+            Da auch der Durchmesser <m>d(U)</m> stetig und monoton ist, so kann man zu jedem <m>U</m> und positiven <m>\varepsilon</m> ein <m>V</m> angeben mit
+            <md>
+                <mrow>d(V) \lt d(U) + \varepsilon, \quad l(V) \lt l(U) + \varepsilon</mrow>
+            </md>
+            und es ist also <m>M(A) \leqq L(A)</m>, umgekehrt aber auch <m>L(A) \leqq M(A)</m>, also stimmen die (auf <m>\mathfrak{U}</m>, <m>\mathfrak{V}</m> und die Funktion <m>l</m> bezüglichen) Mengenfunktionen <m>L(A)</m>, <m>M(A)</m> überein.
+        </p>
+
+        <p>
+            Die Voraussetzung trifft z. B. zu, wenn die <m>U</m> abgeschlossene, die <m>V</m> offene Kugeln des <m>q</m>-dimensionalen Raumes sind. Die hierauf gegründeten <m>L(A)</m>, <m>M(A)</m> würden zwar ohne jede Einschränkung über die Funktion <m>l</m> (die nur <m>\geqq 0</m> sein muß) äußere Maße sein, da es sich um Borelsche Mengen handelt; aber auf ihre Gleichheit könnte im allgemeinen nicht geschlossen werden.
+        </p>
+
+        <p>
+            Dasselbe gilt, wenn man statt der Kugeln Würfel, Quadern (= rechtwinklige Parallelepipeda), Simplexe des <m>q</m>-dimensionalen Raumes verwendet; es ist bei stetiger monotoner Funktion <m>l(U)</m> gleichgültig, ob diese Figuren abgeschlossen oder offen (mit oder ohne Begrenzung) gewählt werden.
+        </p>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="hausdorff-1918-art-6">
+        <title/>
+
+        <p>
+            Wir nennen einige Beispiele monotoner stetiger Funktionen <m>l = l(U)</m>.
+            <dl width="narrow">
+                <li xml:id="hausdorff-1918-ex-A">
+                    <title>A)</title>
+                    <p>
+                        Der Durchmesser <m>d</m>, d. i. die obere Grenze der Entfernung eines zu <m>U</m> gehörigen Punktepaares <m>u_0 u_1</m>.
+                    </p>
+                </li>
+                <li xml:id="hausdorff-1918-ex-B">
+                    <title>B)</title>
+                    <p>
+                        Die obere Grenze <m>\Delta</m> der Fläche eines Dreiecks <m>u_0 u_1 u_2</m>, dessen Ecken auf <m>U</m> liegen.
+                    </p>
+                </li>
+                <li xml:id="hausdorff-1918-ex-C">
+                    <title>C)</title>
+                    <p>
+                        Die obere Grenze <m>\Delta_p</m> des <m>p</m>-dimensionalen Volumens eines Simplex <m>u_0 u_1 \cdots u_p</m>, dessen Ecken auf <m>U</m> liegen.
+                    </p>
+                </li>
+            </dl>
+        </p>
+
+        <p>
+            Hiervon sind <m>d</m> und <m>\Delta</m> Spezialfälle für <m>p = 1, 2</m>. Ein auf <m>l = \Delta_p</m> bezügliches äußeres Maß hat die Dimension <m>p</m>. Ein auf <m>\Delta_q</m> bezügliches ist nicht nur bei längentreuer, sondern auch bei affiner,<!-- The comma after "affiner" is a small raised, broken mark. --> volumentreuer Transformation des <m>q</m>-dimensionalen Raumes invariant.
+        </p>
+
+        <!-- page 162 (PDF 166) -->
+        <p>
+            <dl width="narrow">
+                <li xml:id="hausdorff-1918-ex-D">
+                    <title>D)</title>
+                    <p>
+                        Die untere Grenze des (elementargeometrischen) <m>q</m>-dimensionalen Volumens einer Kugel (oder eines Würfels, Quaders, Simplex), die die Menge <m>U</m> enthält.
+                    </p>
+                </li>
+                <li xml:id="hausdorff-1918-ex-E">
+                    <title>E)</title>
+                    <p>
+                        Die untere Grenze der Volumensummen <em>endlich</em> vieler Kugeln (oder dergl.), die <m>U</m> einschließen, d. h. der äußere <em>Inhalt</em> von <m>U</m> (im Jordan-Peanoschen Sinne, nicht das äußere Lebesguesche Maß).
+                    </p>
+                </li>
+                <li xml:id="hausdorff-1918-ex-F">
+                    <title>F)</title>
+                    <p>
+                        Das <m>q</m>-dimensionale Volumen (im Jordanschen oder Lebesgueschen Sinne) der kleinsten <em>konvexen</em> Menge <m>U_c</m> über <m>U</m>.
+                    </p>
+                </li>
+                <li xml:id="hausdorff-1918-ex-G">
+                    <title>G)</title>
+                    <p>
+                        Die obere Grenze des <m>p</m>-dimensionalen Volumens der senkrechten Projektion von <m>U_c</m> auf eine <m>p</m>-dimensionale Ebene; dies nennt Carathéodory den <m>p</m>-dimensionalen Durchmesser von <m>U</m>. Hiervon sind <xref ref="hausdorff-1918-ex-A" text="custom">A)</xref> und <xref ref="hausdorff-1918-ex-F" text="custom">F)</xref> Spezialfälle für <m>p = 1</m>, <m>p = q</m>.
+                    </p>
+                </li>
+            </dl>
+        </p>
+
+        <p>
+            Der Beweis, daß diese Mengenfunktionen stetig sind, ist elementargeometrischer Natur bis auf die letzten beiden Fälle, die eingehendere Betrachtungen über konvexe Mengen erfordern; übrigens genügt ja die leichter zu beweisende Abschließbarkeit.
+        </p>
+
+        <p>
+            Bedenkt man nun noch, daß jede nichtnegative resp. stetige resp. monotone (mit wachsendem <m>t</m> nicht abnehmende) Funktion <m>\lambda(t)</m> von <m>t \geqq 0</m> aus einer nichtnegativen resp. stetigen resp. monotonen Mengenfunktion <m>l(U)</m> eine ebensolche <m>\lambda(l(U))</m> hervorgehen läßt, daß man auch mehrere Mengenfunktionen in analoger Weise verknüpfen kann und daß endlich noch die Wahl des Systems <m>\mathfrak{U}</m> freisteht, so ergibt sich ein weiter Spielraum von Möglichkeiten, äußere Maße im Sinne Carathéodorys zu definieren. Um abseits der folgenden Betrachtungen, die sich auf Funktionen von <m>d(U)</m> beschränken, noch ein einzelnes unter <xref ref="hausdorff-1918-ex-B" text="custom">B)</xref> oder <xref ref="hausdorff-1918-ex-D" text="custom">D)</xref> fallendes Beispiel zu nennen: schließt man die ebene Menge <m>A</m> in Dreiecke <m>\Delta_n</m> von Durchmessern <m>\lt \varrho</m> ein, so erhält man ein äußeres Maß (von der Dimension <m>\frac{2}{3}</m>)
+            <md>
+                <mrow>L(A) = \mathop{\mathrm{lim\,inf.}}_{\varrho \to 0} \sum \Delta_n^{\frac{1}{3}},</mrow>
+            </md>
+            das nach einer Bemerkung von Herrn Blaschke<!-- Original: footnote *), page 162 --><fn xml:id="hausdorff-1918-fn-blaschke">W. Blaschke, <articletitle>Über affine Geometrie III. Eine Minimumeigenschaft der Ellipse</articletitle> (<pubtitle>Leipz. Berichte</pubtitle> 69 (1917), S. 12).<!-- The page number reads 12; its second digit is blurred and could be 9 (OCR "19"). --><!-- XREF: outside this book (Blaschke, Über affine Geometrie III, Leipz. Berichte 69 (1917), S. 12) --></fn> für konvexe Kurvenbögen auf die <q>Affinlänge</q>
+            <md>
+                <mrow>\int k^{\frac{1}{3}} \, ds</mrow>
+            </md>
+            (<m>k</m> Krümmung, <m>s</m> Bogenlänge) führt.
+        </p>
+    </section>
+
+    <!-- Original: 7. -->
+    <section xml:id="hausdorff-1918-art-7">
+        <title/>
+
+        <p>
+            Für <m>p = 1, 2, \cdots</m> erhält man das <m>p</m>-dimensionale äußere Maß von Carathéodory, indem man für die Mengenfunktion <m>l(U)</m> des Satzes am Schlusse von <xref ref="hausdorff-1918-art-4" text="custom">Nr. 4</xref> den in <xref ref="hausdorff-1918-art-6" text="custom">Nr. 6</xref>, <xref ref="hausdorff-1918-ex-G" text="custom">G)</xref> erklärten <m>p</m>-dimensionalen Durchmesser wählt. Da diese Definition ziemlich viel aus der Theorie der <!-- page 163 (PDF 167) -->konvexen Mengen voraussetzt, scheint eine Vereinfachung erwünscht. Wenn man z. B. statt der Mengen <m>U</m> speziell Kugeln setzt, erhält man ein <mdash/> im Sinne von <xref ref="hausdorff-1918-art-1" text="custom">Nr. 1</xref> jedenfalls <m>p</m>-dimensionales <mdash/> äußeres Maß <m>L_p</m> durch die Vorschrift:
+        </p>
+
+        <!-- Original: "Definition 1." in spaced type, run into the paragraph, set in roman. Kept as a paragraph so that the printed number stays visible: as a definition block it would be numbered after the two theorem blocks before it (see notes). -->
+        <p xml:id="hausdorff-1918-def-1">
+            <em>Definition 1.</em> Man schließe <m>A</m> in endlich oder abzählbar viele Kugeln <m>K_n</m> von Durchmessern <m>d_n \lt \varrho</m> ein und bilde
+            <md>
+                <mrow>L_p(A) = \mathop{\mathrm{lim\,inf.}}_{\varrho \to 0} c_p \sum d_n^p,</mrow>
+            </md>
+            wobei
+            <md>
+                <mrow>c_p = \pi^{\frac{p}{2}} : 2^p \Pi\left(\frac{p}{2}\right)</mrow>
+            </md>
+            das Volumen einer <m>p</m>-dimensionalen Kugel vom Durchmesser <m>1</m> ist.
+        </p>
+
+        <p>
+            Übrigens kann man nun den <m>p</m>-dimensionalen Durchmesser ganz beiseite lassen, denn <m>L_p</m> ist nach <xref ref="hausdorff-1918-art-2" text="custom">Nr. 2</xref> sicherlich ein äußeres Maß, da die Kugeln Borelsche Mengen sind, und würde, da <m>d(U)^p</m> eine stetige Mengenfunktion ist, auch eins bleiben, wenn man sie durch beliebige beschränkte Mengen ersetzt. Man könnte ferner die Definition durch Benutzung von Würfeln, Quadern, Simplexen an Stelle der Kugeln modifizieren, mit eventueller Änderung des Faktors <m>c_p</m>; da <m>d(U)^p</m> auch monoton ist, kommt es nicht darauf an, ob diese Mengen als abgeschlossen oder offen gedacht werden. Alle diese äußeren Maße sind übrigens von gleicher Ordnung, da man jede Menge der einen Gattung vom Durchmesser <m>d</m> in eine Menge der andern vom Durchmesser <m>rd</m> einschließen kann, wo <m>r</m> ein konstanter Faktor ist; z. B. kann man eine beschränkte Menge vom Durchmesser <m>d</m> des <m>q</m>-dimensionalen Raumes gewiß in eine Kugel vom Durchmesser <m>2d</m>, sogar vom Durchmesser <m>\left(\frac{2q}{q+1}\right)^{\frac{1}{2}} d</m> einschließen.<!-- Original: footnote *), page 163 --><fn xml:id="hausdorff-1918-fn-jung">H. Jung, <articletitle>Über die kleinste Kugel, die eine räumliche Figur einschließt</articletitle>, Diss. Marburg 1899 = <pubtitle>Journal f. Math.</pubtitle> 123 (1901), S. 241<ndash/>257.<!-- XREF: outside this book (Jung, Über die kleinste Kugel, die eine räumliche Figur einschließt, Journal f. Math. 123 (1901), S. 241–257) --></fn>
+        </p>
+
+        <p>
+            Bleiben wir bei der <xref ref="hausdorff-1918-def-1" text="custom">Definition 1</xref> und zeigen, daß sie in den Fällen <m>p = 1</m>, <m>p = 2</m>, <m>p = q</m> wenigstens bei den einfachsten Mengen die üblichen Ausdrücke für Länge, Fläche, Volumen liefert.
+        </p>
+
+        <p xml:id="hausdorff-1918-case7-alpha">
+            <m>\alpha</m>) Für jede Menge <m>A</m> des <m>q</m>-dimensionalen Raumes ist <m>L_q(A)</m> gleich dem äußeren Lebesgueschen Maße <m>m(A)</m>.
+        </p>
+
+        <p>
+            Es ist einerseits bei jeder Einschließung von <m>A</m> in Kugeln die Summe ihrer Volumina <m>\geqq m(A)</m>, also <m>L_q(A) \geqq m(A)</m>. Andererseits kann man nach bekannten Überdeckungssätzen von Vitali und Lebesgue <m>A</m> in Kugeln von beliebig kleinen Durchmessern so einschließen, daß die Summe ihrer Volumina <m>m(A)</m> beliebig wenig übertrifft, also ist stets <m>L_{q\varrho}(A) \leqq m(A)</m><!-- The scan shows "+ ∈" after "m(A)", beyond the right edge of the type area, lighter and in shapes unlike the article's type (a small + and a ∈-shaped epsilon): a reader's handwritten addition, left out. --> und <m>L_q(A) \leqq m(A)</m>.
+        </p>
+
+        <!-- page 164 (PDF 168) -->
+        <p xml:id="hausdorff-1918-case7-beta">
+            <m>\beta</m>) Für einen einfachen Kurvenbogen <m>A</m> ist <m>L_1(A)</m> gleich der Länge <m>\lambda(A)</m>, d. h. der oberen Grenze der Längen der in <m>A</m> eingeschriebenen Polygone.
+        </p>
+
+        <p>
+            Man hat <m>A</m> in Kugeln <m>K_n</m> von Durchmessern <m>d_n \lt \varrho</m> einzuschließen und
+            <md>
+                <mrow>L_1(A) = \mathop{\mathrm{lim\,inf.}}_{\varrho \to 0} \sum d_n</mrow>
+            </md>
+            zu bilden. Der Beweis, daß <m>L_1 \geqq \lambda</m>, verläuft genau wie bei Carathéodory (S. 21)<!-- XREF: outside this book (Carathéodory, Über das lineare Maß von Punktmengen, Gött. Nachr. 1914, S. 21, as printed) -->; man kann auch sagen, er ist in dem Carathéodoryschen Beweis enthalten, da dessen <m>L_1</m>, auf Zulassung aller beschränkten Mengen <m>U</m> beruhend, kleiner oder gleich dem unsrigen, auf Benutzung von Kugeln beruhenden, ist. Um auch <m>L_1 \leqq \lambda</m> zu beweisen, wo <m>\lambda</m> endlich angenommen werden kann, teile man <m>A</m> in Teilbögen von Längen <m>\lambda_n \lt \varrho</m> und schließe jeden solchen in eine Kugel vom Durchmesser <m>\lambda_n</m> ein (ein Kurvenbogen von der Länge <m>\lambda</m> liegt ganz in einer Kugel vom Radius <m>\frac{\lambda}{2}</m>, deren Mittelpunkt der Mittelpunkt des Bogens ist); es ist also <m>L_{1\varrho} \leqq \sum \lambda_n = \lambda</m>, <m>L_1 \leqq \lambda</m>.
+        </p>
+
+        <p xml:id="hausdorff-1918-case7-gamma">
+            <m>\gamma</m>) Für das Flächenstück
+            <md>
+                <mrow>F\colon \quad a \leqq x \leqq A, \quad b \leqq y \leqq B, \quad z = f(x, y)</mrow>
+            </md>
+            mit <em>stetigen</em> Ableitungen <m>p = f_x</m>, <m>q = f_y</m> ist <m>L_2(F)</m> gleich dem Integral
+            <md>
+                <mrow>\int_a^A \int_b^B \sqrt{1 + p^2 + q^2} \, dx \, dy.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Der Beweis braucht nur kurz angedeutet zu werden. Es ist <m>L_2(F) = L = \lim_{\varrho \to 0} L_\varrho</m> und <m>L_\varrho</m> (eigentlich <m>L_{2\varrho}</m>) die untere Grenze von <m>\pi \sum \varrho_n^2</m>, wenn <m>F</m> in Kugeln von Radien <m>\varrho_n \lt \varrho</m> eingeschlossen wird. Man kann nun das Rechteck
+            <md>
+                <mrow>R\colon \quad a \leqq x \leqq A, \quad b \leqq y \leqq B</mrow>
+            </md>
+            in Teilrechtecke mit beliebig kleiner Schwankung von <m>p</m>, <m>q</m> zerlegen; nehmen wir zunächst an, <m>R</m> selbst sei ein solches Teilrechteck, ziehen die Tangentialebene in einem Punkte <m>s_0</m> von <m>F</m> und projizieren jeden Punkt <m>s</m> von <m>F</m> durch Vertikalen (Parallelen zur <m>z</m>-Achse) in einen Punkt <m>t</m> der Tangentialebene, wodurch ein ebenes Viereck <m>T</m> entsteht; andererseits sei <m>T^*</m> die senkrechte Projektion von <m>F</m> auf dieselbe Ebene. Man kann dann annehmen (wenn man die elementaren Inhalte dieser Mengen mit denselben Buchstaben bezeichnet):
+        </p>
+
+        <p>
+            daß <m>T</m> und <m>T^*</m> sich von <m>F</m> (dem obigen Integral) um weniger als <m>\varepsilon R</m> unterscheiden,
+        </p>
+
+        <p>
+            und daß bei der ersten Projektion der Verzerrungsquotient <m>s s_1 : t t_1</m> kleiner als <m>1 + \varepsilon</m> ist.
+        </p>
+
+        <!-- page 165 (PDF 169) -->
+        <p>
+            Nun schließe man <m>T</m> in Kreise mit Mittelpunkten <m>t_n</m> (in <m>T</m> selbst) und Radien <m>\tau_n \lt \frac{\varrho}{1 + \varepsilon}</m> ein derart, daß
+            <md>
+                <mrow>\pi \sum \tau_n^2 \lt T + \delta,</mrow>
+            </md>
+            wo <m>\delta \gt 0</m> beliebig ist. Dann schließen die Kugeln mit Mittelpunkten <m>s_n</m> (den zu <m>t_n</m> entsprechenden Flächenpunkten) und Radien <m>(1 + \varepsilon)\tau_n \lt \varrho</m> die Fläche <m>F</m> ein und es ist
+            <md>
+                <mrow>L_\varrho \leqq \pi \sum (1 + \varepsilon)^2 \tau_n^2 \lt (1 + \varepsilon)^2 (T + \delta),</mrow>
+            </md>
+            also, wenn man <m>\varrho</m> und <m>\delta</m> nach <m>0</m> konvergieren läßt: <m>L \leqq (1 + \varepsilon)^2 T</m>.
+        </p>
+
+        <p>
+            Schließt man andererseits <m>F</m> in Kugeln mit Radien <m>\varrho_n \lt \varrho</m> und
+            <md>
+                <mrow>\pi \sum \varrho_n^2 \lt L_\varrho + \delta</mrow>
+            </md>
+            ein, so erhält man durch senkrechte Projektion auf die Tangentialebene Kreise mit denselben Radien, die <m>T^*</m> einschließen, also
+            <md>
+                <mrow>T^* \leqq \pi \sum \varrho_n^2</mrow>
+            </md>
+            oder <m>T^* \leqq L</m>. Zusammengefaßt
+            <md>
+                <mrow>F - \varepsilon R \lt L \lt (1 + \varepsilon)^2 \cdot (F + \varepsilon R).</mrow>
+            </md>
+            Man beachte noch, daß <m>L(F)</m> sich nicht ändert, wenn man die vier Begrenzungslinien (den Rechteckseiten entsprechend) wegläßt, weil sie als ebene Kurven das Lebesguesche Flächenmaß <m>0</m> und daher auch das <m>L</m>-Maß <m>0</m> haben (vgl. diese Nr., <xref ref="hausdorff-1918-case7-alpha" text="custom"><m>\alpha</m>)</xref>).
+        </p>
+
+        <p>
+            Kehren wir zu der ursprünglichen Bedeutung von <m>R</m> zurück, zerlegen es in Teilrechtecke <m>R_n</m> obiger Beschaffenheit und beachten, daß nach der letzten Bemerkung <m>L = \sum L_n</m>, so ergibt sich obige Ungleichung auch für das ganze Rechteck und daher <m>L = F</m>.
+        </p>
+    </section>
+
+    <!-- Original: 8. -->
+    <section xml:id="hausdorff-1918-art-8">
+        <title/>
+
+        <p>
+            Nachdem die <xref ref="hausdorff-1918-def-1" text="custom">Definition 1</xref> so ihre Existenzberechtigung wenigstens in gewissem Umfange erwiesen hat, ist es ein naheliegender Gedanke (der bei der Carathéodoryschen Definition ausgeschlossen wäre), sie auch auf <em>nicht ganzzahlige</em> positive Zahlen <m>p</m> auszudehnen. Es ist nur die Frage, ob dies nicht vielleicht in dem Sinne zu einer Trivialität führt, daß dann alle Mengen das äußere Maß <m>0</m> oder <m>\infty</m> bekommen, d. h. es erwächst die Aufgabe, Mengen <m>A</m> zu konstruieren, für die <m>0 \lt L_p(A) \lt \infty</m> und die in diesem Sinne genau von der Dimension <m>p</m> sind. Dies Problem läßt sich noch erweitern. Bei der Definition von <m>L_p</m> hat, vom Zahlenfaktor <m>c_p</m> abgesehen, die <m>p^{\text{te}}</m> Potenz des Durchmessers <m>d</m> die Rolle der Mengenfunktion <m>l</m> gespielt: kann man dafür auch etwa eine Funktion wie <m>d^p \log \frac{1}{d}</m> setzen, die für <m>d \to 0</m> schwächer als <m>d^p</m>, aber stärker als jede niedrigere Potenz Null wird, und in diesem Sinne Mengen bilden, deren Dimension in die <!-- page 166 (PDF 170) -->Zwischenstufen der Skala der positiven Zahlen fällt? Wir werden also von der in <xref ref="hausdorff-1918-art-6" text="custom">Nr. 6</xref>. hervorgehobenen Freiheit Gebrauch machen und jeder <em>positiven, stetigen, mit <m>x</m> wachsenden und zugleich mit <m>x</m> nach <m>0</m> konvergierenden Funktion</em> <m>\lambda(x)</m> ein äußeres Maß <m>L(A)</m> zuordnen nach folgender Vorschrift:
+        </p>
+
+        <!-- Original: "Definition 2." in spaced type, run into the paragraph, set in roman; kept as a paragraph, as Definition 1 (see notes). -->
+        <p xml:id="hausdorff-1918-def-2">
+            <em>Definition 2.</em> Man schließe <m>A</m> in endlich oder abzählbar viele Kugeln <m>K_n</m> ein, deren Durchmesser <m>d_n \lt \varrho</m> sind, und bilde
+            <md>
+                <mrow>L(A) = \lim_{\varrho \to 0} L_\varrho(A),</mrow>
+            </md>
+            wo <m>L_\varrho(A)</m> die untere Grenze der Summen <m>\sum \lambda(d_n)</m> ist.
+        </p>
+
+        <p>
+            Die Einschränkungen, denen wir <m>\lambda(x)</m> unterworfen haben, sind zwar nicht unbedingt notwendig, aber im Sinne von <xref ref="hausdorff-1918-art-4" text="custom">Nr. 4</xref> und <xref ref="hausdorff-1918-art-5" text="custom">5</xref> zweckmäßig und zugleich der Absicht entsprechend, das Null- oder Unendlichwerden aller <m>L(A)</m> auszuschließen.
+        </p>
+
+        <p>
+            Wenn <m>0 \lt L(A) \lt \infty</m>, so sagen wir, <m>A</m> sei von der Dimension <m>[\lambda(x)]</m><!-- No full stop is printed after "[λ(x)]" at the end of the line. --> Die Dimension <m>[x^p]</m> bezeichnen wir auch mit <m>(p)</m>; eine Menge dieser Dimension ist im früheren Sinne (<xref ref="hausdorff-1918-art-1" text="custom">Nr. 1</xref>) von der Dimension <m>p</m>, aber nicht umgekehrt (s. u.).
+        </p>
+
+        <p>
+            Sind <m>\lambda(x)</m>, <m>\mu(x)</m> zwei Funktionen, denen die äußeren Maße <m>L(A)</m>, <m>M(A)</m> entsprechen, und sind <m>L</m>, <m>M</m> von gleicher Ordnung, so nennen wir die Dimensionen <m>[\lambda]</m>, <m>[\mu]</m> gleich: jede Menge von der Dimension <m>[\lambda]</m> ist gleichzeitig von der Dimension <m>[\mu]</m> und umgekehrt. Ist <m>M</m> von höherer Ordnung als <m>L</m>, so nennen wir auch <m>[\mu]</m> die höhere, <m>[\lambda]</m> die niedere Dimension; eine Menge von bestimmter Dimension hat für jede höhere Dimension das Maß <m>0</m>, für jede niedere das Maß <m>\infty</m>. Natürlich brauchen zwei Dimensionen nicht in diesem Sinne vergleichbar zu sein.
+        </p>
+
+        <p xml:id="hausdorff-1918-p166-order">
+            Offenbar hängt <m>L(A)</m> nur von dem Verhalten von <m>\lambda(x)</m> in einer beliebig kleinen Nachbarschaft der Stelle <m>x = 0</m> ab, d. h. die Dimension erscheint hier als Abstufungsmerkmal wie die <q>Ordnung</q> des Nullwerdens einer Funktion und verwandte Begriffe. Ist <m>\lambda(x) \leqq \mu(x)</m> für hinreichend kleines <m>x</m>, so ist <m>L(A) \leqq M(A)</m> für jede Menge <m>A</m>; ist <m>\mu = c\lambda</m> <m>(c \gt 0)</m>, so ist <m>M = cL</m>. Liegt <m>\frac{\mu}{\lambda}</m> zwischen zwei positiven Schranken, so sind die Dimensionen <m>[\lambda]</m>, <m>[\mu]</m> gleich. Ist <m>\frac{\mu}{\lambda} \to 0</m> für <m>x \to 0</m>, so ist <m>M \leqq \varepsilon L</m> für jedes<!-- The "j" of "jedes" at the start of the line does not show on the page. --> positive <m>\varepsilon</m>, <m>M</m> verschwindet bei endlichem <m>L</m>, und <m>[\mu]</m> ist die höhere, <m>[\lambda]</m> die niedere Dimension. Speziell ist <m>(q)</m> die höhere, <m>(p)</m> die niedere Dimension, wenn <m>q \gt p</m>. Einer Funktion wie <m>e^{-\frac{1}{x}}</m>, die stärker Null wird als jedes <m>x^p</m>, entspricht eine unendlich große Dimension, die von keiner euklidischen Punktmenge erreicht wird, während unendlich kleine Dimensionen sich im folgenden als realisierbar erweisen werden. Die Funktionen der bekannten logarithmischen Skala
+            <!-- page 167 (PDF 171) -->
+            <md>
+                <!-- The subscript of the second l and the exponent of the second factor are blurred; read as 2, as the run l, l_2, ..., l_k and p_1, p_2, ..., p_k requires. Only two of the dots before the last factor print. -->
+                <mrow>\lambda(x) = x^{p_0} \left(\frac{1}{l \frac{1}{x}}\right)^{p_1} \left(\frac{1}{l_2 \frac{1}{x}}\right)^{p_2} \cdots \left(\frac{1}{l_k \frac{1}{x}}\right)^{p_k},</mrow>
+            </md>
+            worin das erste nichtverschwindende <m>p_i</m> positiv sein soll, sind für hinreichend kleines <m>x</m> mitsamt ihren Ableitungen positiv, unseren Voraussetzungen entsprechend; sie definieren Dimensionen, die auch mit
+            <md>
+                <mrow>P = (p_0, p_1, \cdots, p_k)</mrow>
+            </md>
+            bezeichnet werden mögen<!-- Original: footnote *), page 167 --><fn xml:id="hausdorff-1918-fn-dimension-p0">Eine Menge dieser Dimension ist, im Sinne des Verhaltens bei ähnlicher Vergrößerung, von der Dimension <m>p_0</m>; der jetzige Dimensionsbegriff unterscheidet feiner als der frühere.</fn> und lexikographische Anordnung zeigen, d. h. <m>Q</m> ist höher als <m>P</m>, wenn die erste nichtverschwindende Differenz <m>q_i - p_i</m> positiv ist. Wir scheiden sie in zwei Klassen:
+        </p>
+
+        <p>
+            <em>Dimensionen niedriger als</em> <m>(1)</m>: <m>\frac{\lambda(x)}{x} \to \infty</m>.
+        </p>
+
+        <p>
+            Hier ist <m>\lambda'(x) \to \infty</m>, <m>\lambda''(x)</m> negativ für kleine <m>x</m>, die Funktion <m>\lambda(x)</m> <em>konvex</em> (nach oben). Für die Exponenten gilt
+            <ul marker="">
+                <li>entweder <m>p_0 = 0</m> und das erste nichtverschwindende <m>p_i \gt 0</m>,</li>
+                <li>oder <m>0 \lt p_0 \lt 1</m>,</li>
+                <li>oder <m>p_0 = 1</m> und das nächste nichtverschwindende <m>p_k \lt 0</m>.</li>
+            </ul>
+        </p>
+
+        <p>
+            <em>Dimensionen höher als</em> <m>(1)</m>; <m>\frac{\lambda(x)}{x} \to 0</m>.
+        </p>
+
+        <p>
+            Hier ist <m>\lambda'(x) \to 0</m>, <m>\lambda''(x)</m> positiv, <m>\lambda(x)</m> <em>konkav</em>;
+            <ul marker="">
+                <li>entweder <m>p_0 = 1</m> und das nächste nichtverschwindende <m>p_k \gt 0</m>,</li>
+                <li>oder <m>p_0 \gt 1</m>.</li>
+            </ul>
+            Den Übergang bildet die Dimension <m>(1)</m> mit <m>\lambda(x) = x</m>.
+        </p>
+    </section>
+
+    <!-- Original: 9. -->
+    <section xml:id="hausdorff-1918-art-9">
+        <title/>
+
+        <p>
+            Um <em>lineare</em> Mengen vorgeschriebener Dimension <m>[\lambda(x)]</m> zu bilden, wollen wir nach diesem Fingerzeig <m>\lambda(x)</m> als <em>konvex</em> voraussetzen. Unsere Annahmen für die stetige Funktion <m>\lambda(x)</m> der positiven Variablen <m>x</m> sind also:
+            <md>
+                <!-- Original: (α) -->
+                <mrow xml:id="hausdorff-1918-cond-alpha">\lambda(x) \gt 0. \tag{$\alpha$}</mrow>
+                <!-- Original: (β) -->
+                <mrow xml:id="hausdorff-1918-cond-beta">\lambda(x_1) \lt \lambda(x_2) \quad \text{für} \quad x_1 \lt x_2. \tag{$\beta$}</mrow>
+                <!-- Original: (γ) -->
+                <mrow xml:id="hausdorff-1918-cond-gamma">\begin{vmatrix} \lambda(x_1) \amp x_1 \amp 1 \\ \lambda(x_2) \amp x_2 \amp 1 \\ \lambda(x_3) \amp x_3 \amp 1 \end{vmatrix} \gt 0 \quad \text{für} \quad x_1 \lt x_2 \lt x_3. \tag{$\gamma$}</mrow>
+                <!-- Original: (δ) -->
+                <mrow xml:id="hausdorff-1918-cond-delta">\lambda(x) \to 0 \quad \text{für} \quad x \to 0 \tag{$\delta$}</mrow>
+                <!-- Original: (ε) -->
+                <mrow xml:id="hausdorff-1918-cond-epsilon">\lambda(x) \to \infty \quad \text{für} \quad x \to \infty. \tag{$\varepsilon$}</mrow>
+            </md>
+        </p>
+
+        <!-- page 168 (PDF 172) -->
+        <p>
+            Wesentlich sind nur die vier ersten Bedingungen für eine Nachbarschaft der Stelle <m>x = 0</m>; der Einfachheit wegen denken wir uns aber <m>\lambda(x)</m> so fortgesetzt, daß sie für alle positiven <m>x</m> erfüllt sind und auch <xref ref="hausdorff-1918-cond-epsilon" text="custom">(<m>\varepsilon</m>)</xref> gilt.
+        </p>
+
+        <p>
+            Nach <xref ref="hausdorff-1918-cond-gamma" text="custom">(<m>\gamma</m>)</xref> ist die Kurve <m>y = \lambda(x)</m> nach oben konvex, der Kurvenpunkt <m>2</m> liegt über der Sehne <m>\overline{13}</m> und es folgt für die Differenzenquotienten
+            <md>
+                <mrow>12 \gt 13 \gt 23,</mrow>
+            </md>
+            wenn
+            <md>
+                <mrow>ik = \frac{\lambda(x_k) - \lambda(x_i)}{x_k - x_i}</mrow>
+            </md>
+            gesetzt wird. Ist also auch <m>x_1 \lt x_4 \lt x_3</m>, so ist zugleich
+            <md>
+                <mrow>14 \gt 13 \gt 43,</mrow>
+            </md>
+            also
+            <md>
+                <mrow>14 \gt 23, \quad 12 \gt 43.</mrow>
+            </md>
+            In der ersten dieser Relationen nehme man <m>x_4 = x_1 - x_2 + x_3</m> zu <m>x_2</m> in bezug auf die Mitte von <m>x_1</m>, <m>x_3</m> symmetrisch; es kommt
+            <md>
+                <!-- Original: (ζ) -->
+                <mrow xml:id="hausdorff-1918-cond-zeta">\lambda(x_1 - x_2 + x_3) \gt \lambda(x_1) - \lambda(x_2) + \lambda(x_3) \qquad (x_1 \lt x_2 \lt x_3). \tag{$\zeta$}</mrow>
+            </md>
+            In der zweiten Relation nehme man, mit <m>\alpha \gt 1</m>, <m>x_4 = \alpha x_1</m> und <m>x_3 = \alpha x_2</m> an; es kommt
+            <md>
+                <!-- Original: (η) -->
+                <mrow xml:id="hausdorff-1918-cond-eta">\alpha \lambda(x_2) - \alpha \lambda(x_1) \gt \lambda(\alpha x_2) - \lambda(\alpha x_1) \qquad (x_1 \lt x_2,\ \alpha \gt 1). \tag{$\eta$}</mrow>
+            </md>
+            Die Funktion <m>\alpha \lambda(x) - \lambda(\alpha x)</m> nimmt also mit <m>x</m> zu und ist größer als ihr Grenzwert <m>0</m> für <m>x \to 0</m>, also
+            <md>
+                <!-- Original: (ϑ) -->
+                <mrow xml:id="hausdorff-1918-cond-vartheta">\alpha \lambda(x) \gt \lambda(\alpha x) \qquad (\alpha \gt 1). \tag{$\vartheta$}</mrow>
+            </md>
+            Setzt man in <xref ref="hausdorff-1918-cond-zeta" text="custom">(<m>\zeta</m>)</xref> <m>x_3 = x_2 + h</m>, so ist
+            <md>
+                <mrow>\lambda(x_1 + h) - \lambda(x_1) \gt \lambda(x_2 + h) - \lambda(x_2) \qquad (x_1 \lt x_2,\ h \gt 0),</mrow>
+            </md>
+            die Funktion <m>\lambda(x + h) - \lambda(x)</m> nimmt mit wachsendem <m>x</m> ab und ist kleiner als ihr Grenzwert <m>\lambda(h)</m> für <m>x \to 0</m>, also
+            <md>
+                <!-- Original: (ι) -->
+                <mrow xml:id="hausdorff-1918-cond-iota">\lambda(x_1 + x_2) \lt \lambda(x_1) + \lambda(x_2). \tag{$\iota$}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Nach dieser Vorbetrachtung wollen wir zeigen, daß es lineare abgeschlossene Mengen <m>A</m> von der Dimension <m>[\lambda(x)]</m>, d. h. mit endlichem positiven Maß <m>L(A)</m> gibt; <m>L(A)</m> ist <m>= \lim_{\varrho \to 0} L_\varrho(A)</m> und <m>L_\varrho(A)</m> die untere Grenze von <m>\sum \lambda(\alpha_n)</m>, wenn man <m>A</m> in Intervalle von Längen <m>\alpha_n \lt \varrho</m> einschließt.
+        </p>
+    </section>
+
+    <!-- Original: 10. -->
+    <section xml:id="hausdorff-1918-art-10">
+        <title/>
+
+        <p>
+            Wir nehmen eine Folge positiver Zahlen <m>\xi_0, \xi_1, \xi_2, \cdots</m> mit
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="hausdorff-1918-eq-1" number="yes">\xi_0 \gt 2 \xi_1, \quad \xi_1 \gt 2 \xi_2, \quad \cdots</mrow>
+            </md>
+            an. Aus dem abgeschlossenen Intervall <m>[0, \xi_0]</m> der <m>x</m>-Achse tilgen wir das mittlere offene, zweckmäßig mit <m>\beta\left(\frac{1}{2}\right)</m> zu bezeichnende Intervall von der <!-- page 169 (PDF 173) -->Länge <m>\xi_0 - 2\xi_1</m>; aus den verbleibenden beiden abgeschlossenen Intervallen von der Länge <m>\xi_1</m> tilgen wir je das mittlere offene Intervall von der Länge <m>\xi_1 - 2\xi_2</m> und nennen diese getilgten Intervalle links <m>\beta\left(\frac{1}{4}\right)</m>, rechts <m>\beta\left(\frac{3}{4}\right)</m>; aus den verbleibenden vier abgeschlossenen Intervallen von der Länge <m>\xi_2</m> tilgen wir je das mittlere offene Intervall von der Länge <m>\xi_2 - 2\xi_3</m> und nennen diese getilgten Intervalle von links nach rechts <m>\beta\left(\frac{1}{8}\right)</m>, <m>\beta\left(\frac{3}{8}\right)</m>, <m>\beta\left(\frac{5}{8}\right)</m>, <m>\beta\left(\frac{7}{8}\right)</m>; usw.
+        </p>
+
+        <!-- Original: an uncaptioned diagram, set in type and rules, page 169. Cropped from the scan (redrawing is a later job). -->
+        <figure xml:id="hausdorff-1918-fig-intervals">
+            <caption/>
+            <image source="hausdorff-1918-figure-1" width="70%">
+                <description><p>A horizontal segment from <m>0</m> at the left to <m>\xi_0</m> at the right. Two braces above it mark the left and the right closed interval, each labelled <m>\xi_1</m>; the open middle piece between them is labelled <m>\beta\left(\frac{1}{2}\right)</m> above. Under each of the two intervals of length <m>\xi_1</m>, three braces mark a left part <m>\xi_2</m>, a middle gap, labelled <m>\beta\left(\frac{1}{4}\right)</m> in the left interval and <m>\beta\left(\frac{3}{4}\right)</m> in the right, and a right part <m>\xi_2</m>; short strokes above the parts of length <m>\xi_2</m> mark the next, smaller intervals.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            So wird jeder dyadisch rationalen Zahl <m>y</m> zwischen <m>0</m> und <m>1</m> ein offenes Intervall <m>\beta(y)</m> zugeordnet, und nach Tilgung der offenen Menge <m>B = \sum \beta(y)</m> aus dem Grundintervall <m>[0, \xi_0]</m> verbleibt eine perfekte, nirgendsdichte Menge <m>A</m>, die sich für <m>n = 0, 1, 2, \cdots</m> in <m>2^n</m> Intervalle von der Länge <m>\xi_n</m> einschließen läßt und deren Maß <m>L(A)</m>, wegen <m>\xi_n \to 0</m>, daher höchstens gleich <m>\mathop{\mathrm{lim\,inf.}} 2^n \lambda(\xi_n)</m> ist. Wir wählen die <m>\xi_n</m> nun der Bedingung
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="hausdorff-1918-eq-2" number="yes">2^n \lambda(\xi_n) = 1</mrow>
+            </md>
+            entsprechend, wodurch <m>L \leqq 1</m> wird; diese Wahl ist zulässig, da <m>\lambda(x)</m> jeden positiven Wert einmal und nur einmal annimmt<!-- Original: footnote *), page 169 --><fn xml:id="hausdorff-1918-fn-simplification">Wir erinnern daran, daß diese Eigenschaft nur zur Vereinfachung dient und an sich unwesentlich ist; <m>L</m> hängt natürlich nur von dem schließlichen Verhalten der <m>\xi_n</m> für <m>n \to \infty</m> ab. Z. B. zerfällt <m>A</m> in zwei kongruente Hälften <m>A_1</m>, <m>A_2</m> links und rechts von <m>\beta\left(\frac{1}{2}\right)</m> und es ist <m>L(A) = L(A_1) + L(A_2) = 2L(A_1)</m>, also von <m>\xi_0</m> unabhängig, ebenso von beliebig vielen Anfangsgliedern der Folge <m>\xi_0, \xi_1, \cdots</m>.</fn> und wegen <xref ref="hausdorff-1918-cond-vartheta" text="custom">(<m>\vartheta</m>)</xref>
+            <md>
+                <mrow>\lambda(\xi_{n-1}) = 2 \lambda(\xi_n) \gt \lambda(2 \xi_n), \qquad \text{also } \xi_{n-1} \gt 2 \xi_n \text{ ist.}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Nun ist andererseits <m>L \geqq 1</m> zu beweisen. Unsere Konstruktion bestand darin, daß zwischen zwei Intervallen <m>\beta\left(\frac{k-1}{2^n}\right)</m> und <m>\beta\left(\frac{k}{2^n}\right)</m>, die aufeinanderfolgenden dyadischen Zahlen mit dem Nenner <m>2^n</m> entsprechen, ein Intervall von der Länge <m>\xi_n</m> frei blieb; nennt man also <m>u(y)</m> den linken, <m>v(y)</m> den rechten Endpunkt von <m>\beta(y)</m> (beide Punkte waren dem offenen Intervall nicht zuzurechnen), so ist
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="hausdorff-1918-eq-3" number="yes">u\left(\frac{k}{2^n}\right) - v\left(\frac{k-1}{2^n}\right) = \xi_n</mrow>
+            </md>
+            <!-- page 170 (PDF 174) -->
+            und dies gilt zunächst für <m>n \gt 1</m> und <m>k = 2, 3, \cdots, 2^n - 1</m>, aber auch für <m>k = 1</m>, <m>k = 2^n</m> und <m>n = 1</m>, <m>n = 0</m>, wenn man ergänzungsweise
+            <md>
+                <mrow>v(0) = 0, \quad u(1) = \xi_0</mrow>
+            </md>
+            setzt. Die Formel <xref ref="hausdorff-1918-eq-3"/>, die wir vereinfacht
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="hausdorff-1918-eq-4" number="yes">u(y_2) - v(y_1) = \xi_n</mrow>
+            </md>
+            schreiben, kann zur rekursiven Bestimmung dieser Intervall-Endpunkte dienen, denn eine dyadische Zahl <m>y = \frac{2k-1}{2^{n+1}}</m>, die in reduzierter Gestalt den Nenner <m>2^{n+1}</m> hat, ist arithmetisches Mittel ihrer <q>Nachbarzahlen</q>, d. h<!-- No full stop prints after "d. h" at the end of the line. --> zweier aufeinanderfolgender Zahlen <m>y_1 = \frac{k-1}{2^n}</m>, <m>y_2 = \frac{k}{2^n}</m> mit Nennern <m>2^n</m> und man hat nach <xref ref="hausdorff-1918-eq-3"/>
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="hausdorff-1918-eq-5" number="yes">u(y_2) - v(y) = u(y) - v(y_1) = \xi_{n+1}.</mrow>
+            </md>
+            Wir behaupten nun, daß das zwischen zwei Intervallen <m>\beta(y)</m>, <m>\beta(\eta)</m> für <m>y \lt \eta</m> freibleibende Stück
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="hausdorff-1918-eq-6" number="yes">\alpha = u(\eta) - v(y)</mrow>
+            </md>
+            die Ungleichung
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="hausdorff-1918-eq-7" number="yes">\lambda(\alpha) \geqq \eta - y</mrow>
+            </md>
+            erfüllt, die wir sogar in etwas erweitertem Umfange für <m>0 \leqq y \lt \eta \leqq 1</m> nachweisen wollen. Da sie in den niedrigsten Fällen (z. B. <m>y = 0</m>, <m>\eta = 1</m>, <m>\alpha = \xi_0</m>, <m>\lambda(\alpha) = 1</m>) unmittelbar verifiziert werden kann, so beweisen wir sie durch Rekursion für dyadische Zahlen mit Nennern <m>\leqq 2^{n+1}</m>, wenn sie für solche mit Nennern <m>\leqq 2^n</m> bereits feststeht. Es ist zu unterscheiden, ob nur <m>y</m> oder <m>\eta</m> oder beide den reduzierten Nenner <m>2^{n+1}</m> haben.
+        </p>
+
+        <p>
+            A) <m>y</m> habe den reduzierten Nenner <m>2^{n+1}</m>, <m>\eta</m> den Nenner <m>\leqq 2^n</m>. Sind <m>y_1</m>, <m>y_2</m> die wie oben bestimmten Nachbarzahlen von <m>y</m>, also <m>y_1 \lt y_2 \leqq \eta</m>, so ist
+            <md>
+                <mrow>u(y_2) - v(y_1) \amp = \xi_n,</mrow>
+                <mrow>u(y_2) - v(y) \amp = \xi_{n+1},</mrow>
+                <mrow>v(y) \amp = v(y_1) + \xi_n - \xi_{n+1},</mrow>
+                <mrow>\alpha \amp = \alpha^* - \xi_n + \xi_{n+1},</mrow>
+            </md>
+            wobei
+            <md>
+                <mrow>\alpha^* = u(\eta) - v(y_1) \geqq u(y_2) - v(y_1) = \xi_n.</mrow>
+            </md>
+            (Man beachte, daß, für <m>y \lt \eta</m>, <m>\beta(y)</m> links von <m>\beta(\eta)</m> liegt). Auf Grund von <xref ref="hausdorff-1918-cond-zeta" text="custom">(<m>\zeta</m>)</xref> in <xref ref="hausdorff-1918-art-9" text="custom">Nr. 9</xref> ist daher
+            <md>
+                <mrow>\lambda(\alpha) \geqq \lambda(\alpha^*) - \lambda(\xi_n) + \lambda(\xi_{n+1})</mrow>
+            </md>
+            und, weil für <m>\alpha^*</m> die Ungleichung <xref ref="hausdorff-1918-eq-7"/> bereits feststeht,
+            <md>
+                <mrow>\lambda(\alpha) \geqq (\eta - y_1) - \frac{1}{2^n} + \frac{1}{2^{n+1}} = \eta - y.</mrow>
+            </md>
+        </p>
+
+        <!-- page 171 (PDF 175) -->
+        <p>
+            B) <m>\eta</m> habe den reduzierten Nenner <m>2^{n+1}</m>, <m>y</m> den Nenner <m>\leqq 2^n</m>. Sind <m>\eta_1</m>, <m>\eta_2</m> die Nachbarzahlen von <m>\eta</m>, also <m>y \leqq \eta_1 \lt \eta_2</m>, so ist
+            <md>
+                <mrow>u(\eta_2) - v(\eta_1) \amp = \xi_n,</mrow>
+                <mrow>u(\eta) - v(\eta_1) \amp = \xi_{n+1},</mrow>
+                <mrow>u(\eta) \amp = u(\eta_2) - \xi_n + \xi_{n+1},</mrow>
+                <mrow>\alpha \amp = \alpha^* - \xi_n + \xi_{n+1},</mrow>
+            </md>
+            wobei
+            <md>
+                <mrow>\alpha^* = u(\eta_2) - v(y) \geqq u(\eta_2) - v(\eta_1) = \xi_n.</mrow>
+            </md>
+            Also wieder
+            <md>
+                <mrow>\lambda(\alpha) \amp \geqq \lambda(\alpha^*) - \lambda(\xi_n) + \lambda(\xi_{n+1})</mrow>
+                <mrow>\amp \geqq (\eta_2 - y) - \frac{1}{2^n} + \frac{1}{2^{n+1}} = \eta - y.</mrow>
+            </md>
+        </p>
+
+        <p>
+            C) <m>y</m> und <m>\eta</m> haben den reduzierten Nenner <m>2^{n+1}</m>. Sind <m>y_1</m>, <m>y_2</m> und <m>\eta_1</m>, <m>\eta_2</m> die Nachbarzahlen, also <m>y_1 \lt y_2 \leqq \eta_1 \lt \eta_2</m>, so wird wie oben
+            <md>
+                <mrow>v(y) \amp = v(y_1) + \xi_n - \xi_{n+1},</mrow>
+                <mrow>u(\eta) \amp = u(\eta_2) - \xi_n + \xi_{n+1},</mrow>
+                <mrow>\alpha \amp = \alpha^* - 2\xi_n + 2\xi_{n+1},</mrow>
+            </md>
+            wobei
+            <md>
+                <mrow>\alpha^* \amp = u(\eta_2) - v(y_1)</mrow>
+                <!-- The sign at the head of this line is a plain > (zoomed at 900 dpi). -->
+                <mrow>\amp \gt u(\eta_2) - v(\eta_1) + u(y_2) - v(y_1)</mrow>
+                <mrow>\amp = 2\xi_n.</mrow>
+            </md>
+            Nach den Ungleichungen <xref ref="hausdorff-1918-cond-zeta" text="custom">(<m>\zeta</m>)</xref>, <xref ref="hausdorff-1918-cond-eta" text="custom">(<m>\eta</m>)</xref> (für <m>\alpha = 2</m>) der vorigen Nr. wird also
+            <md>
+                <mrow>\lambda(\alpha) \amp \gt \lambda(\alpha^*) - \lambda(2\xi_n) + \lambda(2\xi_{n+1})</mrow>
+                <mrow>\amp \gt \lambda(\alpha^*) - 2\lambda(\xi_n) + 2\lambda(\xi_{n+1})</mrow>
+                <mrow>\amp \geqq (\eta_2 - y_1) - \frac{1}{2^{n-1}} + \frac{1}{2^n} = \eta - y.</mrow>
+            </md>
+            Damit ist der Beweis der Ungleichung <xref ref="hausdorff-1918-eq-7"/> erbracht.
+        </p>
+
+        <p>
+            Schließen wir nun <m>A</m> in zunächst offene Intervalle <m>\alpha_n \lt \varrho</m> ein mit
+            <md>
+                <mrow>\sum \lambda(\alpha_n) \lt L_\varrho + \varepsilon.</mrow>
+            </md>
+            Ohne die Summe links zu vergrößern, kann man sich mit einer endlichen Anzahl der <m>\alpha</m> begnügen (Borelscher Satz), kann diese durch abgeschlossene Intervalle, die Teile des Grundintervalls <m>[0, \xi_0]</m> sind, ersetzen, kann zwei übereinandergreifende oder zusammenstoßende <m>\alpha</m> nach <xref ref="hausdorff-1918-art-9" text="custom">Nr. 9</xref>, <xref ref="hausdorff-1918-cond-iota" text="custom">(<m>\iota</m>)</xref> durch ein einziges ersetzen und kann endlich ein <m>\alpha</m>, das in ein <m>\beta(y)</m> übergreift, (ohne <m>\beta(y)</m> ganz in seinem Innern zu enthalten), um das übergreifende Stück verkürzen. So bleiben schließlich <m>n + 1</m> Intervalle <m>\alpha_0, \alpha_1, \cdots, \alpha_n</m>, die zusammen mit gewissen Intervallen <m>\beta_1, \beta_2, \cdots, \beta_n</m> aus der Reihe der <!-- page 172 (PDF 176) --><m>\beta(y)</m> das Grundintervall einfach bedecken. Wenn diese letztere den dyadischen Zahlen <m>y_1, y_2, \cdots, y_n</m> entsprechen, so ist nach <xref ref="hausdorff-1918-eq-7"/>
+            <md>
+                <mrow>\lambda(\alpha_0) \amp \geqq y_1,</mrow>
+                <mrow>\lambda(\alpha_1) \amp \geqq y_2 - y_1,</mrow>
+                <mrow>\amp \cdots\cdots\cdots</mrow>
+                <mrow>\lambda(\alpha_{n-1}) \amp \geqq y_n - y_{n-1},</mrow>
+                <mrow>\lambda(\alpha_n) \amp \geqq 1 - y_n,</mrow>
+            </md>
+            also
+            <md>
+                <mrow>L_\varrho + \varepsilon \gt \sum \lambda(\alpha_i) \geqq 1,</mrow>
+            </md>
+            folglich
+            <md>
+                <mrow>L_\varrho \geqq 1 \geqq L \geqq L_\varrho, \quad \text{also} \quad L_\varrho = L = 1.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: unnumbered statement set in italics, page 172 -->
+        <theorem xml:id="hausdorff-1918-thm-dimension">
+            <statement>
+                <p>
+                    Die Menge <m>A</m> ist also von der Dimension <m>[\lambda(x)]</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            <em>Beispiele</em>: Um eine Menge von der Dimension <m>(p)</m> <m>(0 \lt p \lt 1)</m> zu erhalten, haben wir zu setzen <m>\lambda(x) = x^p</m>, welche Funktion für alle positiven <m>x</m> unseren Anforderungen genügt, sodann nach <xref ref="hausdorff-1918-eq-2"/>
+            <md>
+                <mrow>2^n \xi_n^p = 1,</mrow>
+                <mrow>\xi_n = \xi^n \quad \text{mit} \quad \xi = \left(\frac{1}{2}\right)^{\frac{1}{p}} \lt \frac{1}{2}.</mrow>
+            </md>
+            Um z. B. die Dimension <m>\frac{1}{2}</m> zu erhalten, hat man <m>\xi = \frac{1}{4}</m> zu wählen, d. h. jeweils die mittlere Hälfte der verbleibenden Intervalle zu tilgen. Bei gegebenem <m>\xi</m> <m>\left(0 \lt \xi \lt \frac{1}{2}\right)</m> bestimmt sich die Dimension zu
+            <md>
+                <mrow>p = \log 2 : \log \frac{1}{\xi};</mrow>
+            </md>
+            z. B. hat die klassische Cantorsche Menge, bei der jeweils das mittlere Drittel der Intervalle getilgt wird <m>\left(\xi = \frac{1}{3}\right)</m> die Dimension <m>p = \log 2 : \log 3 = 0{,}63093</m>.
+        </p>
+
+        <p>
+            Um eine Menge von der <q>unendlich kleinen</q> Dimension <m>(0, p)</m> der logarithmischen Skala zu bilden <m>(p \gt 0)</m>, ist
+            <md>
+                <mrow>\lambda(x) = 1 : \left(\log \frac{1}{x}\right)^p</mrow>
+            </md>
+            zu setzen, welche Funktion allerdings erst für hinreichend kleine <m>x</m> konvex ist, sodann von einem gewissen <m>n</m> ab
+            <md>
+                <mrow>\left(\log \frac{1}{\xi_n}\right)^p = 2^n,</mrow>
+                <mrow>\xi_n = e^{-\eta^n} \quad \text{mit} \quad \eta = 2^{\frac{1}{p}} \gt 1;</mrow>
+            </md>
+            die Forderung <xref ref="hausdorff-1918-eq-1"/>
+            <md>
+                <mrow>\xi_{n-1} : \xi_n \gt 2, \quad \eta^n - \eta^{n-1} \gt \log 2</mrow>
+            </md>
+            wird auch erst von einem gewissen <m>n</m> ab erfüllt.
+        </p>
+
+        <!-- page 173 (PDF 177) -->
+        <p>
+            Ersetzt man <xref ref="hausdorff-1918-eq-2"/> durch
+            <md>
+                <mrow>2^n \lambda(\xi_n) = L,</mrow>
+            </md>
+            so wird <m>L(A) = L</m>. Bringt man in die von <m>A</m> freigelassenen Intervalle <m>\beta(y)</m> wieder solche Mengen wie <m>A</m>, von derselben Dimension <m>[\lambda(x)]</m> und mit konvergenter Summe ihrer <m>L</m>-Maße, verfährt mit den danach freibleibenden Intervallen ebenso und setzt dies, mit endlicher Summe aller <m>L</m>-Maße, unbegrenzt fort, so erhält man eine Menge, die in jedem Intervall von der Dimension <m>[\lambda(x)]</m> ist.
+        </p>
+
+        <p>
+            Dagegen ist es nicht möglich, etwa eine Menge <m>A</m> zu bilden, deren Durchschnitt <m>A_0^a</m> mit dem Intervall <m>0 \leqq x \lt a</m> eine mit <m>a</m> monoton wachsende Dimension <m>[\lambda_a(x)]</m> hätte, in dem <xref ref="hausdorff-1918-p166-order" text="custom">S. 166</xref> erklärten Sinne, daß <m>\lim_{x \to 0} \frac{\lambda_b(x)}{\lambda_a(x)} = 0</m> für <m>b \gt a</m>. Denn konvergiert <m>a_n</m> wachsend nach <m>b</m>, so wäre <m>L_b(A_0^{a_n}) = 0</m> und, da das <m>L</m>-Maß aufsteigender Mengen nach dem ihrer Summe konvergiert (Carathéodory, Satz 13<!-- XREF: outside this book (Carathéodory, Über das lineare Maß von Punktmengen, Gött. Nachr. 1914, Satz 13) -->), auch <m>L_b(A_0^b) = 0</m>, also <m>A_0^b</m> nicht von der Dimension <m>[\lambda_b(x)]</m>. Wenn also die Dimension <m>[\lambda_a(x)]</m> überhaupt vorhanden und mit <m>a</m> veränderlich ist, so kommen in jedem noch so kleinen Intervall unvergleichbare Dimensionen vor.
+        </p>
+    </section>
+
+    <!-- Original: 11. -->
+    <section xml:id="hausdorff-1918-art-11">
+        <title/>
+
+        <p>
+            Definieren wir, zu der speziellen perfekten Menge <m>A</m> von <xref ref="hausdorff-1918-art-10" text="custom">Nr. 10</xref> zurückkehrend, in der Menge <m>B = \sum \beta(y)</m> die streckenweise konstante Funktion <m>\varphi(x)</m> durch
+            <md>
+                <mrow>\varphi(x) = y, \quad \text{wenn } x \text{ in } \beta(y) \text{ liegt.}</mrow>
+            </md>
+            Sind <m>x</m> und <m>\xi \gt x</m> zwei Stellen in <m>B</m>, so gehören sie entweder demselben <m>\beta(y)</m> an und es ist <m>\varphi(\xi) - \varphi(x) = 0</m>, oder sie gehören zu verschiedenen Intervallen <m>\beta(y)</m>, <m>\beta(\eta)</m> mit <m>y \lt \eta</m> und es ist dann
+            <md>
+                <mrow>\xi - x \gt u(\eta) - v(y) = \alpha,</mrow>
+            </md>
+            also nach <xref ref="hausdorff-1918-eq-7"/>
+            <md>
+                <mrow>\lambda(\xi - x) \gt \eta - y = \varphi(\xi) - \varphi(x),</mrow>
+            </md>
+            unter allen Umständen also
+            <md>
+                <mrow>0 \leqq \varphi(\xi) - \varphi(x) \lt \lambda(\xi - x) \quad \text{für} \quad x \lt \xi.</mrow>
+            </md>
+            Diese Funktion ist also in <m>B</m> gleichmäßig stetig und kann daher zu einer im Grundintervall <m>[0, \xi_0]</m>, in dem <m>B</m> dicht ist, stetigen Funktion <m>\varphi(x)</m> erweitert werden, für die allgemein
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="hausdorff-1918-eq-8" number="yes">0 \leqq \varphi(\xi) - \varphi(x) \leqq \lambda(\xi - x) \quad \text{für} \quad x \lt \xi</mrow>
+            </md>
+            gilt; sie ist monoton, nimmt mit wachsendem <m>x</m> nicht ab, läuft von <m>0</m> bis <m>1</m> und nimmt jeden ihrer Werte an mindestens einer Stelle von <m>A</m> an. Vermöge der Abbildung
+            <md>
+                <mrow>y = \varphi(x)</mrow>
+            </md>
+            wird das Intervall <m>0 \leqq y \leqq 1</m> eindeutiges (nicht umkehrbar eindeutiges) Bild des Intervalls <m>0 \leqq x \leqq \xi_0</m>, und einem Intervall <m>\alpha</m> der <m>x</m>-Achse ent<!-- page 174 (PDF 178) -->spricht nach <xref ref="hausdorff-1918-eq-8"/> ein Intervall <m>\gamma \leqq \lambda(\alpha)</m> der <m>y</m>-Achse. Diese Abbildung läßt den letzten Teil des Beweises in voriger Nr. noch etwas deutlicher hervortreten: schließt man <m>A</m> in Intervalle <m>\alpha_n</m> mit
+            <md>
+                <mrow>\sum \lambda(\alpha_n) \lt L_\varrho + \varepsilon</mrow>
+            </md>
+            ein, die wir dem Grundintervall angehörig annehmen, so müssen die entsprechenden Intervalle <m>\gamma_n</m> das ganze Intervall <m>0 \leqq y \leqq 1</m> bedecken, denn jedem <m>y</m> <m>(0 \leqq y \leqq 1)</m> entspricht mindestens eine Stelle <m>x</m> von <m>A</m>, deren Bild sie ist, und wenn <m>x</m> in <m>\alpha_n</m> liegt, liegt <m>y</m> in <m>\gamma_n</m>. Demnach ist <m>\sum \gamma_n \geqq 1</m>, um so mehr <m>\sum \lambda(\alpha_n) \geqq 1</m> und weiter wie oben.
+        </p>
+
+        <p>
+            Die inverse Funktion
+            <md>
+                <mrow>x = \psi(y)</mrow>
+            </md>
+            ist an den dyadisch rationalen Stellen zwischen <m>0</m> und <m>1</m> unendlich vieldeutig, sie bedeutet dort eben alle Werte von <m>u(y)</m> bis <m>v(y)</m> (beide inkl.), während <m>\psi(0) = 0</m> und <m>\psi(1) = \xi_0</m> ist. Sie läßt sich beiläufig folgendermaßen explizite darstellen: ist <m>y</m> <em>dyadisch irrational</em> und
+            <md>
+                <mrow>y = \frac{y_1}{2} + \frac{y_2}{2^2} + \cdots \qquad (y_n = 0, 1)</mrow>
+            </md>
+            ihre dyadische Entwicklung, so ist
+            <md>
+                <mrow>x = \psi(y) = y_1 \xi_0 + (y_2 - y_1) \xi_1 + (y_3 - y_2) \xi_2 + \cdots.</mrow>
+            </md>
+            Dies gilt auch noch für <m>y = 0</m>, <m>y = 1</m>; ist dagegen <m>y</m> dyadisch rational und <m>0 \lt y \lt 1</m>, so gestattet <m>y</m> zwei dyadische Entwicklungen, die eine mit Einsen, die andere mit Nullen endigend:
+            <md>
+                <mrow>y \amp = \frac{u_1}{2} + \frac{u_2}{2^2} + \cdots \amp \amp (u_n \to 1)</mrow>
+                <mrow>\amp = \frac{v_1}{2} + \frac{v_2}{2^2} + \cdots \amp \amp (v_n \to 0)</mrow>
+            </md>
+            und diesen entsprechen gerade die Endpunkte des Intervalls <m>\beta(y)</m>
+            <md>
+                <mrow>u(y) = u_1 \xi_0 + (u_2 - u_1) \xi_1 + (u_3 - u_2) \xi_2 + \cdots</mrow>
+                <mrow>v(y) = v_1 \xi_0 + (v_2 - v_1) \xi_1 + (v_3 - v_2) \xi_2 + \cdots.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Den Beweis dieser Behauptungen wollen wir unterdrücken; die Darstellung von <m>u(y)</m>, <m>v(y)</m> läßt sich wieder rekursiv mittels <xref ref="hausdorff-1918-eq-4"/>, <xref ref="hausdorff-1918-eq-5"/> verifizieren und daraus der Schluß auf <m>\psi(y)</m> ziehen.
+        </p>
+
+        <p>
+            Die Funktion <m>\varphi(x)</m> hat folgende einfache Bedeutung: ist <m>A_a^b</m> der Durchschnitt von <m>A</m> mit dem Intervall <m>J_a^b</m> <m>(a \leqq x \lt b)</m>, so ist
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="hausdorff-1918-eq-9" number="yes">\varphi(x) = L(A_0^x),</mrow>
+            </md>
+            wie man zunächst für die Punkte von <m>B = \sum \beta(y)</m> und auf Grund der Monotonie beider Funktionen allgemein erkennt. Denn liegt <m>x</m> in <m>\beta(y)</m> <!-- page 175 (PDF 179) -->mit <m>y = \frac{k}{2^n}</m>, so zerfällt durch die <m>\beta</m>-Intervalle, die den dyadischen Zahlen mit dem Nenner <m>2^n</m> entsprechen, <m>A</m> in <m>2^n</m> kongruente Stücke, jedes vom Maße <m>\frac{1}{2^n}</m>, und da links von <m>\beta(y)</m> <m>k</m> solche Stücke liegen, ist
+            <md>
+                <mrow>L(A_0^x) = \frac{k}{2^n} = y = \varphi(x).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 12. -->
+    <section xml:id="hausdorff-1918-art-12">
+        <title/>
+
+        <p>
+            Die Funktion <xref ref="hausdorff-1918-eq-9"/> läßt sich unter allgemeineren Voraussetzungen betrachten.<!-- Original: footnote *), page 175 --><fn xml:id="hausdorff-1918-fn-radon"><m>f(X) = L(AX)</m> ist für die bezüglich <m>L</m> meßbaren Mengen <m>X</m> eine absolut additive Mengenfunktion, <m>\varphi(x)</m> die zugeordnete Punktfunktion. Vgl. die Schrift von J. Radon, <articletitle>Theorie und Anwendungen der absolut additiven Mengenfunktionen</articletitle> (<pubtitle>Wiener Akad. Ber.</pubtitle> 122 (1913), S. 1295<ndash/>1438)<!-- The last digit of the year is blurred; it reads as 3 (compare the 3 and the 8 of "1438"), not 8 as the OCR has it. -->, die für die Behandlung Carathéodoryscher Maße noch mancherlei Stoff bietet. Statt der Abbildung <m>x^* = \varphi(x)</m> (vgl. dazu Radon, S. 1343<!-- The digits of "1343" are blurred; the second reads as 3, within the range 1295–1438. --><!-- XREF: outside this book (Radon, Theorie und Anwendungen der absolut additiven Mengenfunktionen, Wiener Akad. Ber. 122 (1913), S. 1343) -->) könnte man auch die eineindeutige Abbildung <m>x^* = x + \varphi(x)</m> heranziehen, auf die mich Herr Carathéodory brieflich aufmerksam machte.</fn> Das äußere Maß <m>L</m> möge für einzelne Punkte verschwinden, und es gebe über jeder Menge eine maßgleiche Borelsche Menge; <m>A</m> liege im Intervall <m>J_0^a</m> und habe positives (endliches) <m>L(A) = L</m>. <m>\varphi(x)</m> geht monoton von <m>0</m> bis <m>L</m>, wenn <m>x</m> von <m>0</m> bis <m>a</m> geht. Wegen der Meßbarkeit der Intervalle ist
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="hausdorff-1918-eq-10" number="yes">\varphi(\xi) - \varphi(x) = L(A_x^\xi) \qquad (x \lt \xi).</mrow>
+                <!-- The mark after "(x < ξ)" is small and soft; it reads as a full stop, not a comma. -->
+            </md>
+            insbesondere
+            <md>
+                <mrow>L - \varphi(x) = L(A_x^a).</mrow>
+            </md>
+            <m>\varphi(x)</m> ist stetig, denn nach einer schon erwähnten Eigenschaft der äußeren Masse<!-- As printed: "Masse" (ss), where the article elsewhere has "Maße". --> ist
+            <md>
+                <mrow>L(A_0^x) \to L(A_0^\xi), \quad L(A_x^a) \to L(A_\xi^a),</mrow>
+            </md>
+            wenn <m>x</m> wachsend resp. abnehmend nach <m>\xi</m> konvergiert.
+        </p>
+
+        <p>
+            Die Abbildung
+            <md>
+                <mrow>x^* = \varphi(x)</mrow>
+            </md>
+            ordnet jeder Menge <m>X</m> des Intervalls <m>[0, a]</m> eindeutig eine Bildmenge <m>X^*</m> des Intervalls <m>[0, L]</m> zu. Sie ist im allgemeinen nicht eindeutig umkehrbar, denn <m>\varphi(x)</m> kann (höchstens abzählbar viele) Konstanzintervalle haben; sind aber <m>X</m>, <m>Y</m> ohne gemeinsame Punkte, so haben <m>X^*</m>, <m>Y^*</m> höchstens abzählbar viele Punkte gemein. Mit einer Menge <m>X^*</m> ist ihr Urbild nicht eindeutig bestimmt, wohl aber ihr <em>größtes</em> Urbild <m>X</m>, d. h. die Menge <em>aller</em> Punkte <m>x</m>, deren Bilder in <m>X^*</m> fallen (sie enthält also von einem Konstanzintervall entweder keinen Punkt oder alle). Das Bild und das größte Urbild einer Borelschen Menge ist wieder eine solche.
+        </p>
+
+        <p>
+            Für ein Intervall <m>J</m> ist nach <xref ref="hausdorff-1918-eq-10"/>
+            <md>
+                <mrow>m(J^*) = L(AJ),</mrow>
+            </md>
+            wenn <m>m</m> das Lebesguesche äußere Linearmaß bezeichnet. Für eine beliebige Menge <m>X</m> gilt zunächst nur die <em>Ungleichung</em>
+            <!-- page 176 (PDF 180) -->
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="hausdorff-1918-eq-11" number="yes">m(X^*) \geqq L(AX),</mrow>
+            </md>
+            denn schließt man <m>X^*</m> in (dem Intervall <m>[0, L]</m> angehörige) Intervalle <m>J_n^*</m> ein mit
+            <md>
+                <mrow>\sum m(J_n^*) \lt m(X^*) + \varepsilon,</mrow>
+            </md>
+            so schließen die größten Urbildintervalle <m>J_n</m> die Menge <m>X</m> ein und es ist
+            <md>
+                <mrow>L(AX) \leqq \sum L(AJ_n) = \sum m(J_n^*).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Die <em>Gleichung</em>
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="hausdorff-1918-eq-12" number="yes">m(X^*) = L(AX)</mrow>
+            </md>
+            (deren linke Seite die obere Variation von <m>\varphi(x)</m> in <m>X</m> oder das obere Stieltjes-Lebesguesche Integral <m>\int_X d\varphi</m> ist) gilt aber gewiß in folgenden Fällen:
+        </p>
+
+        <p xml:id="hausdorff-1918-case12-alpha">
+            <m>\alpha</m>) wenn <m>X</m> eine Borelsche Menge ist. Denn ist <m>Y</m> deren Komplement in bezug auf ein Intervall <m>J</m>, so haben die Borelschen Mengen <m>X^*</m>, <m>Y^*</m> höchstens abzählbar viele Punkte gemein und es ist
+            <md>
+                <mrow>m(J^*) \amp = m(X^*) + m(Y^*)</mrow>
+                <mrow>\amp \geqq L(AX) + L(AY) \geqq L(AJ) = m(J^*),</mrow>
+            </md>
+            sodaß für <m>X</m> und <m>Y</m> in <xref ref="hausdorff-1918-eq-11"/> das Gleichheitszeichen gilt.
+        </p>
+
+        <p xml:id="hausdorff-1918-case12-beta">
+            <m>\beta</m>) wenn <m>X</m> Teilmenge von <m>A</m> ist. Denn ist <m>V</m> eine Borelsche Menge über <m>X</m> mit <m>L(V) = L(X)</m>, so liegt <m>AV</m> zwischen <m>X</m> und <m>V</m>, also auch <m>L(AV) = L(X)</m>, und man hat
+            <md>
+                <mrow>m(V^*) \geqq m(X^*) \geqq L(AX) = L(AV) = m(V^*).</mrow>
+            </md>
+        </p>
+
+        <p xml:id="hausdorff-1918-case12-gamma">
+            <m>\gamma</m>) Sie gilt für jedes <m>X</m> dann und nur dann, wenn <m>A</m> bezüglich <m>L</m> meßbar ist. Denn ist <m>B</m> das Komplement von <m>A</m> (inbezug auf das Grundintervall <m>[0, a]</m>) und gilt <xref ref="hausdorff-1918-eq-12"/> allgemein, so ist insbesondere
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="hausdorff-1918-eq-13" number="yes">m(B^*) = 0,</mrow>
+            </md>
+            und umgekehrt folgt hieraus für beliebiges <m>X</m>, wegen <xref ref="hausdorff-1918-case12-beta" text="custom">(<m>\beta</m>)</xref>
+            <md>
+                <mrow>m(X^*) = m((AX)^*) = L(AX).</mrow>
+            </md>
+            Aus <xref ref="hausdorff-1918-eq-13"/> wieder folgt die Existenz einer Borelschen Menge <m>V^*</m> über <m>B^*</m> mit <m>m(V^*) = 0</m>; ihr größtes Urbild <m>V</m> ist eine Borelsche Menge über <m>B</m> mit <m>L(AV) = 0</m> und deren Komplement <m>U</m> also eine Borelsche Menge <em>unter</em> <m>A</m> mit <m>L(U) = L(A)</m>, <m>A</m> ist bezüglich <m>L</m> meßbar; rückwärts führt dieser Schluß wieder zu <xref ref="hausdorff-1918-eq-13"/> zurück.
+        </p>
+
+        <p>
+            Wenn <m>A</m> bezüglich <m>L</m> meßbar ist, schließt man leicht aus <xref ref="hausdorff-1918-eq-12"/>, daß <m>AX</m> dann und nur dann bezüglich <m>L</m> meßbar ist, wenn <m>X^*</m> linear meßbar ist.
+        </p>
+
+        <!-- page 177 (PDF 181) -->
+        <p>
+            Wenn <m>L</m> gemäß <xref ref="hausdorff-1918-def-2" text="custom">Def. 2</xref> aus <m>\lambda(x)</m> entspringt, so ist auch die Funktion
+            <md>
+                <mrow>\varphi_\varrho(x) = L_\varrho(A_0^x)</mrow>
+            </md>
+            wegen einer nachherigen Anwendung bemerkenswert. Sie geht monoton von <m>0</m> bis <m>L_\varrho(A)</m>; wegen
+            <md>
+                <mrow>L_\varrho(X + Y) \leqq L_\varrho(X) + L_\varrho(Y)</mrow>
+            </md>
+            ist
+            <md>
+                <mrow>\varphi_\varrho(\xi) - \varphi_\varrho(x) \leqq L_\varrho(A_x^\xi) \qquad (x \lt \xi)</mrow>
+            </md>
+            und offenbar für <m>\xi - x \lt \varrho</m>
+            <md>
+                <mrow>L_\varrho(A_x^\xi) \leqq \lambda(\xi - x),</mrow>
+            </md>
+            woraus die Stetigkeit von <m>\varphi_\varrho(x)</m> folgt; die (von <m>\varrho</m> abhängige) Abbildung <m>x^* = \varphi_\varrho(x)</m> ordnet jedem Intervall <m>\alpha \lt \varrho</m> ein Bildintervall <m>\alpha^* \leqq \lambda(\alpha)</m> zu. Man schließt daraus beiläufig auf die Ungleichung
+            <md>
+                <mrow>m(X^*) \leqq L_\varrho(X)</mrow>
+            </md>
+            zwischen einer Menge und ihrem Bilde.
+        </p>
+    </section>
+
+    <!-- Original: 13. -->
+    <section xml:id="hausdorff-1918-art-13">
+        <title/>
+
+        <p>
+            Die Konstruktion ebener Mengen vorgeschriebener Dimension ist nicht ohne Schwierigkeit. Sei <m>A</m> eine Menge auf der <m>x</m>-Achse, <m>B</m> eine Menge auf der <m>y</m>-Achse, <m>C = A \times B</m> die ebene Menge der Punkte <m>(x, y)</m>, wo <m>x</m> die Menge <m>A</m> und <m>y</m> die Menge <m>B</m> durchläuft. Wir werden unter gewissen Einschränkungen beweisen, daß <m>C</m> von der Dimension <m>[\lambda(t) \mu(t)]</m> ist, wenn <m>A</m> von der Dimension <m>[\lambda(t)]</m> und <m>B</m> von der Dimension <m>[\mu(t)]</m> ist; die entsprechenden äußeren Maße von <m>A</m>, <m>B</m>, <m>C</m> seien <m>L</m>, <m>M</m>, <m>N</m>. Beide Funktionen <m>\lambda(t)</m>, <m>\mu(t)</m> seien wie in <xref ref="hausdorff-1918-art-9" text="custom">Nr. 9</xref> gewählt, insbesondere konvex.
+        </p>
+
+        <p>
+            <m>A</m> sei die spezielle perfekte Menge der <xref ref="hausdorff-1918-art-10" text="custom">Nr. 10</xref>, auf den durch
+            <md>
+                <mrow>2^m \lambda(\xi_m) = L</mrow>
+            </md>
+            bestimmten Intervallängen beruhend, während wir über <m>B</m> nichts weiter vorauszusetzen brauchen. Schließen wir <m>B</m> in Intervalle <m>\eta_n \lt \varrho</m> ein mit
+            <md>
+                <mrow>\sum \mu(\eta_n) \lt M + \varepsilon,</mrow>
+            </md>
+            wodurch <m>C</m> in die Mengen <m>C_n = A \times \eta_n</m> eingeschlossen wird. Wählen wir, <m>\varrho \leqq \xi_0</m> vorausgesetzt, zu jedem <m>n</m> den Index <m>m</m> derart, daß
+            <md>
+                <mrow>\xi_{m-1} \gt \eta_n \geqq \xi_m</mrow>
+            </md>
+            und schließen <m>A</m> in <m>2^m</m> Intervalle von der Länge <m>\xi_m</m> ein; dadurch wird <m>C_n</m> in <m>2^m</m> Rechtecke mit den Seiten <m>\xi_m</m>, <m>\eta_n</m> oder in <m>2^m</m> Kreise mit den Durchmessern <m>d_{mn} = \sqrt{\xi_m^2 + \eta_n^2}</m> eingeschlossen. Wegen <m>\xi_m \lt \frac{1}{2} \xi_{m-1}</m> ist
+            <md>
+                <mrow>d_{mn} \amp \leqq \sqrt{2}\, \eta_n \lt 2\varrho,</mrow>
+                <mrow>d_{mn} \amp \leqq \sqrt{\xi_m^2 + \xi_{m-1}^2} \lt \frac{\sqrt{5}}{2} \xi_{m-1},</mrow>
+            </md>
+            <!-- page 178 (PDF 182) -->
+            also nach <xref ref="hausdorff-1918-art-9" text="custom">Nr. 9</xref>, <xref ref="hausdorff-1918-cond-vartheta" text="custom">(<m>\vartheta</m>)</xref>
+            <md>
+                <mrow>\lambda(d_{mn}) \mu(d_{mn}) \lt \frac{\sqrt{5}}{2} \lambda(\xi_{m-1}) \cdot \sqrt{2}\, \mu(\eta_n).</mrow>
+            </md>
+            Daher folgt
+            <md>
+                <mrow>N_{2\varrho}(C) \amp \leqq \sum_n 2^m \lambda(d_{mn}) \mu(d_{mn})</mrow>
+                <mrow>\amp \lt \sum_n \sqrt{10}\, 2^{m-1} \lambda(\xi_{m-1}) \mu(\eta_n)</mrow>
+                <mrow>\amp = \sqrt{10}\, L \sum \mu(\eta_n) \lt \sqrt{10}\, L(M + \varepsilon),</mrow>
+            </md>
+            demnach
+            <md>
+                <mrow>N \leqq \sqrt{10}\, L M.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Um <m>N</m> nach unten abzuschätzen, nehmen wir <m>A</m>, <m>B</m> als abgeschlossene Mengen in den Intervallen <m>[0, \xi_0]</m>, <m>[0, \eta_0]</m> an und schließen <m>C</m> in Kreise <m>K_n</m> von Durchmessern <m>d_n \lt \varrho</m> ein mit
+            <md>
+                <mrow>\sum \lambda(d_n) \mu(d_n) \lt N_\varrho + \varepsilon;</mrow>
+            </md>
+            zu jedem Kreis gehört ein umschriebenes Quadrat mit achsenparallelen Seiten und dessen Durchschnitt <m>R_n</m> mit dem Grundrechteck <m>(0 \leqq x \leqq \xi_0,</m> <m>0 \leqq y \leqq \eta_0)</m>; <m>R_n</m> ist ein Rechteck mit Seiten <m>\alpha_n, \beta_n \leqq d_n</m>. Nehmen wir nun die am Ende voriger Nr. erwähnten Funktionen
+            <md>
+                <mrow>\varphi_\varrho(x) = L_\varrho(A_0^x), \quad \psi_\varrho(y) = M_\varrho(B_0^y).</mrow>
+            </md>
+            Durch
+            <md>
+                <mrow>u = \varphi_\varrho(x), \quad v = \psi_\varrho(y)</mrow>
+            </md>
+            wird <m>R_n</m> auf ein Rechteck der <m>uv</m>-Ebene abgebildet mit Seiten
+            <md>
+                <mrow>\gamma_n \leqq \lambda(\alpha_n), \quad \delta_n \leqq \mu(\beta_n),</mrow>
+            </md>
+            und diese Rechtecke müssen das ganze Rechteck
+            <md>
+                <mrow>0 \leqq u \leqq L_\varrho, \quad 0 \leqq v \leqq M_\varrho</mrow>
+            </md>
+            bedecken, da <m>\varphi_\varrho(x)</m> jeden Wert an mindestens einer Stelle von <m>A</m>, <m>\psi_\varrho(y)</m> jeden an einer Stelle von <m>B</m> annimmt. Also ist <m>\sum \gamma_n \delta_n \geqq L_\varrho M_\varrho</m> und um so mehr
+            <md>
+                <mrow>\sum \lambda(d_n) \mu(d_n) \amp \geqq \sum \lambda(\alpha_n) \mu(\beta_n)</mrow>
+                <mrow>\amp \geqq \sum \gamma_n \delta_n \geqq L_\varrho M_\varrho,</mrow>
+            </md>
+            also <m>N_\varrho \geqq L_\varrho M_\varrho</m> und
+            <md>
+                <mrow>N \geqq L M.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Kombinieren wir die erhaltenen Ungleichungen, so sehen wir z. B., daß <m>C</m> gewiß von der Dimension <m>[\lambda \mu]</m> wird, wenn <m>A</m> und <m>B</m> spezielle perfekte Mengen von der Art in <xref ref="hausdorff-1918-art-10" text="custom">Nr. 10</xref> sind, von den Dimensionen <m>[\lambda]</m>, <m>[\mu]</m>, die zu konvexen Funktionen gehören; so kann man der Menge <m>C</m> z. B. jede Dimension der logarithmischen Skala geben, die niedriger als <m>2</m> ist. Macht man diese Dimension höher als <m>1</m> und ergänzt die punkthafte Menge <m>C</m> (die keine zusammenhängende Teilmenge außer ihren einzelnen <!-- page 179 (PDF 183) -->Punkten hat) durch Hinzufügung von abzählbar vielen Strecken, die also das <m>N</m>-Maß <m>0</m> haben, zu einer einfachen Kurve<!-- Original: footnote *), page 179 --><fn xml:id="hausdorff-1918-fn-grundzuege">Vgl. z. B. meine <pubtitle>Grundzüge der Mengenlehre</pubtitle> (Leipzig 1914), S. 374.<!-- XREF: outside this book (Hausdorff, Grundzüge der Mengenlehre, Leipzig 1914, S. 374) --></fn>, so hat diese dasselbe <m>N</m>-Maß wie <m>C</m>: es gibt also ebene Jordansche Kurven, die von einer beliebigen Dimension zwischen <m>1</m> und <m>2</m> sind. Bekanntlich gibt es auch solche von der Dimension <m>2</m>, und in ähnlicher Weise wie man in diesem Falle verfährt oder wie für lineare Mengen am Schlusse von <xref ref="hausdorff-1918-art-10" text="custom">Nr. 10</xref> angedeutet ist, kann man auch ebene Jordansche Kurven erzeugen, von denen jeder Teilbogen von derselben Dimension zwischen <m>1</m> und <m>2</m> ist.
+        </p>
+
+        <p>
+            Mit drei konvexen Funktionen <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> und drei speziellen perfekten Mengen <m>A</m>, <m>B</m>, <m>C</m> (von der Art in <xref ref="hausdorff-1918-art-10" text="custom">Nr. 10</xref>) kann man eine räumliche Menge <m>A \times B \times C</m> von der Dimension <m>[\lambda \mu \nu]</m> bilden und entsprechende Schlüsse daran knüpfen.
+        </p>
+
+        <p>
+            Greifswald, März 1918.
+        </p>
+    </section>
 </chapter>
