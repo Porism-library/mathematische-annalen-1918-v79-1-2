@@ -206,8 +206,8 @@
             </md>
             von der sich leicht zeigen läßt, daß sie eine ganze Funktion ist. Für <m>|z| \lt 2^n</m> haben wir infolge <m>|\beta_h| \lt 1</m>
             <md>
-                <!-- The absolute-value bars round Phi(z) and the closing bar after phi_h(z) are worn away in the print (only specks remain); supplied, as the next display and the sense require. -->
-                <mrow>|\Phi(z)| \lt \sum_0^{\infty} |\varphi_h(z)|.</mrow>
+                <!-- Kept as printed: the page shows no absolute-value bars round Phi(z) and no closing bar after phi_h(z) (the gaps suggest bars that did not ink); the sense and the next display require |Phi(z)| < sum |phi_h(z)|. -->
+                <mrow>\Phi(z) \lt \sum_0^{\infty} |\varphi_h(z).</mrow>
             </md>
             Infolge <xref ref="gross-1918-eq-10"/> gilt
             <md>
@@ -251,7 +251,8 @@
         <p>
             Nach <xref ref="gross-1918-E2s" text="custom">E. 2*</xref>. haben wir anderseits
             <md>
-                <mrow>|\Phi_2(z)| \leqq \sum_{n} |\beta_{h_n}| \cdot |\varphi_{h_n}(z)| \leqq \sum |\varphi_{h_n}(z)| \lt \sum_{n} \mu^{h_n+1}</mrow>
+                <!-- Misprint kept as printed: the third member has phi_{i_n}(z); the sense requires phi_{h_n}(z). -->
+                <mrow>|\Phi_2(z)| \leqq \sum_{n} |\beta_{h_n}| \cdot |\varphi_{h_n}(z)| \leqq \sum |\varphi_{i_n}(z)| \lt \sum_{n} \mu^{h_n+1}</mrow>
             </md>
             und da die letzte Reihe wegen <m>\mu \lt 1</m> konvergiert, so konvergiert auch die Reihe für <m>\Phi_2(z)</m> auf unserem Strahle gleichmäßig und wir haben
             <md>
