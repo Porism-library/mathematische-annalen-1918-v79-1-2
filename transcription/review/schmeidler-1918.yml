@@ -1,0 +1,127 @@
+entry: schmeidler-1918
+decisions:
+  - pdf_page: 67
+    where: "I § 2, Satz IV, first line of the substitution g_1 = ..."
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: 'a_{m1}(y_m - \eta_m)'
+    corrected: 'a_{1m}(y_m - \eta_m)'
+    prints: '$a_{m1}(y_m - \eta_m)$'
+    means: '$a_{1m}(y_m - \eta_m)$'
+    reason: 'The first line holds the coefficients $a_{11}, \ldots, a_{1m}$ of $g_1$, as the last line $a_{m1}, \ldots, a_{mm}$ and the determinant (row index first) show.'
+    note: "the page image shows a_{m1} in the first line (the transcriber confirmed it at 600 dpi); the row-index-first pattern of the last line and of the determinant forces a_{1m}.The old 'As printed' comment has been removed. Left as printed: a second reviewer is not certain of the correction (The two printed rows disagree. Row 1 runs a_{11}..a_{m1}, which indexes by column. Row g_m runs a_{m1}..a_{mm}, which indexes by row. They cannot both be right. The determinant is the same either way, so it does not decide which. Changing row 1 to a_{1m} works, and so does changing row g_m to a_{1m}(y_1-eta_1)+...+a_{mm}. The row convention used later (z_i = a_{i1}..a_{im}, (14), (17)) favours a_{1m} here, but two different corrections would do)."
+    reading: 1
+    reader_note: The original prints $a_{m1}(y_m - \eta_m)$, perhaps a misprint for $a_{1m}(y_m - \eta_m)$. The first line holds the coefficients $a_{11}, \ldots, a_{1m}$ of $g_1$, as the last line $a_{m1}, \ldots, a_{mm}$ and the determinant (row index first) show.
+  - pdf_page: 68
+    where: "I § 2, Satz IV, display of the module N(y_1, ..., y_n)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '\mathfrak{N}(y_1, \cdots, y_n) = \bigl('
+    corrected: '\mathfrak{N}(y_1, \cdots, y_m) = \bigl('
+    prints: '$\mathfrak{N}(y_1, \cdots, y_n)$'
+    means: '$\mathfrak{N}(y_1, \cdots, y_m)$'
+    reason: 'Satz IV has only the $m$ variables $y_1, \ldots, y_m$, as the right-hand side shows.'
+    note: "the page shows y_n (read as n by the transcriber at 600 dpi); the right side and the whole theorem use y_1, ..., y_m only. The old 'As printed' comment has been removed."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 70
+    where: "I § 2, display (14), last line, first b-term"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: 'b_{mr}\mathfrak{z}_r + \cdots + b_{mr}'
+    corrected: 'b_{m1}\mathfrak{z}_1 + \cdots + b_{mr}'
+    prints: '$b_{mr}\mathfrak{z}_r + \cdots + b_{mr}\mathfrak{z}_r$'
+    means: '$b_{m1}\mathfrak{z}_1 + \cdots + b_{mr}\mathfrak{z}_r$'
+    reason: 'The first line of [[schmeidler-1918-eq-I-14]] and the matrix $(b_{ik})$ just below begin the row with $b_{m1}\mathfrak{z}_1$.'
+    note: "the page shows b_{mr}𝔷_r twice; the first line's pattern and the matrix (b_{m1} ... b_{mr}) force b_{m1}𝔷_1. The old 'As printed' comment has been removed."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 70
+    where: "I § 2, matrix product after (14), first factor (bottom row)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: 'a_{m1} \amp \cdots \amp a_{mm} \end{pmatrix}'
+    corrected: 'a_{r1} \amp \cdots \amp a_{rm} \end{pmatrix}'
+    prints: '$a_{m1} \cdots a_{mm}$'
+    means: '$a_{r1} \cdots a_{rm}$'
+    reason: 'The matrix $(a_{ik})$ defining $\mathfrak{z}_1, \ldots, \mathfrak{z}_r$ has the last row $a_{r1}, \ldots, a_{rm}$, and only an $r \times m$ factor times the $m \times r$ matrix $(b_{ik})$ gives the $r$-rowed unit matrix on the right.'
+    note: "the page shows a_{m1} ... a_{mm} as the bottom row; the 𝔷-system on PDF 69 has rows up to a_{r1} ... a_{rm}, and the text calls the product the r-reihige Einheitsmatrix, which an m-rowed first factor cannot give."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 70
+    where: "I § 2, display (17), row for x_{r+1} (first b-term)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "the page prints b_{r+1}𝔷_1 with no column index (compare b_{r+1 r}𝔷_r in the same row); the transcription had silently supplied the 1. Now transcribed as printed, b_{r+1}, with a correction proposed in the next decision. Checked on the 150-dpi page image only: the zoom command could not be run in this session."
+  - pdf_page: 70
+    where: "I § 2, display (17), row for x_{r+1} (first b-term)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: 'b_{r+1}\mathfrak{z}_1'
+    corrected: 'b_{r+1\,1}\mathfrak{z}_1'
+    prints: '$b_{r+1}\mathfrak{z}_1$'
+    means: '$b_{r+1\,1}\mathfrak{z}_1$'
+    reason: 'The coefficients in each row of [[schmeidler-1918-eq-I-17]] carry two indices, as $b_{r+1\,r}\mathfrak{z}_r$ in the same row does.'
+    note: "the column index 1 is missing on the page; every other coefficient of (14) and (17) has row and column indices."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 74
+    where: "Part II, Hilfssatz, matrix A × B, last row, right block, first entry"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "The full-size photograph (zoom sch74-bk1-target) clearly shows b_{k1}. The subscript letter is not worn: it has the tall ascender and looped bowl of the k in a_{lk}/a_{1k} beside it (sch74-bk1-cmp-k-right, sch74-bk1-cmp-n1-right). The page's real b_{n1}s, in the left block's last row (sch74-bk1-cmp-n1-left) and the right block's third row (sch74-bk1-cmp-n1-right), have a short n with no ascender. The transcription had silently supplied n1. It now prints b_{k1} as the page does, and the 'worn' comment has been removed. A correction is proposed in the next decision."
+  - pdf_page: 74
+    where: "Part II, Hilfssatz, matrix A × B, last row, right block, first entry"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 8
+    source: page
+    printed: 'a_{lk} b_{k1}'
+    corrected: 'a_{lk} b_{n1}'
+    prints: '$a_{lk} b_{k1}$'
+    means: '$a_{lk} b_{n1}$'
+    reason: 'The last row of each block of $A \times B$ multiplies by the last row $b_{n1}, \ldots, b_{nm}$ of $B$, as $a_{lk} b_{nm}$ at the end of the same row and $a_{l1} b_{n1}$ in the left block show.'
+    note: "the photograph clearly shows k1; the block structure of the Kronecker product (a_{lk} times the last row of B, which ends in b_{nm} in the same row) forces n1."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 76
+    where: "Part II, paragraph after display (13), \"indem wie als Matrix A\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: 'indem wie'
+    corrected: 'indem wir'
+    prints: '"wie"'
+    means: '"wir"'
+    note: "the page clearly prints \"wie\"; the verb \"ansehen\" needs the subject \"wir\". The old 'As printed' comment has been removed."
+  - pdf_page: 77
+    where: "Part II, display for l_γ (first line), just before (14)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: 'r_\alpha s_\gamma'
+    corrected: 'r_\alpha s_\beta'
+    prints: '$r_\alpha s_\gamma$'
+    means: '$r_\alpha s_\beta$'
+    reason: 'The sum runs over $\alpha + \beta = \gamma$, and the next line and [[schmeidler-1918-eq-II-14]] have $r_\alpha s_\beta$.'
+    note: "the page shows s_γ (the transcriber confirmed it at 800 dpi); the second line and (14) need s_β. The old 'As printed' comment has been removed."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "All eight findings checked on the page images. Seven slips of the original are proposed for correction (a_{m1}→a_{1m}, y_n→y_m, b_{mr}𝔷_r→b_{m1}𝔷_1, the a-matrix's last row, s_γ→s_β, \"wie\"→\"wir\"). One quietly supplied subscript in (17) is restored to the printed b_{r+1}, and a correction for it is proposed. In the Hilfssatz matrix the full-size photograph shows a clear b_{k1}. It is now transcribed as printed, with a correction to b_{n1} proposed; no questions remain."
