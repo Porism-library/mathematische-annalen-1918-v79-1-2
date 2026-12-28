@@ -390,6 +390,7 @@
                     </md>
                     <em>in rationalen nicht sämtlich verschwindenden Zahlen <m>r_1</m>, <m>r_2</m>, <m>\cdots</m>, <m>r_M</m> besteht; es seien ferner <m>k_1</m>, <m>k_2</m>, <m>\cdots</m>, <m>k_M</m> beliebige reelle Zahlen. Dann gibt es zu jedem <m>\varepsilon' \gt 0</m> eine reelle Zahl <m>t_0</m> sowie <m>M</m> ganze Zahlen <m>g_1</m>, <m>g_2</m>, <m>\cdots</m>, <m>g_M</m> derart, daß die <m>M</m> Ungleichungen</em>
                     <md>
+                        <!-- Neither absolute-value bar prints; a blank gap stands before <. Read with bars, as the theorem needs and as the inequality is printed further down the page. -->
                         <mrow>|L_m t_0 - k_m - g_m| \lt \varepsilon' \qquad (m = 1, 2, \cdots, M)</mrow>
                     </md>
                     <em>zugleich erfüllt sind.</em>
@@ -423,6 +424,7 @@
                     Hieraus ergibt sich nun weiter
                     <md>
                         <!-- The first denominator is worn and could be taken for a 2; the sum ε/3 + 2ε/3 = ε requires the 3 it is read as. -->
+                        <!-- The opening absolute-value bar before f does not print; only the closing bar shows. Read with both bars. -->
                         <mrow>|f(\sigma_0 + it_0) - u| \lt \frac{\varepsilon}{3} + \frac{2\varepsilon}{3} = \varepsilon,</mrow>
                     </md>
                     womit der <xref ref="bohr-1918-thm-1" text="custom">Satz I</xref> bewiesen ist.
@@ -467,7 +469,7 @@
             <md>
                 <mrow>\xi_1 = \cos(ix_1), \quad \xi_2 = \sin(ix_2), \quad \xi_3 = \frac{1 - 2e^{-x_3}}{2 - e^{-x_3}}</mrow>
             </md>
-            <em>unabhängig voneinander</em> die Intervalle <m>-1 \leqq \xi_1 \leqq 1</m>, <m>-1 \leqq \xi_2 \leqq 1</m> und den Kreis <m>|\xi_3| = 1</m>, und es ist somit die gesuchte Menge <m>U</m> mit der Menge aller Werte identisch, welche die Funktion
+            <em>unabhängig voneinander</em> die Intervalle <m>-1 \leqq \xi_1 \leqq 1</m><!-- The lower bars of both signs around ξ_1 are faint here; read as ≦, as the same interval is printed clearly two lines below. -->, <m>-1 \leqq \xi_2 \leqq 1</m> und den Kreis <m>|\xi_3| = 1</m>, und es ist somit die gesuchte Menge <m>U</m> mit der Menge aller Werte identisch, welche die Funktion
             <md>
                 <mrow>G(\xi_1, \xi_2, \xi_3) = \xi_1 - \frac{1}{2} i \xi_2 (1 + \xi_1) + \xi_3</mrow>
             </md>

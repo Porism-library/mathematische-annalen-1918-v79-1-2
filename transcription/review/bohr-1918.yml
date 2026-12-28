@@ -1,0 +1,21 @@
+entry: bohr-1918
+decisions:
+  - pdf_page: 148
+    where: "Proof of Satz 1, Kronecker's theorem, display after 'die M Ungleichungen'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "Neither bar prints at the largest zoom, but a blank gap stands before <. The theorem needs the absolute value, and the page prints the same inequality with bars further down. Kept the bars and added a source comment saying what the page shows."
+  - pdf_page: 148
+    where: "Proof of Satz 1, last display before 'womit der Satz I bewiesen ist'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "Only the closing bar prints. The opening bar before f is plainly intended (compare the earlier |f(σ_0+it_0) − u| < ε). Kept the bars and added a source comment."
+  - pdf_page: 149
+    where: "§ 3 Beispiel, 'die Intervalle −1 ≦ ξ_1 ≦ 1'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "The lower bars of the two signs around ξ_1 are faint, but traces show. The same interval is printed clearly with ≦ two lines below, and the closed triangle needs ≦. Kept \\leqq and added a source comment."
+summary: "All three findings are marks that failed to print on PDF 148–149: two absolute-value bars and the lower bars of a pair of ≦ signs. The sense and the same formulas printed nearby settle each one. The transcription's readings are kept, and source comments now record what the page shows. No other changes."
