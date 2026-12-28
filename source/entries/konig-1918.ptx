@@ -25,15 +25,16 @@
         </p>
 
         <p>
-            In einem I. Abschnitt betrachte ich Systeme von <m>n</m> Funktionen <m>(n \geqq 1)</m> <m>y = (y_1, y_2, \cdots, y_n)</m>, welche auf <m>n</m> geeignet zerschnittenen Blättern <m>E_i'</m> <m>(i = 1, 2, \cdots, n)</m> (s. die Skizze in <xref ref="konig-1918-sec-1" text="custom">§ 1</xref>) eindeutig und bis auf Pole regulär ausgebreitet sind und beim Umlauf um die Punkte <m>a_1</m>, <m>a_2</m>, <m>\cdots</m>, <m>a_s</m> lineare homogene Substitutionen <m>A_1</m>, <m>A_2</m>, <m>\cdots</m>, <m>A_s</m> erfahren. Statt von dem System <m>(y_1, y_2, \cdots, y_n)</m> spreche ich kürzer von <q>der Funktion <m>y</m></q>. Alle Funktionen mit denselben Substitutionen <m>A</m> bilden nach Riemann eine Klasse <m>(K)</m>; die <em>Klasseneigenschaft</em> besteht darin, daß mit <m>y</m>, <m>y^{(1)}</m>, <m>y^{(2)}</m> auch <m>y^{(1)} + y^{(2)}</m>, <m>R(z) \cdot y</m>, <m>\frac{dy}{dz}</m> in <m>(K)</m> vorkommt, wenn <m>R(z)</m> eine rationale Funktion ist. Die Funktionen <m>\breve{y} = (\breve{y}_1, \breve{y}_2, \cdots, \breve{y}_n)</m>, welche die komplementären Substitutionen <m>\breve{A} = (A^{-1})</m> erfahren, bilden die komplementäre Klasse <m>(\breve{K})</m>. Außer den Funktionen betrachte ich auch ihre Integrale bzw. die zugehörigen Differentiale <m>y\,dz</m> und <m>\breve{y}\,dz</m>. Ich erinnere aus den vorangehenden Arbeiten an die Begriffsbildungen und Sätze, soweit sie für das Folgende nötig sind.
+            In einem I. Abschnitt betrachte ich Systeme von <m>n</m> Funktionen <m>(n \geqq 1)</m> <m>y = (y_1, y_2, \cdots, y_n)</m>, welche auf <m>n</m> geeignet zerschnittenen Blättern <m>E_i'</m> <m>(i = 1, 2, \cdots, n)</m> (s. die Skizze in <xref ref="konig-1918-sec-1" text="custom">§ 1</xref>) eindeutig und bis auf Pole regulär ausgebreitet sind und beim Umlauf um die Punkte <m>a_1</m>, <m>a_2</m>, <m>\cdots</m>, <m>a_s</m> lineare homogene Substitutionen <m>A_1</m>, <m>A_2</m>, <m>\cdots</m>, <m>A_s</m> erfahren. Statt von dem System <m>(y_1, y_2, \cdots, y_n)</m> spreche ich kürzer von <q>der Funktion <m>y</m></q>. Alle Funktionen mit denselben Substitutionen <m>A</m> bilden nach Riemann eine Klasse <m>(K)</m>; die <em>Klasseneigenschaft</em> besteht darin, daß mit <m>y</m>, <m>y^{(1)}</m>, <m>y^{(2)}</m> auch <m>y^{(1)} + y^{(2)}</m>, <m>R(z) \cdot y</m>, <m>\frac{dy}{dz}</m> in <m>(K)</m> vorkommt, wenn <m>R(z)</m> eine rationale Funktion ist. Die Funktionen <m>\breve{y} = (\breve{y}_1, \breve{y}_2, \cdots, \breve{y}_n)</m>, welche die komplementären Substitutionen <m>\breve{A} = \bigl(\overline{A^{-1}}\bigr)</m> erfahren, bilden die komplementäre Klasse <m>(\breve{K})</m>. Außer den Funktionen betrachte ich auch ihre Integrale bzw. die zugehörigen Differentiale <m>y\,dz</m> und <m>\breve{y}\,dz</m>. Ich erinnere aus den vorangehenden Arbeiten an die Begriffsbildungen und Sätze, soweit sie für das Folgende nötig sind.
         </p>
 
         <p>
             In einem II. Abschnitt werden die einfachsten Funktionen von <m>(K)</m> und zwar sämtliche, aus denen sich jede andere Funktion linear und homogen aufbauen läßt, die <q><em>Elementarfunktionen von <m>(K)</m></em></q> aufgestellt. Es gehört im allgemeinen zu jeder Stelle von den <m>n</m> Blättern, z. B. <m>\mathfrak{d}_\delta</m>, wo <m>\delta</m> eine Zahl der Reihe <m>1, 2, \cdots, n</m> ist, eine unbegrenzte Reihe von Elementarfunktionen der Ordnung <m>h = 1, 2, \cdots</m> in inf. <m>\underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(h)}}(z, \mathfrak{d}_\delta)</m>, welche bei <m>\mathfrak{d}_\delta</m> (d. h. für <m>z = d</m> und <m>i = \delta</m>) einen Pol der Ordnung <m>h</m> besitzen; sie sind völlig eindeutig algebraisch charakterisiert und haben bei gewissen, in <m>\mathfrak{M}</m> bzw. <m>\mathfrak{N}</m> vereinigten Stellen höchstens Pole bzw. mindestens Nullstellen
             <!-- page 78 (PDF 82) -->
-            1. Ordnung. Für die Klasse <m>(\breve{K})</m> haben wir die entsprechenden Elementarfunktionen <m>\underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\breve{\mathfrak{E}}_k^{(h)}}(x, \mathfrak{b}_\beta)</m> <m>(k = 1, 2, \cdots, n)</m> usw. <mdash/> Ebenso werden für die Differentiale die einfachsten Bausteine, die <q><em>Elementardifferentiale</em></q> aufgestellt:
+            <!-- In the Einleitung (PDF 82, 84) the point b_β is printed as an italic b, beside the Fraktur 𝔡_δ; from § 4 on it is Fraktur 𝔟_β. Kept as printed. -->
+            1. Ordnung. Für die Klasse <m>(\breve{K})</m> haben wir die entsprechenden Elementarfunktionen <m>\underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\breve{\mathfrak{E}}_k^{(h)}}(x, b_\beta)</m> <m>(k = 1, 2, \cdots, n)</m> usw. <mdash/> Ebenso werden für die Differentiale die einfachsten Bausteine, die <q><em>Elementardifferentiale</em></q> aufgestellt:
             <md>
-                <mrow>\frac{d\underset{\breve{\mathfrak{N}},\breve{\mathfrak{M}}}{\mathfrak{F}_i^{(h)}}(z_t, \mathfrak{b}_\beta)}{dz}\,\frac{dz}{dt} \quad \text{usw. für } (K), \qquad \frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_k^{(h)}}(x_\tau, \mathfrak{d}_\delta)}{dx}\,\frac{dx}{d\tau} \quad \text{usw. für } (\breve{K}).</mrow>
+                <mrow>\frac{d\underset{\breve{\mathfrak{N}},\breve{\mathfrak{M}}}{\mathfrak{F}_i^{(h)}}(z_t, b_\beta)}{dz}\,\frac{dz}{dt} \quad \text{usw. für } (K), \qquad \frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_k^{(h)}}(x_\tau, \mathfrak{d}_\delta)}{dx}\,\frac{dx}{d\tau} \quad \text{usw. für } (\breve{K}).</mrow>
             </md>
         </p>
 
@@ -54,6 +55,7 @@
         <p>
             In einem IV. Abschnitt wird der <em>Zusammenhang zwischen allen Elementarfunktionen und -Differentialen von zwei Variabeln und gleicher Ordnung untereinander</em>, d. i. im wesentlichen der Zusammenhang zwischen (s. <xref ref="konig-1918-sec-12" text="custom">§ 12</xref>).
             <!-- The left-hand subscripts under F in the third line print without visible breves here (on PDF 82 the same differential has them); kept as the page shows (see notes). -->
+            <!-- In the third line a small tick stands over the top right of z in (z, x) and looks like a prime; the argument is (z, x) as in the lines above, so it is read as a blemish. -->
             <md>
                 <mrow>\amp \underset{\mathfrak{M},\mathfrak{N}}{E_{ik}^{(h+1)}}(z, x) \amp\amp \text{und} \amp\amp \frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{F}_{ki}^{(h+1)}}(x, z)}{dx},</mrow>
                 <mrow>\amp \underset{\mathfrak{M},\mathfrak{N}}{E_{ik}^{(h+1)}}(z, x) \amp\amp \text{und} \amp\amp \underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\breve{E}_{ki}^{(h+1)}}(x, z),</mrow>
@@ -73,7 +75,7 @@
         <p>
             In einem VI. Abschnitt suche ich den Koeffizienten von <m>t^r \tau^s</m> und gelange dadurch zu den <term>Reziprozitätstheoremen 1., 2., 3. Art</term> <m>\mathrm{I}_{h+1}</m>,
             <!-- page 80 (PDF 84) -->
-            <m>\mathrm{II}_{h+1}</m>, <m>\mathrm{III}_{h+1}</m>, welche die <em>Zusammenhänge zwischen den Entwicklungkoeffizienten der Elementarfunktionen und -Differentiale</em> liefern. Das Theorem <m>\mathrm{I}_1</m> besagt insbesondere: Der <m>r^{\text{te}}</m> Entwicklungskoeffizient der zur Stelle <m>\mathfrak{d}_\delta</m> gehörigen Elementarfunktion <m>(s+1)^{\text{ter}}</m> Ordnung an der Stelle <m>\mathfrak{b}_\beta</m> ist entgegengesetzt gleich dem <m>s^{\text{ten}}</m> Entwicklungskoeffizienten des zu <m>\mathfrak{b}_\beta</m> gehörigen Elementardifferentials <m>(r+1)^{\text{ter}}</m> Ordnung an der Stelle <m>\mathfrak{d}_\delta</m>. Bemerkenswert ist dazu das Korollar <m>\mathrm{I}_1^*</m>.
+            <m>\mathrm{II}_{h+1}</m>, <m>\mathrm{III}_{h+1}</m>, welche die <em>Zusammenhänge zwischen den Entwicklungkoeffizienten der Elementarfunktionen und -Differentiale</em> liefern. Das Theorem <m>\mathrm{I}_1</m> besagt insbesondere: Der <m>r^{\text{te}}</m> Entwicklungskoeffizient der zur Stelle <m>\mathfrak{d}_\delta</m> gehörigen Elementarfunktion <m>(s+1)^{\text{ter}}</m> Ordnung an der Stelle <m>b_\beta</m> ist entgegengesetzt gleich dem <m>s^{\text{ten}}</m> Entwicklungskoeffizienten des zu <m>b_\beta</m> gehörigen Elementardifferentials <m>(r+1)^{\text{ter}}</m> Ordnung an der Stelle <m>\mathfrak{d}_\delta</m>. Bemerkenswert ist dazu das Korollar <m>\mathrm{I}_1^*</m>.
         </p>
 
         <p>
@@ -478,7 +480,7 @@
                 eindeutig so festgelegt werden, daß <mdash/> <m>\varkappa = 1, 2, \cdots, \breve{\sigma}</m> <mdash/>
                 <!-- The sign in the second case is the old not-equal sign (=|=), written \neq. -->
                 <md>
-                    <mrow xml:id="konig-1918-eq-17" number="yes">\left.\frac{d\underset{\mathfrak{M}}{\breve{\psi}_{\mu_\varkappa}^{(\mathfrak{m}_j, \mu_j)}}\bigl(\overset{m_\varkappa}{x}_\tau\bigr)}{d\tau}\right|_{\tau = 0} = \begin{cases} 1 \\ 0 \end{cases} \text{für} \quad \begin{matrix} \varkappa = j \\ \varkappa \neq j \end{matrix} \qquad \text{wird.}</mrow>
+                    <mrow xml:id="konig-1918-eq-17" number="yes">\left.\frac{d\breve{\psi}_{\mu_\varkappa}^{(\mathfrak{m}_j, \mu_j)}\bigl(\overset{\mathfrak{m}_\varkappa}{x}_\tau\bigr)}{d\tau}\right|_{\tau = 0} = \begin{cases} 1 \\ 0 \end{cases} \text{für} \quad \begin{matrix} \varkappa = j \\ \varkappa \neq j \end{matrix} \qquad \text{wird.}</mrow>
                 </md>
                 <!-- The footnote mark *) stands after "wird." at the end of display (17); it is placed here, after the display. --><!-- Original: footnote *), page 91 --><fn xml:id="konig-1918-fn-weierstrass-hxy">Im algebraischen Fall bei Weierstraß a. a. O. 2. Kap. mit <m>H(xy)_\alpha \frac{dx}{d\tau}</m> bezeichnet; vgl. auch Brill-Noether, a. a. O. S. 421.<!-- XREF: outside this book (Weierstraß, Werke Bd. IV, 2. Kap.; Brill-Noether, Jahresbericht DMV Bd. III, S. 421) --></fn>
             </p>
@@ -583,7 +585,7 @@
             <p>
                 4.
                 <md>
-                    <mrow>d\underset{\breve{\mathfrak{N}},\breve{\mathfrak{M}}}{\mathfrak{F}_i^{(h)}}(z, \breve{\mathfrak{m}}_{\breve{\mu}}), \quad h = 0, 1, 2, \cdots \quad \text{und} \quad d\mathfrak{F}^{(0)} = d\underset{\breve{\mathfrak{M}}}{\psi_i^{(\breve{\mathfrak{m}})}}(z),</mrow>
+                    <mrow>d\underset{\breve{\mathfrak{N}},\breve{\mathfrak{M}}}{\mathfrak{F}_i^{(h)}}(z, \breve{\mathfrak{m}}_{\breve{\mu}}), \quad h = 0, 1, 2, \cdots \quad \text{und} \quad d\mathfrak{F}^{(0)} = d\psi_i^{(\breve{\mathfrak{m}})}(z),</mrow>
                 </md>
             </p>
 
@@ -953,8 +955,9 @@
                 </md>
                 eine quadratische Matrix von Funktionen zweier in <m>E'</m> veränderlichen Größen <m>x</m>, <m>z</m>, welche folgende Eigenschaften besitzt: Bei festem <m>i</m> und <m>z</m> ist die Spalte <m>\frac{d\breve{F}_{ki}^{(h)}}{dx}\,\frac{dx}{d\tau}</m> ein Differential der Klasse <m>(\breve{K})</m>; bei festem <m>k</m> und und <m>x</m> ist die Zeile <m>\frac{d\breve{F}_{ki}^{(h)}}{dx}</m> eine Funktion der Klasse <m>(K)</m>. In ersterer Abhängigkeit betrachtet (für jedes beliebige <m>i</m> und jede beliebige, von Spurpunkten der in <m>\mathfrak{N}</m>, <m>\mathfrak{M}</m>, <m>\{\mathfrak{A}\}</m>, <m>\{\mathfrak{P}_\infty\}</m> enthaltenen Punkte verschiedene Stelle <m>z</m> von <m>E'</m>) verhalte sich das Differential von <m>(\breve{K})</m>
                 <!-- The marks over F in (39), (41)-(43) and § 10 are set over a wide arc under-brace spanning "dF"; written here with \overset over \breve. -->
+                <!-- In (39) a dash, printed like the separating dashes in § 5, stands between the closing brace and the definition of dF at the right; kept as "-". -->
                 <md>
-                    <mrow xml:id="konig-1918-eq-39" number="yes">\left\{\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{F}_{ki}^{(h)}}(x_\tau, z)}{d\tau},\ \frac{d\underset{\mathfrak{N},\mathfrak{M}}{\overset{\breve{a},-}{\breve{F}}{}_{ki}^{(h)}}\bigl(\overset{a}{x}_\tau, z\bigr)}{d\tau}\right\} \qquad d\overset{\breve{a},-}{\breve{F}}_k(x) = \breve{L}^{-1}\,d\breve{F}_k(x)</mrow>
+                    <mrow xml:id="konig-1918-eq-39" number="yes">\left\{\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{F}_{ki}^{(h)}}(x_\tau, z)}{d\tau},\ \frac{d\underset{\mathfrak{N},\mathfrak{M}}{\overset{\breve{a},-}{\breve{F}}{}_{ki}^{(h)}}\bigl(\overset{a}{x}_\tau, z\bigr)}{d\tau}\right\} \quad - \quad d\overset{\breve{a},-}{\breve{F}}_k(x) = \breve{L}^{-1}\,d\breve{F}_k(x)</mrow>
                 </md>
                 folgendermaßen: bei <m>\mathfrak{N}</m> hat es höchstens Pole 1. Ordnung, bei <m>\mathfrak{M}</m> mindestens Nullstellen 1. Ordnung; sonst ist es überall regulär außer für <m>x = z</m> und <m>k = i</m>, wo seine Entwicklung lautet:
                 <md>
@@ -1169,7 +1172,7 @@
             </p>
 
             <p>
-                Für <m>h = 1</m> stellt <m>\frac{d\underset{\mathfrak{N},\mathfrak{M};\breve{\mathfrak{N}},\breve{\mathfrak{M}}}{\breve{\mathsf{F}}_k^{(2)}}(x, z)}{dx}</m> die Verallgemeinerung der Weierstraßschen Funktion <m>G(xy, x'y')</m> im algebraischen Fall dar.<!-- Original: footnote *), page 106 --><fn xml:id="konig-1918-fn-weierstrass-269">S. Weierstraß a. a. O. S. 269 ff. oder Brill-Noether, a. a. O. S. 427. <m>\frac{d\underset{\mathfrak{M}}{\breve{\psi}_k^{(\mathfrak{m})}}(x)}{dx}</m> entsprechen bei Weierstraß die Funktionen <m>H(xy)_\alpha</m>; <m>\frac{d\underset{\breve{\mathfrak{N}},\breve{\mathfrak{M}}}{\mathfrak{F}_i^{(2)}}(z, \mathfrak{m}_\mu)}{dz}</m> die Funktionen <m>H'(xy)_\alpha</m>; überdies wird da <m>\breve{\mathfrak{M}} = \mathfrak{M}</m>, <m>\breve{\mathfrak{N}} = \mathfrak{N}</m> gewählt. Vgl. hierzu die Anmerkung am Schluß von <xref ref="konig-1918-sec-3" text="custom">§ 3</xref>.<!-- XREF: outside this book (Weierstraß, Werke Bd. IV, S. 269 ff.; Brill-Noether, Jahresbericht DMV Bd. III, S. 427) --></fn>
+                Für <m>h = 1</m> stellt <m>\frac{d\underset{\mathfrak{N},\mathfrak{M};\breve{\mathfrak{N}},\breve{\mathfrak{M}}}{\breve{\mathsf{F}}_k^{(2)}}(x, z)}{dx}</m> die Verallgemeinerung der Weierstraßschen Funktion <m>G(xy, x'y')</m> im algebraischen Fall dar.<!-- Original: footnote *), page 106 --><fn xml:id="konig-1918-fn-weierstrass-269">S. Weierstraß a. a. O. S. 269 ff. oder Brill-Noether, a. a. O. S. 427<!-- No full stop after "427" on the page; kept as printed. --> <m>\frac{d\underset{\mathfrak{M}}{\breve{\psi}_k^{(\mathfrak{m})}}(x)}{dx}</m> entsprechen bei Weierstraß die Funktionen <m>H(xy)_\alpha</m>; <m>\frac{d\underset{\breve{\mathfrak{N}},\breve{\mathfrak{M}}}{\mathfrak{F}_i^{(2)}}(z, \mathfrak{m}_\mu)}{dz}</m> die Funktionen <m>H'(xy)_\alpha</m>; überdies wird da <m>\breve{\mathfrak{M}} = \mathfrak{M}</m>, <m>\breve{\mathfrak{N}} = \mathfrak{N}</m> gewählt. Vgl. hierzu die Anmerkung am Schluß von <xref ref="konig-1918-sec-3" text="custom">§ 3</xref>.<!-- XREF: outside this book (Weierstraß, Werke Bd. IV, S. 269 ff.; Brill-Noether, Jahresbericht DMV Bd. III, S. 427) --></fn>
             </p>
         </subsection>
     </section>
@@ -1966,7 +1969,7 @@
                 </md>
                 Die eine hier vorkommende negative Potenz <m>\frac{1}{t}</m> hebt sich in Vert. <m>\mathrm{III}_2</m> gegen das Folgende weg und zwar gegen den Term
                 <md>
-                    <mrow>\alpha_{j'}' \cdot \left[\frac{1}{t^{\alpha_{j'}'}}\,\frac{d\overset{a'}{\mathfrak{F}}{}_{j'}^{(1)}\bigl(\overset{a'}{z}_t, \mathfrak{a}_{j'}'\bigr)}{dt}\right]_{t^{-1}} \cdot \frac{d\breve{\mathfrak{F}}_k^{(1)}(x_\tau, \mathfrak{a}_{j'}')}{d\tau}</mrow>
+                    <mrow>\alpha_{j'}' \cdot \left[\frac{1}{t^{\alpha_{j'}'}}\,\frac{d\mathfrak{F}_{j'}^{(1)}\bigl(\overset{a'}{z}_t, \mathfrak{a}_{j'}'\bigr)}{dt}\right]_{t^{-1}} \cdot \frac{d\breve{\mathfrak{F}}_k^{(1)}(x_\tau, \mathfrak{a}_{j'}')}{d\tau}</mrow>
                 </md>
                 und es folgt für <m>r = 0, 1, 2, \cdots</m>
                 <md>
@@ -2037,7 +2040,7 @@
                             <mrow>\frac{d\breve{\mathfrak{F}}_k^{(1)}(x_\tau, \mathfrak{d}_\delta)}{d\tau}, \quad \frac{d\breve{\mathfrak{F}}_k^{(1)}(x_\tau, \mathfrak{m}_\mu)}{d\tau}, \quad \frac{d\breve{\mathfrak{F}}_k^{(1)}(x_\tau, \mathfrak{a}_j^{(0)})}{d\tau}, \quad \frac{d\breve{\mathfrak{F}}_k^{(1)}(x, \mathfrak{p}_{\infty j})}{d\tau}</mrow>
                         </md>
                         <!-- page 126 (PDF 130) -->
-                        lassen sich alle Elementardifferentiale mit Hilfe der <m>p</m> überall endlichen, der <m>p</m> zu <m>\mathfrak{M}</m> gehörigen Elementardifferentiale 2. Ordnung und der Ableitung einer Funktion darstellen.
+                        lassen sich alle Elementardifferentiale mit Hilfe der <m>p</m> überall endlichen, der <m>p</m> zu <m>\breve{\mathfrak{M}}</m> gehörigen Elementardifferentiale 2. Ordnung und der Ableitung einer Funktion darstellen.
                     </p>
                 </statement>
             </corollary>
@@ -2143,7 +2146,7 @@
 
             <!-- page 128 (PDF 132) -->
             <p>
-                Analog folgen aus <m>\mathrm{I}_{h+1}</m> <m>(h = 1, 2, \cdots)</m> die Reziprozitätstheoreme 1. Art höherer Stufe, deren Aufstellung wir der Kürze halber dem Leser überlassen.
+                Analog folgen aus <m>\mathrm{I}_{h+1}</m> <m>(h = 1, 2, \cdots)</m> die <em>Reziprozitätstheoreme 1. Art höherer Stufe</em>, deren Aufstellung wir der Kürze halber dem Leser überlassen.
             </p>
         </subsection>
 
@@ -2315,7 +2318,7 @@
             <p>
                 d) für <m>\mathfrak{n}_\nu</m> ist allgemein
                 <md>
-                    <mrow>E_{\nu k}^{(1)}\bigl(\overset{n'}{\zeta}_t, x\bigr) = -\frac{d\breve{F}_{k\nu'}^{(1)}\bigl(x, \overset{n'}{\zeta}_t\bigr)}{dx} = -\sum_{\gamma=1}^{\infty}\frac{d\breve{\mathfrak{F}}_k^{(\gamma+1)}(x, \mathfrak{n}_\nu)}{dx}t^\gamma,</mrow>
+                    <mrow>E_{\nu' k}^{(1)}\bigl(\overset{n'}{\zeta}_t, x\bigr) =-\frac{d\breve{F}_{k\nu'}^{(1)}\bigl(x, \overset{n'}{\zeta}_t\bigr)}{dx} = -\sum_{\gamma=1}^{\infty}\frac{d\breve{\mathfrak{F}}_k^{(\gamma+1)}(x, \mathfrak{n}_\nu)}{dx}t^\gamma,</mrow>
                 </md>
                 also bei <m>\mathfrak{n}_{\nu''}''</m>:
                 <md>

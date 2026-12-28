@@ -1,0 +1,88 @@
+entry: konig-1918
+decisions:
+  - pdf_page: 81
+    where: "Einleitung, paragraph 'In einem I. Abschnitt ...': Ă = (A̅⁻¹)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: dropped
+    note: "A faint bar is printed over (A⁻¹) at the largest zoom, as in § 1 (PDF 88); now \\bigl(\\overline{A^{-1}}\\bigr), as the file already writes it there."
+  - pdf_page: 82
+    pdf_pages: [82, 84]
+    where: "Einleitung: 𝔈̆_k^{(h)}(x, b_β), d𝔉_i^{(h)}(z_t, b_β) (PDF 82); 'an der Stelle b_β', 'des zu b_β gehörigen' (PDF 84)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\mathfrak{b}", "b"]
+    note: "In the Einleitung the page prints an italic b_β, plainly unlike the Fraktur 𝔡_δ beside it. From § 4 on it is Fraktur 𝔟_β. The four Einleitung places are now b_\\beta, with a comment."
+  - pdf_page: 83
+    where: "Einleitung, third line of the display of pairs: dF_ik^{(h+1)}(z, x)/dz"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "A small tick sits over the top right of z, then the comma. The argument must be (z, x), as in the two lines above, so it is read as a blemish. The reading is unchanged and a comment now records the mark."
+  - pdf_page: 83
+    where: "'Entwicklungstheorem' (also PDF 102, 103, 108, 109)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page prints 'Entwicklungstheorem' correctly (bold, top of PDF 83); 'entwieklungstheorem' is the OCR layer's damage, not the book's."
+  - pdf_page: 95
+    where: "§ 5, display (17)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "No 𝔐 is printed under ψ̆ in (17), so it is removed. Also, the centre over x is Fraktur 𝔪_ϰ, not italic m_ϰ (\\overset{\\mathfrak{m}_\\varkappa}{x}_\\tau)."
+  - pdf_page: 97
+    where: "§ 5, item 4: d𝔉^{(0)} = dψ_i^{(m̆)}(z)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "No subscript is printed under ψ; the supplied 𝔐̆ is removed."
+  - pdf_page: 105
+    where: "§ 9, display (39), between the closing brace and the definition at the right"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: dropped
+    note: "A dash, like the separating dashes in § 5, is printed before dF̆^{ă,−}_k(x). It is now written as \\quad - \\quad, as the file writes such dashes in § 5, with a comment."
+  - pdf_page: 110
+    where: "§ 11, footnote *) on printed p. 106: 'a. a. O. S. 427'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "No full stop after 427 on the page. It is removed and kept as printed, with a comment."
+  - pdf_page: 128
+    where: "§ 19, 4^(0), the display after 'und zwar gegen den Term'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "d𝔉_{j'}^{(1)} has no a′ over 𝔉 in this display (only over z). The supplied accent is removed."
+  - pdf_page: 130
+    where: "Korollar Red. III_2^*, top of printed p. 126: 'der p zu 𝔐̆ gehörigen Elementardifferentiale 2. Ordnung'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: dropped
+    note: "The Fraktur M carries a clear breve on the page; now \\breve{\\mathfrak{M}}."
+  - pdf_page: 132
+    where: "end of § 20: 'die Reziprozitätstheoreme 1. Art höherer Stufe'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "The phrase is set in italics; it is now wrapped in <em>."
+  - pdf_page: 135
+    where: "§ 22 d), first display: E^{(1)}_{ν′k}"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: dropped
+    note: "The subscript is printed ν′k, matching F̆_{kν′} on the right; the prime is added."
+summary: "Of 12 findings, 11 were real and are fixed: a breve on 𝔐̆ (PDF 130), the bar over A⁻¹ (PDF 81), three supplied subscripts or accents removed (PDF 95, 97, 128), a dash in (39), a prime in § 22 d), italic b_β in the Einleitung, a stray full stop, an italic phrase, and a comment on a blemish (PDF 83). The checks finding on 'Entwicklungstheorem' is rejected: the page spells it correctly."
