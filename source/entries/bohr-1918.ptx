@@ -1,8 +1,1027 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<chapter xml:id="bohr-1918" xmlns:xi="http://www.w3.org/2001/XInclude">
+<chapter xml:id="bohr-1918" xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Zur Theorie der allgemeinen Dirichletschen Reihen</title>
+    <!-- Byline as printed: "Von Harald Bohr in Kopenhagen." -->
     <author>Harald Bohr</author>
-    <p>
-        Not yet transcribed (printed pages 136-156).
-    </p>
+
+    <!-- page 136 (PDF 140) -->
+    <!-- Original: unnumbered heading "Einleitung." (bold, centred). PreTeXt allows no title on a chapter's introduction, so the heading word is not printed (see notes). -->
+    <introduction xml:id="bohr-1918-intro">
+        <p>
+            Im folgenden werde ich zeigen, wie die arithmetisch-analytischen Methoden, welche ich in der Abhandlung: <em>Über die Bedeutung der Potenzreihen unendlich vieler Variabeln in der Theorie der Dirichletschen Reihen</em> <m>\sum \frac{a_n}{n^s}</m><!-- Original: footnote *), page 136 --><fn xml:id="bohr-1918-fn-nachrichten"><pubtitle>Nachr. d. K. Gesellsch. d. Wissensch. zu Göttingen. Math.-phys. Klasse</pubtitle> 1913.<!-- The last digit of "1913" is worn; it reads as 3. --><!-- XREF: outside this book (Bohr, Über die Bedeutung der Potenzreihen unendlich vieler Variabeln ..., Göttinger Nachrichten 1913) --></fn> auf die Dirichletschen Reihen vom speziellen Typus <m>\sum a_n e^{-s \log n}</m> verwendet habe, auf die allgemeinen Dirichletschen Reihen von der Form <m>\sum a_n e^{-s \lambda_n}</m> übertragen werden können. In der vorliegenden Abhandlung, wo es mir wesentlich darauf ankommt, die hierbei zu verwendenden Prinzipien darzulegen, werde ich mich dabei begnügen, einige besonders einfache und charakteristische der in der oben erwähnten Abhandlung behandelten Probleme zu betrachten.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="bohr-1918-sec-1">
+        <title>Basis einer abzählbaren Menge</title>
+
+        <!-- The definition of a Basis is set in italics in the running text, without a heading; it is kept as paragraphs (with em) so that the printed numbers of Satz 1-4 stay right (see notes). -->
+        <p>
+            Es sei
+            <md>
+                <mrow xml:id="bohr-1918-eq-1" number="yes">\lambda_1,\ \lambda_2,\ \lambda_3,\ \cdots,\ \lambda_n,\ \cdots</mrow>
+            </md>
+            eine abzählbare Menge reeller Zahlen, die voneinander verschieden sind. Unter <em>einer Basis</em><!-- Original: footnote **), page 136 --><fn xml:id="bohr-1918-fn-schoenflies">Vgl. z. B. A. Schoenflies: <pubtitle>Entwickelung der Mengenlehre und ihrer Anwendungen</pubtitle>. Bd. I, Leipzig 1913, S. 180.<!-- XREF: outside this book (Schoenflies, Entwickelung der Mengenlehre und ihrer Anwendungen, Bd. I, Leipzig 1913, S. 180) --></fn> <em>der Zahlenmenge</em> <xref ref="bohr-1918-eq-1"/> werden wir <em>eine endliche oder abzählbare Menge reeller Zahlen</em>
+            <md>
+                <mrow xml:id="bohr-1918-eq-2" number="yes">B = \{\beta_1,\ \beta_2,\ \beta_3,\ \cdots\}</mrow>
+            </md>
+            <em>mit den folgenden drei Eigenschaften</em> verstehen.
+        </p>
+
+        <p>
+            <ol marker="I.">
+                <li xml:id="bohr-1918-basis-I">
+                    <p>
+                        <em>Es besteht keine Relation der Form</em>
+                        <md>
+                            <mrow>r_1 \beta' + r_2 \beta'' + \cdots + r_m \beta^{(m)} = 0,</mrow>
+                        </md>
+                        <em>wo <m>\beta'</m>, <m>\beta''</m>, <m>\cdots</m>, <m>\beta^{(m)}</m> endlich viele der Basiszahlen <m>\beta_1</m>, <m>\beta_2</m>, <m>\cdots</m> bedeuten, während die Zahlen <m>r_1</m>, <m>r_2</m>, <m>\cdots</m>, <m>r_m</m> von Null verschiedene rationale Zahlen sind.</em>
+                    </p>
+                </li>
+                <li xml:id="bohr-1918-basis-II">
+                    <!-- page 137 (PDF 141) -->
+                    <p>
+                        <!-- The sign printed between λ_n and 0 here and throughout is the old not-equal sign (=|=), written \neq. -->
+                        <em>Jede Zahl <m>\lambda_n \neq 0</m> der Menge</em> <xref ref="bohr-1918-eq-1"/> <em>ist bei passender Wahl einer positiven ganzen Zahl <m>q_n</m> und dazugehöriger rationaler Zahlen <m>r_{n,1}</m>, <m>r_{n,2}</m>, <m>\cdots</m>, <m>r_{n,q_n}</m>, von welchen <m>r_{n,q_n} \neq 0</m> ist, in der Form</em>
+                        <md>
+                            <mrow xml:id="bohr-1918-eq-3" number="yes">\lambda_n = r_{n,1} \beta_1 + r_{n,2} \beta_2 + \cdots + r_{n,q_n} \beta_{q_n}</mrow>
+                        </md>
+                        <em>darstellbar</em>. Hierbei ist offenbar (nach <xref ref="bohr-1918-basis-I" text="custom">I</xref>) die Darstellung jeder Zahl <m>\lambda_n \neq 0</m> eine <em>eindeutige</em>.
+                    </p>
+                </li>
+                <li xml:id="bohr-1918-basis-III">
+                    <p>
+                        <em>Jede Zahl <m>\beta_n</m> der Menge</em> <xref ref="bohr-1918-eq-2"/> <em>ist in der Form</em>
+                        <md>
+                            <mrow>\beta_n = r' \lambda' + r'' \lambda'' + \cdots + r^{(m)} \lambda^{(m)}</mrow>
+                        </md>
+                        <em>darstellbar, wo <m>\lambda'</m>, <m>\lambda''</m>, <m>\cdots</m>, <m>\lambda^{(m)}</m> endlich viele Zahlen der Menge</em> <xref ref="bohr-1918-eq-1"/> <em>bedeuten, und <m>r'</m>, <m>r''</m>, <m>\cdots</m>, <m>r^{(m)}</m> sämtlich rational sind.</em>
+                    </p>
+                </li>
+            </ol>
+        </p>
+
+        <!-- "Beispiel 1:", "Beispiel 2:" are spaced run-in words, kept in the paragraph (see notes). -->
+        <p>
+            <em>Beispiel 1</em>: Jede Menge <xref ref="bohr-1918-eq-1"/>, die aus lauter rationalen Zahlen besteht, besitzt offenbar die Basis <m>B = \{1\}</m>.
+        </p>
+
+        <p>
+            <em>Beispiel 2</em>: Für die abzählbare Menge
+            <md>
+                <mrow>\lambda_1 = \log 1,\ \lambda_2 = \log 2,\ \cdots,\ \lambda_n = \log n,\ \cdots</mrow>
+            </md>
+            ist
+            <md>
+                <mrow>B = \{\log 2,\ \log 3,\ \log 5,\ \cdots,\ \log p_n,\ \cdots\},</mrow>
+            </md>
+            wo <m>p_n</m> die <m>n^{\text{te}}</m> Primzahl bedeutet, eine Basis. Denn:
+        </p>
+
+        <p>
+            1. Nach dem Satze über die eindeutige Zerlegbarkeit einer ganzen Zahl <m>n \geqq 2</m> in Primfaktoren besteht keine Relation der Form
+            <md>
+                <mrow>r_1 \log p_1 + r_2 \log p_2 + \cdots + r_m \log p_m = 0,</mrow>
+            </md>
+            d. h. der Form
+            <md>
+                <mrow>p_1^{r_1} \cdot p_2^{r_2} \cdots p_m^{r_m} = 1,</mrow>
+            </md>
+            in rationalen nicht sämtlich verschwindenden Zahlen <m>r_1</m>, <m>r_2</m>, <m>\cdots</m>, <m>r_m</m>.
+        </p>
+
+        <p>
+            2. Es ist für <m>n = p_{n_1}^{r_1} p_{n_2}^{r_2} \cdots p_{n_m}^{r_m}</m> <m>(\geqq 2)</m>
+            <md>
+                <mrow>\lambda_n = \log n = r_1 \log p_{n_1} + r_2 \log p_{n_2} + \cdots + r_m \log p_{n_m}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            3. Jede Basiszahl <m>\beta_n = \log p_n</m> ist zugleich eine Zahl der Menge <m>\lambda_1</m>, <m>\lambda_2</m>, <m>\cdots</m>.
+        </p>
+
+        <p>
+            Wie unmittelbar zu zeigen ist, <em>besitzt jede Menge</em> <xref ref="bohr-1918-eq-1"/> <em>eine Basis</em>. In der Tat können wir sofort durch das folgende Verfahren eine Basis erhalten. Als erste Basiszahl <m>\beta_1</m> nehmen wir die erste Zahl <m>\lambda_{n_1}</m> der Folge <m>\lambda_1</m>, <m>\lambda_2</m>, <m>\lambda_3</m>, <m>\cdots</m>, welche von Null verschieden ist (also entweder <m>\lambda_1</m> oder <m>\lambda_2</m>) und streichen danach jede Zahl <m>\lambda_n</m> der Folge <m>\lambda_{n_1+1}</m>, <m>\lambda_{n_1+2}</m>, <m>\cdots</m>, für die eine Relation der Form <m>r_1 \beta_1 + r_2 \lambda_n = 0</m> in rationalen Zahlen <m>r_1</m>, <m>r_2</m> mit <m>r_2 \neq 0</m> besteht. Es sei <m>\lambda_{n_2}</m> die erste Zahl der Folge <m>\lambda_{n_1+1}</m>, <m>\lambda_{n_1+2}</m>, <m>\cdots</m>, die hierbei nicht ausgestrichen wird. Dann setzen wir <m>\beta_2 = \lambda_{n_2}</m> und streichen jede (noch nicht ausgestrichene) Zahl <m>\lambda_n</m> der Folge <m>\lambda_{n_2+1}</m>, <m>\lambda_{n_2+2}</m>, <m>\cdots</m>, für die eine Relation der Form <m>r_1 \beta_1 + r_2 \beta_2 + r_3 \lambda_n = 0</m> in rationalen Zahlen <m>r_1</m>, <m>r_2</m>, <m>r_3</m> mit <m>r_3 \neq 0</m> besteht. Danach setzen wir <m>\beta_3 = \lambda_{n_3}</m>, wo <m>\lambda_{n_3}</m> die erste nicht ausgestrichene Zahl der Folge <m>\lambda_{n_2+1}</m>, <m>\lambda_{n_2+2}</m>, <m>\cdots</m> bedeutet, usw. Bricht dies
+            <!-- page 138 (PDF 142) -->
+            Verfahren nach dem <m>m^{\text{ten}}</m> Schritte dadurch ab, daß die sämtlichen Zahlen <m>\lambda_{n_m+1}</m>, <m>\lambda_{n_m+2}</m>, <m>\cdots</m> gestrichen sind, so bildet die endliche Menge
+            <md>
+                <mrow>\{\beta_1,\ \beta_2,\ \cdots,\ \beta_m\} = \{\lambda_{n_1},\ \lambda_{n_2},\ \cdots,\ \lambda_{n_m}\}</mrow>
+            </md>
+            offenbar eine Basis. Bricht dagegen das Verfahren niemals ab, so wird offenbar eine Basis der Menge <xref ref="bohr-1918-eq-1"/> durch die abzählbare Menge
+            <md>
+                <mrow>\{\beta_1,\ \beta_2,\ \cdots,\ \beta_m,\ \cdots\} = \{\lambda_{n_1},\ \lambda_{n_2},\ \cdots,\ \lambda_{n_m},\ \cdots\} \qquad \text{gegeben.}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Nachdem die Existenz einer Basis der Menge <xref ref="bohr-1918-eq-1"/> bewiesen ist, sieht man sofort, <em>daß es zu jeder Menge</em> <xref ref="bohr-1918-eq-1"/> <em>sogar unendlich viele verschiedene Basen gibt</em>. Denn ist <xref ref="bohr-1918-eq-2"/> eine Basis der Menge <xref ref="bohr-1918-eq-1"/>, wird ja z. B. die Menge
+            <md>
+                <mrow>\{r_1 \beta_1,\ r_2 \beta_2,\ r_3 \beta_3,\ \cdots\},</mrow>
+            </md>
+            wo <m>r_1</m>, <m>r_2</m>, <m>r_3</m>, <m>\cdots</m> beliebige von Null verschiedene rationale Zahlen sind, ebenfalls eine Basis dieser Menge <xref ref="bohr-1918-eq-1"/> sein.
+        </p>
+
+        <!-- The two Sätze of § 1 are printed in italics without a number or heading; kept as paragraphs (see notes). -->
+        <p>
+            Aus der Definition einer Basis folgt sofort der folgende Satz.
+        </p>
+
+        <p>
+            <em>Es seien <m>B = \{\beta_1,\ \beta_2,\ \cdots\}</m> und <m>C = \{\gamma_1,\ \gamma_2,\ \cdots\}</m> zwei beliebige Basen derselben Menge</em> <xref ref="bohr-1918-eq-1"/>. <em>Dann ist jede Zahl <m>\beta_n</m> der einen Basis <m>B</m> mittels Zahlen <m>\gamma</m> der anderen Basis <m>C</m> in der Form</em>
+            <md>
+                <mrow xml:id="bohr-1918-eq-4" number="yes">\beta_n = r_1 \gamma_{n_1} + r_2 \gamma_{n_2} + \cdots + r_m \gamma_{n_m}</mrow>
+            </md>
+            <em>darstellbar, wo <m>r_1</m>, <m>r_2</m>, <m>\cdots</m>, <m>r_m</m> rationale Zahlen sind.</em>
+        </p>
+
+        <p>
+            Denn es ist ja einerseits <m>\beta_n</m> durch Zahlen <m>\lambda</m> der gegebenen Menge <xref ref="bohr-1918-eq-1"/> und andererseits jede Zahl <m>\lambda</m> durch Zahlen <m>\gamma</m> der Basis <m>C</m> linear (mit rationalen Koeffizienten) darstellbar.
+        </p>
+
+        <p>
+            Wir erwähnen noch zur Orientierung den folgenden Satz, welcher durch eine übliche Schlußweise unmittelbar aus dem vorangehenden Satze abzuleiten ist.
+        </p>
+
+        <p>
+            <em>Es besitze die Menge</em> <xref ref="bohr-1918-eq-1"/> <em>eine Basis <m>B</m>, welche nur endlich viele, etwa <m>N</m> Zahlen enthält, dann enthält jede andere Basis dieser Menge</em> <xref ref="bohr-1918-eq-1"/> <em>ebenfalls nur endlich viele und zwar genau <m>N</m> Zahlen.</em>
+        </p>
+
+        <p>
+            Bei der Untersuchung in <xref ref="bohr-1918-sec-5" text="custom">§ 5</xref> wird der Begriff <em>einer ganzzahligen Basis der abzählbaren Menge</em> <xref ref="bohr-1918-eq-1"/> eine wesentliche Rolle spielen. Hierbei verstehen wir <em>eine Basis <m>B = \{\beta_1,\ \beta_2,\ \cdots\}</m> mit der Eigenschaft</em>, <em>daß in der Darstellung jeder Zahl <m>\lambda_n \neq 0</m> durch Zahlen der Basis <m>B</m></em>,
+            <md>
+                <mrow xml:id="bohr-1918-eq-3b">\lambda_n = r_{n,1} \beta_1 + r_{n,2} \beta_2 + \cdots + r_{n,q_n} \beta_{q_n}, \tag{3}</mrow>
+            </md>
+            <em>die Koeffizienten <m>r_{n,1}</m>, <m>r_{n,2}</m>, <m>\cdots</m>, <m>r_{n,q_n}</m> nicht nur rationale, sondern sogar ganze Zahlen sind.</em>
+        </p>
+
+        <p>
+            <em>Beispiel 1</em>. Jede Menge <xref ref="bohr-1918-eq-1"/>, die aus lauter ganzen Zahlen besteht, besitzt offenbar die ganzzahlige Basis <m>B = \{1\}</m>.
+        </p>
+
+        <!-- page 139 (PDF 143) -->
+        <p>
+            <em>Beispiel 2</em>. Für die Menge
+            <md>
+                <mrow>\lambda_1 = \log 1,\ \lambda_2 = \log 2,\ \cdots,\ \lambda_n = \log n,\ \cdots</mrow>
+            </md>
+            ist
+            <md>
+                <mrow>B = \{\log 2,\ \log 3,\ \cdots,\ \log p_n,\ \cdots\}</mrow>
+            </md>
+            eine ganzzahlige Basis.
+        </p>
+
+        <p>
+            Wir bemerken sofort, <em>daß es Zahlenmengen</em> <xref ref="bohr-1918-eq-1"/> <em>gibt, die keine ganzzahlige Basis besitzen</em>. Dies ist z. B. für die Zahlenmenge
+            <md>
+                <mrow>\lambda_1 = 1,\ \lambda_2 = \frac{1}{2},\ \cdots,\ \lambda_n = \frac{1}{n},\ \cdots</mrow>
+            </md>
+            der Fall. Denn weil diese Menge die Basis <m>\{1\}</m> hat, ist offenbar ihre allgemeinste Basis durch <m>\{r\}</m> gegeben, wo <m>r</m> eine beliebige von Null verschiedene rationale Zahl bedeutet, und es existiert keine rationale Zahl <m>r \neq 0</m>, für welche die Zahlen
+            <!-- The subscript of λ in the numerator has the shape of the Greek ν (pointed, with a hook), while the condition at the right reads n; kept as printed. -->
+            <md>
+                <mrow>\frac{\lambda_\nu}{r} = \frac{1}{nr} \qquad (n = 1, 2, 3, \cdots)</mrow>
+            </md>
+            sämtlich ganz sind. <mdash/> Allgemeiner bemerken wir, daß eine Menge <xref ref="bohr-1918-eq-1"/>, die aus lauter rationalen Zahlen <m>\lambda_n</m> besteht, offenbar dann und nur dann eine ganzzahlige Basis besitzt, wenn bei passender Wahl eines ganzen <m>N \geqq 1</m> die sämtlichen Zahlen <m>N\lambda_1</m>, <m>N\lambda_2</m>, <m>\cdots</m>, <m>N\lambda_n</m>, <m>\cdots</m> ganze Zahlen sind.
+        </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="bohr-1918-sec-2">
+        <title>Definition der Mengen <m>V</m>, <m>W</m> und <m>U</m></title>
+
+        <p>
+            Es sei
+            <md>
+                <mrow xml:id="bohr-1918-eq-5" number="yes">f(s) = f(\sigma + it) = \sum_{n=1}^{\infty} a_n e^{-\lambda_n s}</mrow>
+            </md>
+            eine beliebige zur Exponentenfolge
+            <md>
+                <mrow>\lambda_1 \lt \lambda_2 \lt \lambda_3 \lt \cdots \lt \lambda_n \cdots \qquad (\lambda_n \to \infty)</mrow>
+            </md>
+            gehörige Dirichletsche Reihe, und es sei
+            <md>
+                <mrow>B = \{\beta_1,\ \beta_2,\ \beta_3,\ \cdots\}</mrow>
+            </md>
+            eine (beliebig ausgewählte) Basis der abzählbaren Menge <m>\lambda_1</m>, <m>\lambda_2</m>, <m>\cdots</m>. Es ist alsdann jeder Exponent <m>\lambda_n \neq 0</m> auf eine und nur eine Weise in der Form
+            <md>
+                <mrow xml:id="bohr-1918-eq-3c">\lambda_n = r_{n,1} \beta_1 + r_{n,2} \beta_2 + \cdots + r_{n,q_n} \beta_{q_n} \tag{3}</mrow>
+            </md>
+            darstellbar, wo die Zahlen <m>r_{n,1}</m>, <m>r_{n,2}</m>, <m>\cdots</m>, <m>r_{n,q_n}</m> sämtlich rational sind, und <m>r_{n,q_n} \neq 0</m> ist. Wir schreiben die Dirichletsche Reihe <xref ref="bohr-1918-eq-5"/> in der Form
+            <md>
+                <mrow xml:id="bohr-1918-eq-6" number="yes">f(s) = \sum_{n=1}^{\infty} a_n e^{-\lambda_n s} = \sum_{n=1}^{\infty} a_n e^{-(r_{n,1} \beta_1 s + r_{n,2} \beta_2 s + \cdots + r_{n,q_n} \beta_{q_n} s)}</mrow>
+            </md>
+            <!-- page 140 (PDF 144) -->
+            (wo wir im Falle eines <m>\lambda_n = 0</m> unter <m>(r_{n,1} \beta_1 s + \cdots)</m> die Zahl Null verstehen) und betrachten mit dieser Reihe zusammen die Funktion der <em>endlich oder abzählbar unendlich vielen Variabeln</em> <m>x_1</m>, <m>x_2</m>, <m>x_3</m>, <m>\cdots</m>
+            <md>
+                <mrow xml:id="bohr-1918-eq-7" number="yes">F(x_1, x_2, x_3, \cdots) = \sum_{n=1}^{\infty} a_n e^{-(r_{n,1} x_1 + r_{n,2} x_2 + \cdots + r_{n,q_n} x_{q_n})},</mrow>
+            </md>
+            wo die Reihe <xref ref="bohr-1918-eq-7"/> aus der Reihe <xref ref="bohr-1918-eq-6"/> durch rein formale Ersetzung von <m>\beta_m s</m> mit <m>x_m</m> entstanden ist.
+        </p>
+
+        <p>
+            Es sei nunmehr angenommen, <em>daß die Dirichletsche Reihe</em> <xref ref="bohr-1918-eq-5"/> <em>ein absolutes Konvergenzgebiet <m>\sigma \gt A</m> besitzt, und es sei <m>\sigma_0</m> eine feste Zahl größer als <m>A</m>.</em>
+        </p>
+
+        <p>
+            Wir betrachten die Werte, welche die Reihe <xref ref="bohr-1918-eq-5"/> <em>auf der Geraden</em> <m>\sigma = \sigma_0</m> annimmt, und bezeichnen mit <m>V = V(\sigma_0)</m> die Menge (Punktmenge in einer komplexen Ebene) dieser Werte, d. h. <em>es sei <m>V</m> die Menge aller Werte <m>v</m>, welche die Funktion <m>f(\sigma_0 + it)</m> annimmt, wenn die reelle Variable <m>t</m> von <m>-\infty</m> bis <m>+\infty</m> läuft.</em>
+        </p>
+
+        <p>
+            Ferner werden wir mit <m>W = W(\sigma_0)</m> die Menge der Werte bezeichnen, welche die Reihe <xref ref="bohr-1918-eq-5"/> <em>in unendlicher Nähe der Geraden <m>\sigma = \sigma_0</m></em> annimmt, d. h. <em>es sei <m>W</m> die Menge aller Zahlen <m>w</m> mit folgender Eigenschaft: für jedes <m>\delta \gt 0</m> nimmt <m>f(s)</m> im Streifen <m>\sigma_0 - \delta \lt \sigma \lt \sigma_0 + \delta</m> den Wert <m>w</m> an.</em>
+        </p>
+
+        <p>
+            Wir wenden uns nunmehr zu der obigen Funktion <m>F(x_1, x_2, x_3, \cdots)</m>. Auf Grund der absoluten Konvergenz der Dirichletschen Reihe für <m>\sigma = \sigma_0</m> ist die Reihe <xref ref="bohr-1918-eq-7"/> für
+            <md>
+                <mrow>\Re(x_1) = \beta_1 \sigma_0, \quad \Re(x_2) = \beta_2 \sigma_0, \quad \Re(x_3) = \beta_3 \sigma_0, \quad \cdots</mrow>
+            </md>
+            <!-- Original: footnote *), page 140; its mark stands at the end of the display above. --><fn xml:id="bohr-1918-fn-realteil">Mit <m>\Re(z)</m> bezeichnen wir den reellen Teil einer komplexen Zahl <m>z</m>.</fn>
+            absolut konvergent, d. h. es ist
+            <md>
+                <mrow>\sum_{n=1}^{\infty} |a_n|\, e^{-(r_{n,1} \beta_1 \sigma_0 + r_{n,2} \beta_2 \sigma_0 + \cdots + r_{n,q_n} \beta_{q_n} \sigma_0)} = \sum_{n=1}^{\infty} |a_n|\, e^{-\lambda_n \sigma_0}</mrow>
+            </md>
+            konvergent. Wir führen eine Menge <m>U = U(\sigma_0)</m>, welche beim Studium der zwei obigen Mengen <m>V</m> und <m>W</m> eine fundamentale Rolle spielt, durch die folgende Definition ein: <em>Es sei <m>U</m> die Menge aller Werte <m>u</m>, welche die Funktion <m>F(x_1, x_2, x_3, \cdots)</m> annimmt, wenn die Variabeln <m>x_1</m>, <m>x_2</m>, <m>x_3</m>, <m>\cdots</m> (jede Variable in ihrer komplexen Ebene) unabhängig voneinander die Geraden <m>\Re(x_1) = \beta_1 \sigma_0</m>, <m>\Re(x_2) = \beta_2 \sigma_0</m>, <m>\Re(x_3) = \beta_3 \sigma_0</m>, <m>\cdots</m> durchlaufen.</em><!-- "unabhängig voneinander" is set spaced (gesperrt) inside the italic sentence; the extra emphasis is not marked again. -->
+        </p>
+
+        <p>
+            Zu dieser Definition fügen wir sofort die Bemerkung hinzu, daß die Menge <m>U(\sigma_0)</m> nur von der Dirichletschen Reihe <xref ref="bohr-1918-eq-5"/> und der Zahl <m>\sigma_0</m> abhängt, d. h. <em>daß <m>U(\sigma_0)</m> von der speziellen Wahl der benutzten Basis
+            <!-- page 141 (PDF 145) -->
+            <m>\{\beta_1,\ \beta_2,\ \cdots\}</m> unabhängig ist.</em> In der Tat, es seien <m>B = \{\beta_1,\ \beta_2,\ \cdots\}</m> und <m>C = \{\gamma_1,\ \gamma_2,\ \cdots\}</m> zwei verschiedene Basen der Exponentenfolge <xref ref="bohr-1918-eq-1"/>, und es seien
+            <md>
+                <mrow>\amp F(x_1, x_2, x_3, \cdots) = \sum_{n=1}^{\infty} a_n e^{-(r_{n,1} x_1 + r_{n,2} x_2 + \cdots + r_{n,q_n} x_{q_n})}</mrow>
+                <mrow>\text{und}\quad \amp G(y_1, y_2, y_3, \cdots) = \sum_{n=1}^{\infty} a_n e^{-(R_{n,1} y_1 + R_{n,2} y_2 + \cdots + R_{n,Q_n} y_{Q_n})}</mrow>
+            </md>
+            die im obigen Sinne zugehörigen Funktionen der unabhängigen Variabeln <m>x_1</m>, <m>x_2</m>, <m>\cdots</m> bzw. <m>y_1</m>, <m>y_2</m>, <m>\cdots</m>; dann haben wir zu zeigen, daß die Menge der Werte, welche die Funktion <m>F(x_1, x_2, \cdots)</m> für <m>\Re(x_1) = \beta_1 \sigma_0</m>, <m>\Re(x_2) = \beta_2 \sigma_0</m>, <m>\cdots</m> annimmt, mit der Menge der Werte, welche die Funktion <m>G(y_1, y_2, \cdots)</m> für <m>\Re(y_1) = \gamma_1 \sigma_0</m>, <m>\Re(y_2) = \gamma_2 \sigma_0</m>, <m>\cdots</m> annimmt, übereinstimmt. Hierzu genügt es offenbar aus Symmetriegründen nachzuweisen, daß es zu jedem Wertekomplex <m>(y_1', y_2', \cdots)</m>, für welchen <m>\Re(y_1') = \gamma_1 \sigma_0</m>, <m>\Re(y_2') = \gamma_2 \sigma_0</m>, <m>\cdots</m> ist, einen entsprechenden Wertekomplex <m>(x_1', x_2', \cdots)</m> mit <m>\Re(x_1') = \beta_1 \sigma_0</m>, <m>\Re(x_2') = \beta_2 \sigma_0</m>, <m>\cdots</m> derart gibt, daß
+            <md>
+                <!-- The page shows a speck after y_1' (a comma with a dot above it); read as a comma. -->
+                <mrow>F(x_1', x_2', \cdots) = G(y_1', y_2', \cdots)</mrow>
+            </md>
+            ist. Es sei (vgl. <xref ref="bohr-1918-sec-1" text="custom">§ 1</xref>)
+            <md>
+                <mrow xml:id="bohr-1918-eq-4b">\beta_n = r_1 \gamma_{n_1} + r_2 \gamma_{n_2} + \cdots + r_m \gamma_{n_m} \tag{4}</mrow>
+            </md>
+            die Darstellung von <m>\beta_n</m> durch Zahlen <m>\gamma</m> der Basis <m>C</m>, und es sei
+            <md>
+                <mrow>x_n' = r_1 y_{n_1}' + r_2 y_{n_2}' + \cdots + r_m y_{n_m}'</mrow>
+            </md>
+            gesetzt. Dann hat der hierdurch bestimmte Wertekomplex <m>(x_1', x_2', \cdots)</m> offenbar die erwünschte Eigenschaft; denn es ist einerseits
+            <md>
+                <mrow>\Re(x_n') = r_1 \Re(y_{n_1}') + \cdots + r_m \Re(y_{n_m}') = r_1 (\gamma_{n_1} \sigma_0) + \cdots + r_m (\gamma_{n_m} \sigma_0) = \beta_n \sigma_0,</mrow>
+            </md>
+            während andererseits, wegen der Relation
+            <md>
+                <mrow>\lambda_n = r_{n,1} \beta_1 + r_{n,2} \beta_2 + \cdots + r_{n,q_n} \beta_{q_n} = R_{n,1} \gamma_1 + R_{n,2} \gamma_2 + \cdots + R_{n,Q_n} \gamma_{Q_n}</mrow>
+            </md>
+            zwischen den (linear unabhängigen) Basiszahlen <m>\beta_1</m>, <m>\beta_2</m>, <m>\cdots</m> und <m>\gamma_1</m>, <m>\gamma_2</m>, <m>\cdots</m>, die Gleichung
+            <md>
+                <mrow>r_{n,1} x_1' + r_{n,2} x_2' + \cdots + r_{n,q_n} x_{q_n}' = R_{n,1} y_1' + R_{n,2} y_2' + \cdots + R_{n,Q_n} y_{Q_n}'</mrow>
+            </md>
+            und daher auch die Gleichung
+            <md>
+                <mrow>F(x_1', x_2', x_3', \cdots) = G(y_1', y_2', y_3', \cdots) \qquad \text{besteht.}</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- page 142 (PDF 146) -->
+    <!-- Original: § 3. -->
+    <section xml:id="bohr-1918-sec-3">
+        <title>Beziehung der Menge <m>U</m> zur Menge <m>V</m></title>
+
+        <p>
+            Es sei die Dirichletsche Reihe <m>f(s) = \sum a_n e^{-\lambda_n s}</m> für <m>\sigma \gt A</m> absolut konvergent, und es haben (bei einem festen <m>\sigma_0 \gt A</m>) <m>V</m> und <m>U</m> die obigen Bedeutungen. Dann werden wir in diesem Paragraphen den folgenden Satz beweisen.
+        </p>
+
+        <!-- Original: Satz 1 -->
+        <theorem xml:id="bohr-1918-thm-1">
+            <statement>
+                <p>
+                    Die Menge <m>V = V(\sigma_0)</m> ist in der Menge <m>U = U(\sigma_0)</m> enthalten, und <m>V</m> liegt überall dicht in <m>U</m>, d. h. zu jeder Zahl <m>u</m> in <m>U</m> und jedem <m>\varepsilon \gt 0</m> gibt es eine Zahl <m>v</m> in <m>V</m> derart, daß
+                    <md>
+                        <mrow>|v - u| \lt \varepsilon</mrow>
+                    </md>
+                    ist, also ein reelles <m>t_0</m> derart, daß
+                    <md>
+                        <mrow>|f(\sigma_0 + it_0) - u| \lt \varepsilon \qquad \text{ist.}</mrow>
+                    </md>
+                </p>
+            </statement>
+            <!-- Original: "Beweis:" (spaced) -->
+            <proof>
+                <p>
+                    Daß die Menge <m>V</m> der Werte von
+                    <md>
+                        <mrow>f(\sigma_0 + it) \amp = \sum_{n=1}^{\infty} a_n e^{-\lambda_n (\sigma_0 + it)}</mrow>
+                        <mrow>\amp = \sum_{n=1}^{\infty} a_n e^{-(r_{n,1} \beta_1 (\sigma_0 + it) + r_{n,2} \beta_2 (\sigma_0 + it) + \cdots + r_{n,q_n} \beta_{q_n} (\sigma_0 + it))}</mrow>
+                    </md>
+                    in der Menge <m>U</m> aller Werte von
+                    <md>
+                        <mrow>F(x_1, x_2, \cdots) = \sum_{n=1}^{\infty} a_n e^{-(r_{n,1} x_1 + r_{n,2} x_2 + \cdots + r_{n,q_n} x_{q_n})},</mrow>
+                    </md>
+                    wo <m>x_1</m>, <m>x_2</m>, <m>\cdots</m> <em>unabhängig voneinander</em> die Geraden <m>\Re(x_1) = \beta_1 \sigma_0</m>, <m>\Re(x_2) = \beta_2 \sigma_0</m>, <m>\cdots</m> durchlaufen, enthalten ist, ist unmittelbar klar.
+                </p>
+
+                <p>
+                    Es sei nunmehr <m>u</m> eine beliebige Zahl der Menge <m>U</m> und <m>\varepsilon \gt 0</m> beliebig gegeben; dann ist die Existenz eines reellen <m>t_0</m> zu beweisen, für welches
+                    <md>
+                        <mrow>|f(\sigma_0 + it_0) - u| \lt \varepsilon</mrow>
+                    </md>
+                    ist. Nach Voraussetzung gibt es zu der gegebenen Zahl <m>u</m> eine (je nachdem die Basis <m>B</m> endlich oder abzählbar viele Zahlen enthält) endliche oder abzählbare Folge reeller Zahlen <m>\varphi_1</m>, <m>\varphi_2</m>, <m>\cdots</m> derart, daß
+                    <md>
+                        <mrow>u \amp = F(\beta_1 \sigma_0 + i\varphi_1,\ \beta_2 \sigma_0 + i\varphi_2,\ \cdots)</mrow>
+                        <mrow>\amp = \sum_{n=1}^{\infty} a_n e^{-\lambda_n \sigma_0} e^{-i(r_{n,1} \varphi_1 + r_{n,2} \varphi_2 + \cdots + r_{n,q_n} \varphi_{q_n})}</mrow>
+                    </md>
+                    ist. Ferner ist bei jedem reellen <m>t</m>, wenn <m>\mu_1 = t\beta_1</m>, <m>\mu_2 = t\beta_2</m>, <m>\cdots</m> gesetzt wird,
+                    <!-- page 143 (PDF 147) -->
+                    <md>
+                        <mrow>f(\sigma_0 + it) \amp = \sum_{n=1}^{\infty} a_n e^{-\lambda_n (\sigma_0 + it)}</mrow>
+                        <mrow>\amp = \sum_{n=1}^{\infty} a_n e^{-\lambda_n \sigma_0} e^{-i(r_{n,1} \mu_1 + r_{n,2} \mu_2 + \cdots + r_{n,q_n} \mu_{q_n})}.</mrow>
+                    </md>
+                    Zu der gegebenen Zahl <m>\varepsilon \gt 0</m> bestimmen wir eine ganze Zahl <m>N \geqq 1</m> derart, daß
+                    <md>
+                        <mrow>\sum_{n=N+1}^{\infty} |a_n|\, e^{-\lambda_n \sigma_0} \lt \frac{\varepsilon}{3}</mrow>
+                    </md>
+                    ist. Dann ist
+                    <md>
+                        <mrow>\left| \sum_{n=N+1}^{\infty} a_n e^{-\lambda_n \sigma_0} e^{-i(r_{n,1} \varphi_1 + r_{n,2} \varphi_2 + \cdots + r_{n,q_n} \varphi_{q_n})} \right| \lt \frac{\varepsilon}{3},</mrow>
+                    </md>
+                    sowie für alle reellen <m>t</m>
+                    <md>
+                        <!-- The denominator of ε/3 is worn and looks closed, like an 8, at the scan's resolution; the same 3 is open in 2ε/3 below. Read as 3. -->
+                        <mrow>\left| \sum_{n=N+1}^{\infty} a_n e^{-\lambda_n \sigma_0} e^{-i(r_{n,1} \mu_1 + r_{n,2} \mu_2 + \cdots + r_{n,q_n} \mu_{q_n})} \right| \lt \frac{\varepsilon}{3}.</mrow>
+                    </md>
+                    Es ist also für alle reellen <m>t</m>
+                    <md>
+                        <mrow>|f(\sigma_0 + it) - u| \lt \left| \sum_{n=1}^{N} a_n e^{-\lambda_n \sigma_0} \left\{ e^{-i(r_{n,1} \varphi_1 + \cdots + r_{n,q_n} \varphi_{q_n})} \right. \right.</mrow>
+                        <mrow>\qquad\qquad \left. \left. {} - e^{-i(r_{n,1} \mu_1 + \cdots + r_{n,q_n} \mu_{q_n})} \right\} \right| + \frac{2\varepsilon}{3}.</mrow>
+                    </md>
+                </p>
+
+                <p>
+                    Nachdem <m>N</m> festgelegt ist, bezeichnen wir mit <m>G</m> den Hauptnenner der <m>q_1 + q_2 + \cdots + q_N</m> rationalen Zahlen
+                    <md>
+                        <mrow>r_{1,1},\ r_{1,2},\ \cdots,\ r_{1,q_1},\ r_{2,1},\ r_{2,2},\ \cdots,\ r_{2,q_2},\ \cdots,\ r_{N,1},\ \cdots,\ r_{N,q_N}</mrow>
+                    </md>
+                    und bestimmen, was offenbar aus Stetigkeitsgründen möglich ist, ein <m>\varepsilon_1 \gt 0</m> so (d. h. so klein), daß die Ungleichung
+                    <md>
+                        <mrow>\left| \sum_{n=1}^{N} a_n e^{-\lambda_n \sigma_0} \left\{ e^{-i(r_{n,1} \varphi_1 + r_{n,2} \varphi_2 + \cdots + r_{n,q_n} \varphi_{q_n})} \right. \right.</mrow>
+                        <mrow>\qquad\qquad \left. \left. {} - e^{-i(r_{n,1} \mu_1 + r_{n,2} \mu_2 + \cdots + r_{n,q_n} \mu_{q_n})} \right\} \right| \lt \frac{\varepsilon}{3}</mrow>
+                    </md>
+                    erfüllt ist, wenn für alle <m>m = 1, 2, \cdots, M</m>, wo <m>M</m> die größte der Indizeszahlen <m>q_1</m>, <m>q_2</m>, <m>\cdots</m>, <m>q_N</m> bedeutet, die Zahl <m>\mu_m</m> modulo <m>2\pi G</m> von der festen Zahl <m>\varphi_m</m> um weniger als <m>\varepsilon_1</m> abweicht, d. h. wenn für alle <m>m = 1, 2, \cdots, M</m> eine Ungleichung der Form
+                    <md>
+                        <mrow>|\mu_m - \varphi_m - 2\pi G \cdot g_m| \lt \varepsilon_1</mrow>
+                    </md>
+                    in ganzen Zahlen <m>g_1</m>, <m>g_2</m>, <m>\cdots</m>, <m>g_M</m> besteht.
+                </p>
+
+                <p>
+                    Wir wenden nun, wie in der in der Einleitung zitierten Abhandlung, den folgenden Kroneckerschen Satz über Diophantische Approximationen an.
+                </p>
+
+                <!-- page 144 (PDF 148) -->
+                <!-- Kronecker's theorem is printed in italics inside the proof, without a heading. -->
+                <p>
+                    <em>Es seien <m>L_1</m>, <m>L_2</m>, <m>\cdots</m>, <m>L_M</m> reelle Zahlen derart, daß keine Relation der Form</em>
+                    <md>
+                        <mrow>r_1 L_1 + r_2 L_2 + \cdots + r_M L_M = 0</mrow>
+                    </md>
+                    <em>in rationalen nicht sämtlich verschwindenden Zahlen <m>r_1</m>, <m>r_2</m>, <m>\cdots</m>, <m>r_M</m> besteht; es seien ferner <m>k_1</m>, <m>k_2</m>, <m>\cdots</m>, <m>k_M</m> beliebige reelle Zahlen. Dann gibt es zu jedem <m>\varepsilon' \gt 0</m> eine reelle Zahl <m>t_0</m> sowie <m>M</m> ganze Zahlen <m>g_1</m>, <m>g_2</m>, <m>\cdots</m>, <m>g_M</m> derart, daß die <m>M</m> Ungleichungen</em>
+                    <md>
+                        <!-- Neither absolute-value bar prints; a blank gap stands before <. Read with bars, as the theorem needs and as the inequality is printed further down the page. -->
+                        <mrow>|L_m t_0 - k_m - g_m| \lt \varepsilon' \qquad (m = 1, 2, \cdots, M)</mrow>
+                    </md>
+                    <em>zugleich erfüllt sind.</em>
+                </p>
+
+                <p>
+                    Wir wenden diesen Satz an auf die Zahlen
+                    <md>
+                        <mrow>L_m \amp = \frac{1}{2\pi G} \beta_m \amp\amp (m = 1, 2, \cdots, M)</mrow>
+                        <mrow>k_m \amp = \frac{\varphi_m}{2\pi G} \amp\amp (m = 1, 2, \cdots, M)</mrow>
+                        <mrow>\varepsilon' \amp = \frac{\varepsilon_1}{2\pi G}.</mrow>
+                    </md>
+                    Die Voraussetzungen des Satzes sind offenbar erfüllt, da die Zahlen <m>\beta_1</m>, <m>\beta_2</m>, <m>\cdots</m>, <m>\beta_M</m>, also auch die Zahlen <m>L_1</m>, <m>L_2</m>, <m>\cdots</m>, <m>L_M</m>, im rationalen Körper linear unabhängig sind.
+                </p>
+
+                <p>
+                    Der Kroneckersche Satz ergibt alsdann die Existenz eines reellen <m>t_0</m>, sowie dazu gehöriger ganzer Zahlen <m>g_1</m>, <m>g_2</m>, <m>\cdots</m>, <m>g_M</m> derart, daß für alle <m>m = 1, 2, \cdots, M</m> die Ungleichung
+                    <md>
+                        <mrow>\left| \frac{1}{2\pi G} \beta_m t_0 - \frac{\varphi_m}{2\pi G} - g_m \right| \lt \frac{\varepsilon_1}{2\pi G},</mrow>
+                    </md>
+                    d. h. wenn wir mit <m>2\pi G</m> multiplizieren und <m>\mu_m = \mu_m(t_0)</m> statt <m>t_0 \beta_m</m> schreiben, die Ungleichung
+                    <md>
+                        <!-- A speck over ε_1 makes it look barred; read as ε_1, as in the inequality it repeats. -->
+                        <mrow>|\mu_m - \varphi_m - 2\pi G \cdot g_m| \lt \varepsilon_1</mrow>
+                    </md>
+                    besteht. Für dieses <m>t_0</m> ist alsdann
+                    <md>
+                        <mrow>\left| \sum_{n=1}^{N} a_n e^{-\lambda_n \sigma_0} \left\{ e^{-i(r_{n,1} \varphi_1 + r_{n,2} \varphi_2 + \cdots + r_{n,q_n} \varphi_{q_n})} \right. \right.</mrow>
+                        <mrow>\qquad\qquad \left. \left. {} - e^{-i(r_{n,1} \mu_1 + r_{n,2} \mu_2 + \cdots + r_{n,q_n} \mu_{q_n})} \right\} \right| \lt \frac{\varepsilon}{3}.</mrow>
+                    </md>
+                    Hieraus ergibt sich nun weiter
+                    <md>
+                        <!-- The first denominator is worn and could be taken for a 2; the sum ε/3 + 2ε/3 = ε requires the 3 it is read as. -->
+                        <!-- The opening absolute-value bar before f does not print; only the closing bar shows. Read with both bars. -->
+                        <mrow>|f(\sigma_0 + it_0) - u| \lt \frac{\varepsilon}{3} + \frac{2\varepsilon}{3} = \varepsilon,</mrow>
+                    </md>
+                    womit der <xref ref="bohr-1918-thm-1" text="custom">Satz I</xref> bewiesen ist.
+                </p>
+            </proof>
+        </theorem>
+
+        <p>
+            Zur Beleuchtung dieses Satzes werden wir seine Anwendung auf ein spezielles einfaches Beispiel zeigen.
+        </p>
+
+        <!-- The example (from "Beispiel:" to the end of § 3, PDF 148-150) is set in small type. -->
+        <p>
+            <em>Beispiel</em>: Es sei <m>\sum a_n e^{-\lambda_n s}</m> eine zur Exponentenfolge
+            <md>
+                <mrow>\lambda_1 = -1 - \log 2,\ \lambda_2 = -1,\ \lambda_3 = -\log 2,\ \lambda_4 = -1 + \log 2,\ \lambda_5 = 0,\ \lambda_6 = 1 - \log 2,</mrow>
+                <mrow>\lambda_7 = \log 2,\ \lambda_8 = 1,\ \lambda_9 = \log 3,\ \lambda_{10} = 1 + \log 2,\ \lambda_{11} = 2 \log 3,\ \cdots,\ \lambda_{n+10} = (n+1) \log 3,\ \cdots</mrow>
+            </md>
+            <!-- page 145 (PDF 149) -->
+            gehörige Dirichletsche Reihe. Diese Exponentenfolge besitzt offenbar die Basis
+            <md>
+                <mrow>B = \{\beta_1,\ \beta_2,\ \beta_3\} = \{1,\ \log 2,\ \log 3\}.</mrow>
+            </md>
+            Wir betrachten die spezielle Reihe <m>\sum a_n e^{-\lambda_n s}</m>, deren Koeffizienten <m>a_n</m> durch die Gleichungen
+            <md>
+                <mrow>a_1 = \frac{1}{8},\ a_2 = \frac{1}{2},\ a_3 = \frac{1}{4},\ a_4 = -\frac{1}{8},\ a_5 = \frac{1}{2},\ a_6 = \frac{1}{8},\ a_7 = -\frac{1}{4},\ a_8 = \frac{1}{2},</mrow>
+                <mrow>a_9 = -\frac{3}{4},\ a_{10} = -\frac{1}{8},\ a_{11} = -\frac{3}{8},\ \cdots,\ a_{n+10} = -\frac{3}{2^{n+2}},\ \cdots</mrow>
+            </md>
+            gegeben sind, also die Dirichletsche Reihe
+            <md>
+                <mrow>f(s) = \amp \frac{1}{8} e^{(1 + \log 2) s} + \frac{1}{2} e^{s} + \frac{1}{4} e^{s \log 2} - \frac{1}{8} e^{(1 - \log 2) s} + \frac{1}{2} + \frac{1}{8} e^{-(1 - \log 2) s} - \frac{1}{4} e^{-s \log 2}</mrow>
+                <mrow>\amp + \frac{1}{2} e^{-s} - \frac{1}{8} e^{-(1 + \log 2) s} + \sum_{n=1}^{\infty} \left(-\frac{3}{2^{n+1}}\right) e^{-s n \log 3},</mrow>
+            </md>
+            die offenbar für <m>\sigma \gt -\frac{\log 2}{\log 3}</m> absolut konvergiert. Wir werden die Menge <m>V = V(0)</m> der Werte <m>v</m> untersuchen, welche diese Reihe <m>f(s)</m> auf der Geraden <m>\sigma = 0</m> annimmt. Zu diesem Zwecke betrachten wir die im obigen Sinne zugehörige Funktion der <em>drei unabhängigen Variabeln</em>
+            <md>
+                <mrow>F(x_1, x_2, x_3) \amp = \frac{1}{8} e^{x_1 + x_2} + \frac{1}{2} e^{x_1} + \frac{1}{4} e^{x_2} - \frac{1}{8} e^{x_1 - x_2} + \frac{1}{2} + \frac{1}{8} e^{-x_1 + x_2} - \frac{1}{4} e^{-x_2}</mrow>
+                <mrow>\amp \qquad + \frac{1}{2} e^{-x_1} - \frac{1}{8} e^{-x_1 - x_2} + \sum_{n=1}^{\infty} \left(-\frac{3}{2^{n+1}}\right) e^{-n x_3}</mrow>
+                <mrow>\amp = \frac{1}{2} (e^{x_1} + e^{-x_1}) + \frac{1}{8} (e^{x_2} - e^{-x_2}) (2 + e^{x_1} + e^{-x_1}) + \left(\frac{1}{2} - \frac{3}{2} \sum_{n=1}^{\infty} \frac{1}{2^n} e^{-n x_3}\right)</mrow>
+                <mrow>\amp = \cos(ix_1) - \frac{1}{2} i \sin(ix_2) (1 + \cos(ix_1)) + \frac{1 - 2e^{-x_3}}{2 - e^{-x_3}} \qquad (\Re(x_3) \gt -\log 2)</mrow>
+            </md>
+            und werden zunächst die Menge <m>U = U(0)</m> aller Werte <m>u</m> bestimmen, welche diese Funktion <m>F(x_1, x_2, x_3)</m> annimmt, wenn die Variabeln <m>x_1</m>, <m>x_2</m>, <m>x_3</m> unabhängig voneinander die Geraden <m>\Re(x_1) = 0</m>, <m>\Re(x_2) = 0</m>, <m>\Re(x_3) = 0</m> durchlaufen. Hierbei durchlaufen
+            <md>
+                <mrow>\xi_1 = \cos(ix_1), \quad \xi_2 = \sin(ix_2), \quad \xi_3 = \frac{1 - 2e^{-x_3}}{2 - e^{-x_3}}</mrow>
+            </md>
+            <em>unabhängig voneinander</em> die Intervalle <m>-1 \leqq \xi_1 \leqq 1</m><!-- The lower bars of both signs around ξ_1 are faint here; read as ≦, as the same interval is printed clearly two lines below. -->, <m>-1 \leqq \xi_2 \leqq 1</m> und den Kreis <m>|\xi_3| = 1</m>, und es ist somit die gesuchte Menge <m>U</m> mit der Menge aller Werte identisch, welche die Funktion
+            <md>
+                <mrow>G(\xi_1, \xi_2, \xi_3) = \xi_1 - \frac{1}{2} i \xi_2 (1 + \xi_1) + \xi_3</mrow>
+            </md>
+            annimmt, wenn die Variabeln <m>\xi_1</m>, <m>\xi_2</m>, <m>\xi_3</m> unabhängig voneinander die obigen Intervalle <m>-1 \leqq \xi_1 \leqq 1</m>, <m>-1 \leqq \xi_2 \leqq 1</m> und den Kreis <m>|\xi_3| = 1</m> durchlaufen. Wir bemerken zunächst, daß die Menge der Werte, welche die Funktion <m>\xi_1 - \frac{1}{2} i \xi_2 (1 + \xi_1)</m> für
+            <!-- page 146 (PDF 150) -->
+            <m>-1 \leqq \xi_1 \leqq 1</m>, <m>-1 \leqq \xi_2 \leqq 1</m> annimmt, offenbar aus den sämtlichen Punkten in dem abgeschlossenen Dreieck mit den Eckpunkten <m>-1</m>, <m>1 + i</m> und <m>1 - i</m> besteht. Hieraus folgt dann weiter, daß die gesuchte Menge <m>U</m> aller Werte, welche die Funktion <m>G(\xi_1, \xi_2, \xi_3)</m> für <m>-1 \leqq \xi_1 \leqq 1</m>, <m>-1 \leqq \xi_2 \leqq 1</m>, <m>|\xi_3| = 1</m><!-- The = in |ξ_3| = 1 is broken (its lower bar shows a stroke); read as =. --> annimmt, aus allen Punkten <m>u</m> mit der folgenden Eigenschaft besteht: es gibt mindestens einen Punkt in dem obigen abgeschlossenen Dreieck, dessen Abstand von <m>u</m> gleich <m>1</m> ist. Hieraus schließen wir sofort, daß die Menge <m>U</m> aus allen Punkten in dem auf <xref ref="bohr-1918-fig-1" text="custom">Figur 1</xref> skizzierten abgeschlossenen Bereiche besteht, welcher von drei geradlinigen Stücken und drei Kreisbogen begrenzt ist. Nach dem <xref ref="bohr-1918-thm-1" text="custom">Satze 1</xref> ist also die gesuchte Menge <m>V</m> der Werte, welche die Dirichletsche Reihe auf der Achse des Imaginären annimmt, ganz in diesem abgeschlossenen Bereiche gelegen und zwar dort überall dicht.
+        </p>
+
+        <!-- Original: Fig. 1, set at the left of the text on page 146 (PDF 150); no caption beyond the label. -->
+        <figure xml:id="bohr-1918-fig-1">
+            <caption/>
+            <image source="bohr-1918-figure-1" width="40%">
+                <description><p>A closed convex region in the complex plane, bounded by three straight segments and three circular arcs, drawn around the triangle with vertices <m>-1</m>, <m>1+i</m> and <m>1-i</m>. The real axis is drawn through it and marked at <m>-2</m>, <m>-1</m>, <m>0</m>, <m>1</m> and <m>2</m>; the region meets the axis at <m>-2</m> and <m>2</m>. Dashed lines join <m>-1</m> to <m>1+i</m> and to <m>1-i</m>, join <m>1+i</m> to <m>1-i</m>, and run from each vertex perpendicular to the boundary at the ends of the arcs.</p></description>
+            </image>
+        </figure>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="bohr-1918-sec-4">
+        <title>Beziehung der Menge <m>W</m> zur Menge <m>V</m></title>
+
+        <p>
+            Wir bezeichnen wie immer mit <m>V = V(\sigma_0)</m> bzw. <m>W = W(\sigma_0)</m> die Menge aller Werte, welche die für <m>\sigma \gt A</m> absolut konvergente Dirichletsche Reihe <m>f(s) = \sum a_n e^{-\lambda_n s}</m> auf bzw. in unendlicher Nähe der Geraden <m>\sigma = \sigma_0 (\gt A)</m> annimmt. Dann werden wir in diesem Paragraphen, welcher von rein funktionentheoretischem Inhalte ist (d. h. in welchem der Begriff einer Basis nicht benutzt wird) den folgenden Satz beweisen.
+        </p>
+
+        <!-- Original: Satz 2 -->
+        <theorem xml:id="bohr-1918-thm-2">
+            <statement>
+                <p>
+                    Die Menge <m>W</m> ist die abgeschlossene Hülle von der Menge <m>V</m>.<!-- Original: footnote *), page 146 --><fn xml:id="bohr-1918-fn-huelle">Mit <q>der abgeschlossenen Hülle</q> einer Punktmenge <m>V</m> bezeichnen wir nach Carathéodory (<pubtitle>Vorlesungen über reelle Funktionen</pubtitle>, Leipzig 1918, S. 57)<!-- XREF: outside this book (Carathéodory, Vorlesungen über reelle Funktionen, Leipzig 1918, S. 57) --> diejenige abgeschlossene Menge, welche aus <m>V</m> durch Hinzufügung derjenigen Häufungspunkte von <m>V</m>, die nicht zu <m>V</m> gehören, entsteht.</fn>
+                </p>
+            </statement>
+            <!-- Original: "Beweis." (spaced) -->
+            <proof>
+                <p>
+                    Wir führen den Beweis in zwei Teilen, indem wir einerseits beweisen, daß jeder Punkt <m>w</m> der Menge <m>W</m> zur abgeschlossenen Hülle von <m>V</m> gehört, und andererseits, daß jeder Punkt <m>h</m> dieser Hülle in <m>W</m> enthalten ist.
+                </p>
+
+                <p>
+                    1. Es sei <m>w</m> ein beliebiger Punkt der Menge <m>W</m>, also ein Wert, welcher von der Funktion <m>f(s)</m> in unendlicher Nähe der Geraden <m>\sigma = \sigma_0</m> angenommen wird. Dann gibt es nach der Definition von <m>W</m> eine Folge komplexer Zahlen (die nicht voneinander verschieden zu sein brauchen)
+                    <md>
+                        <mrow>s_1 = \sigma_1 + it_1, \quad s_2 = \sigma_2 + it_2, \quad \cdots, \quad s_n = \sigma_n + it_n, \quad \cdots,</mrow>
+                    </md>
+                    für welche
+                    <md>
+                        <mrow>f(s_n) = f(\sigma_n + it_n) = w \qquad (n = 1, 2, 3, \cdots)</mrow>
+                    </md>
+                    und
+                    <md>
+                        <mrow>\lim_{n \to \infty} \sigma_n = \sigma_0</mrow>
+                    </md>
+                    ist. Hierbei können wir offenbar annehmen, daß sämtliche Zahlen
+                    <!-- page 147 (PDF 151) -->
+                    <m>\sigma_n (n = 1, 2, 3, \cdots)</m> in einem festen Intervalle <m>\sigma' \lt \sigma \lt \sigma''</m> liegen, wo <m>\sigma' \gt A</m> ist. Der Beweis, daß <m>w</m> der abgeschlossenen Hülle von <m>V</m> angehört, ist offenbar geführt, wenn wir zeigen, daß die Differenz
+                    <md>
+                        <mrow>w - f(\sigma_0 + it_n) = f(\sigma_n + it_n) - f(\sigma_0 + it_n)</mrow>
+                    </md>
+                    für <m>n \to \infty</m> gegen Null strebt. Dies folgt aber sofort daraus, daß die Ableitung <m>f'(s)</m> für <m>\sigma' \lt \sigma \lt \sigma''</m> beschränkt ist; in der Tat ist für <m>\sigma' \lt \sigma \lt \sigma''</m>
+                    <md>
+                        <mrow>|f'(s)| = \left| \sum_{n=1}^{\infty} a_n \lambda_n e^{-\lambda_n s} \right| \leqq \sum_{n=1}^{\infty} |a_n| \cdot |\lambda_n| \left(e^{-\lambda_n \sigma'} + e^{-\lambda_n \sigma''}\right) = k,</mrow>
+                    </md>
+                    und somit auch
+                    <md>
+                        <mrow>|f(\sigma_n + it_n) - f(\sigma_0 + it_n)| \leqq k\, |\sigma_n - \sigma_0|.</mrow>
+                    </md>
+                </p>
+
+                <p>
+                    2. Es sei <m>h</m> eine beliebige Zahl der abgeschlossenen Hülle von <m>V</m>; dann gibt es eine Folge reeller Zahlen (die nicht voneinander verschieden zu sein brauchen)
+                    <md>
+                        <mrow>t_1,\ t_2,\ t_3,\ \cdots,\ t_m,\ \cdots</mrow>
+                    </md>
+                    derart, daß
+                    <md>
+                        <mrow>\lim_{m \to \infty} f(\sigma_0 + it_m) = h</mrow>
+                    </md>
+                    ist. Wir haben zu zeigen, daß <m>h</m> der Menge <m>W</m> angehört, d. h. daß bei jedem beliebig kleinem <m>\delta \gt 0</m> die Gleichung <m>f(s) = h</m> im Streifen <m>\sigma_0 - \delta \lt \sigma \lt \sigma_0 + \delta</m> eine Lösung besitzt. Hierbei können wir voraussetzen, daß <m>\delta \lt \sigma_0 - A</m> ist, und daß <m>f(s)</m> keine Konstante ist, d. h. daß es in der Reihe <m>\sum a_n e^{-\lambda_n s}</m> mindestens ein Glied <m>a_n e^{-\lambda_n s}</m> mit <m>\lambda_n \neq 0</m> gibt, dessen Koeffizient <m>a_n \neq 0</m> ist.
+                </p>
+
+                <p>
+                    Es bezeichne (für alle <m>m = 1, 2, 3, \cdots</m>, <m>n = 1, 2, 3, \cdots</m>) <m>\theta_n^{(m)}</m> diejenige reelle Zahl im Intervalle <m>0 \leqq \theta \lt 2\pi</m>, die kongruent <m>\lambda_n t_m</m> (modulo <m>2\pi</m>) ist; dann ist bei jedem <m>m = 1, 2, 3, \cdots</m>
+                    <md>
+                        <mrow>f(\sigma_0 + it_m) = \sum_{n=1}^{\infty} a_n e^{-\lambda_n (\sigma_0 + it_m)} = \sum_{n=1}^{\infty} a_n e^{-\lambda_n \sigma_0} e^{-i\theta_n^{(m)}}.</mrow>
+                    </md>
+                    Wir betrachten die reelle Doppelfolge
+                    <md>
+                        <mrow>\begin{matrix} \theta_1', \amp \theta_2', \amp \cdots, \amp \theta_n', \amp \cdots \\ \theta_1'', \amp \theta_2'', \amp \cdots, \amp \theta_n'', \amp \cdots \\ \cdots \amp \cdots \amp \cdots \amp \cdots \amp \cdots \\ \theta_1^{(m)}, \amp \theta_2^{(m)}, \amp \cdots, \amp \theta_n^{(m)}, \amp \cdots \\ \cdots \amp \cdots \amp \cdots \amp \cdots \amp \cdots \end{matrix}</mrow>
+                    </md>
+                    Da sämtliche Elemente <m>\theta_n^{(m)}</m> dieser Doppelfolge unterhalb einer festen Schranke, <m>2\pi</m>, liegen, gibt es nach einem bekannten Satze eine zur Doppelfolge
+                    <!-- page 148 (PDF 152) -->
+                    gehörige Folge positiver ganzer Zahlen <m>m_1</m>, <m>m_2</m>, <m>\cdots</m>, <m>m_l</m>, <m>\cdots</m> derart, daß bei jedem festen <m>n = 1, 2, 3, \cdots</m> die Folge
+                    <md>
+                        <mrow>\theta_n^{(m_1)}, \quad \theta_n^{(m_2)}, \quad \cdots, \quad \theta_n^{(m_l)}, \quad \cdots</mrow>
+                    </md>
+                    einem Grenzwerte <m>\theta_n</m> zustrebt, d. h. daß
+                    <md>
+                        <mrow>\lim_{l \to \infty} \theta_n^{(m_l)} = \theta_n \qquad \text{existiert.}</mrow>
+                    </md>
+                </p>
+
+                <p>
+                    Wir führen nunmehr die Dirichletsche Reihe
+                    <md>
+                        <mrow>g(s) = \sum_{n=1}^{\infty} b_n e^{-\lambda_n s},</mrow>
+                    </md>
+                    wo <m>b_n = a_n e^{-i\theta_n}</m> ist, in die Betrachtungen hinein. Wegen <m>|b_n| = |a_n|</m> ist diese Reihe für <m>\sigma \gt A</m> absolut konvergent und stellt also für <m>\sigma \gt A</m> eine analytische Funktion <m>g(s)</m> dar. Wir wollen beweisen, daß die Funktionenfolge
+                    <md>
+                        <mrow>f_1(s) = f(s + it_{m_1}), \quad f_2(s) = f(s + it_{m_2}), \quad \cdots, \quad f_l(s) = f(s + it_{m_l}), \quad \cdots</mrow>
+                    </md>
+                    im Kreise <m>|s - \sigma_0| \lt \delta</m> gleichmäßig gegen die Funktion <m>g(s)</m> konvergiert. In der Tat, wegen der Konvergenz der Reihe mit positiven Gliedern
+                    <md>
+                        <mrow>\sum_{n=1}^{\infty} |a_n|\, e^{-\lambda_n (\sigma_0 - \delta)}</mrow>
+                    </md>
+                    ist die unendliche Reihe
+                    <md>
+                        <mrow>H(\sigma, \psi_1, \psi_2, \cdots, \psi_n, \cdots) = \sum_{n=1}^{\infty} a_n e^{-\lambda_n \sigma} e^{-i\psi_n}</mrow>
+                    </md>
+                    für
+                    <md>
+                        <mrow>\sigma_0 - \delta \lt \sigma \lt \sigma_0 + \delta, \quad -\infty \lt \psi_n \lt \infty \qquad (n = 1, 2, 3, \cdots)</mrow>
+                    </md>
+                    gleichmäßig konvergent, und weil ferner bei jedem festen <m>n</m> die Funktion <m>a_n e^{-\lambda_n s} e^{-i\theta_n^{(m_l)}}</m> für <m>l \to \infty</m> im Kreise <m>|s - \sigma_0| \lt \delta</m> gleichmäßig gegen <m>a_n e^{-\lambda_n s} e^{-i\theta_n}</m> konvergiert, gilt in diesem Kreise <m>|s - \sigma_0| \lt \delta</m> gleichmäßig der Grenzübergang
+                    <md>
+                        <mrow>\lim_{l \to \infty} f_l(s) \amp = \lim_{l \to \infty} f(s + it_{m_l}) = \lim_{l \to \infty} \sum_{n=1}^{\infty} a_n e^{-\lambda_n s} e^{-i\lambda_n t_{m_l}} = \lim_{l \to \infty} \sum_{n=1}^{\infty} a_n e^{-\lambda_n s} e^{-i\theta_n^{(m_l)}}</mrow>
+                        <mrow>\amp = \sum_{n=1}^{\infty} a_n e^{-\lambda_n s} e^{-i\theta_n} = \sum_{n=1}^{\infty} b_n e^{-\lambda_n s} = g(s).</mrow>
+                    </md>
+                    Hierin ist speziell enthalten, daß
+                    <md>
+                        <mrow>g(\sigma_0) = \lim_{l \to \infty} f_l(\sigma_0) = \lim_{l \to \infty} f(\sigma_0 + it_{m_l}) = h \qquad \text{ist.}</mrow>
+                    </md>
+                </p>
+
+                <p>
+                    Da es nach Voraussetzung mindestens ein <m>n</m> gibt, für welches <m>\lambda_n \neq 0</m> und <m>b_n = a_n e^{-i\theta_n} \neq 0</m> sind, und die analytische Funktion <m>g(s)</m> daher keine Konstante ist, läßt sich eine positive Zahl <m>d \lt \delta</m> derart wählen, daß auf der ganzen Kreisperipherie <m>|s - \sigma_0| = d</m> die Ungleichung <m>g(s) \neq g(\sigma_0) = h</m>
+                    <!-- page 149 (PDF 153) -->
+                    besteht, d. h. daß das Minimum <m>M</m> von <m>|g(s) - h|</m> für <m>|s - \sigma_0| = d</m> positiv ist. Wegen der für <m>|s - \sigma_0| \lt \delta</m> gleichmäßigen Konvergenz von <m>f_l(s)</m> gegen die Grenzfunktion <m>g(s)</m> läßt sich ein so großes <m>L</m> wählen, daß für <m>|s - \sigma_0| = d</m>
+                    <md>
+                        <!-- The minus sign is printed with a small stroke below it; read as minus. -->
+                        <mrow>|f_L(s) - g(s)| \lt M</mrow>
+                    </md>
+                    ist. Aus den beiden Ungleichungen
+                    <md>
+                        <mrow>\amp |g(s) - h| \geqq M \amp\amp (\text{für } |s - \sigma_0| = d)</mrow>
+                        <mrow>\text{und}\quad \amp |(f_L(s) - h) - (g(s) - h)| \lt M \amp\amp (\text{für } |s - \sigma_0| = d)</mrow>
+                    </md>
+                    folgt aber nach einem bekannten funktionentheoretischen Satze, daß die zwei analytischen Funktionen <m>g(s) - h</m> und <m>f_L(s) - h</m> im Kreise <m>|s - \sigma_0| \lt d</m> dieselbe Anzahl von Nullstellen besitzen. Die Funktion <m>f_L(s) - h</m> hat also in diesem Kreise mindestens eine Nullstelle, weil ja die Funktion <m>g(s) - h</m> im Punkte <m>s = \sigma_0</m> Null wird. Hiermit ist der Beweis vollendet; denn einer Nullstelle <m>s'</m> der Funktion <m>f_L(s) - h = f(s + it_{m_L}) - h</m> im Kreise <m>|s - \sigma_0| \lt d</m> entspricht ja eine im Streifen <m>\sigma_0 - \delta \lt \sigma \lt \sigma_0 + \delta</m> gelegene Nullstelle <m>s' + it_{m_L}</m> der Funktion <m>f(s) - h</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: "Bemerkung zu Satz 2." (spaced run-in words), kept in the paragraph. -->
+        <p>
+            <em>Bemerkung zu <xref ref="bohr-1918-thm-2" text="custom">Satz 2</xref></em>. Wir heben zur Orientierung hervor, daß die Eigenschaft unserer Menge <m>W</m> <em>abgeschlossen</em> zu sein in dem Sinne für die Dirichletschen Reihen <em>charakteristisch</em> ist, daß sie <em>nicht</em> jeder Menge <m>W</m> zukommt, welche aus denjenigen Werten <m>w</m> besteht, die eine in einem Streifen <m>\sigma' \lt \sigma \lt \sigma''</m> beschränkte analytische Funktion <m>f(s)</m> in unendlicher Nähe einer in diesem Streifen gelegenen Geraden <m>\sigma = \sigma_0</m> annimmt. In der Tat ist z. B. die ganze transzendente Funktion <m>f(s) = e^{s^2}</m> in jedem Streifen <m>\sigma' \lt \sigma \lt \sigma''</m> beschränkt; dagegen ist sogar für <em>kein</em> <m>\sigma_0</m> die Menge <m>W = W(\sigma_0)</m> aller Werte, welche <m>f(s)</m> in unendlicher Nähe der Geraden <m>\sigma = \sigma_0</m> annimmt, abgeschlossen, weil offenbar diese Menge <m>W = W(\sigma_0)</m> die, zu <m>W</m> nicht gehörige, Zahl Null als Häufungspunkt besitzt.
+        </p>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="bohr-1918-sec-5">
+        <title>Beziehung der Menge <m>U</m> zur Menge <m>W</m></title>
+
+        <p>
+            Die Dirichletsche Reihe <m>\sum a_n e^{-\lambda_n s}</m> sei für <m>\sigma \gt A</m> absolut konvergent, wobei (bei einem festen <m>\sigma_0 \gt A</m>) <m>V</m>, <m>W</m> und <m>U</m> die üblichen Bedeutungen haben sollen. Aus den Resultaten der Paragraphen <xref ref="bohr-1918-sec-3" text="custom">3</xref> und <xref ref="bohr-1918-sec-4" text="custom">4</xref>, daß erstens die Menge <m>V</m> in die Menge <m>U</m> enthalten ist und in dieser Menge überall dicht liegt, und daß zweitens die Menge <m>W</m> die abgeschlossene Hülle der Menge <m>V</m> ist, folgt sofort, <em>daß <m>W</m> auch die abgeschlossene Hülle von <m>U</m> ist.</em>
+        </p>
+
+        <p>
+            Bisher war der Exponentenfolge
+            <md>
+                <mrow>\lambda_1 \lt \lambda_2 \cdots \lt \lambda_n \cdots \qquad (\lambda_n \to \infty)</mrow>
+            </md>
+            der Dirichletschen Reihe <m>\sum a_n e^{-\lambda_n s}</m> überhaupt keine einschränkende Bedingung auferlegt. Wir werden nunmehr in diesem Paragraphen voraussetzen,
+            <!-- page 150 (PDF 154) -->
+            daß die Zahlenmenge <m>\lambda_1</m>, <m>\lambda_2</m>, <m>\lambda_3</m>, <m>\cdots</m> eine <em>ganzzahlige</em> Basis besitzt. Dann gilt der folgende Satz.
+        </p>
+
+        <!-- Original: Satz 3 -->
+        <theorem xml:id="bohr-1918-thm-3">
+            <statement>
+                <p>
+                    Falls die Exponentenfolge <m>\lambda_1</m>, <m>\lambda_2</m>, <m>\cdots</m> der Dirichletschen Reihe <m>\sum a_n e^{-\lambda_n s}</m> eine ganzzahlige Basis besitzt, sind für jedes <m>\sigma_0 \gt A</m> die Mengen <m>U</m> und <m>W</m> identisch.
+                </p>
+            </statement>
+            <!-- Original: "Beweis:" (spaced) -->
+            <proof>
+                <p>
+                    Da <m>W</m> die abgeschlossene Hülle von <m>U</m> ist, genügt es offenbar zur Feststellung der Identität der beiden Mengen <m>U</m> und <m>W</m> nachzuweisen, <em>daß die Menge <m>U</m> abgeschlossen ist</em>, also daß jeder Häufungspunkt der Menge <m>U</m> zur Menge <m>U</m> gehört.
+                </p>
+
+                <p>
+                    Es sei <m>u^*</m> ein beliebiger Häufungspunkt der Menge <m>U</m>, also bei passender Wahl einer Folge zu <m>U</m> gehöriger Werte <m>u_1</m>, <m>u_2</m>, <m>\cdots</m>, <m>u_m</m>, <m>\cdots</m>
+                    <md>
+                        <mrow>u^* = \lim_{m \to \infty} u_m.</mrow>
+                    </md>
+                    Es sei ferner <m>\{\beta_1,\ \beta_2,\ \cdots\}</m> eine <em>ganzzahlige</em> Basis der Folge <m>\lambda_1</m>, <m>\lambda_2</m>, <m>\cdots</m>, also
+                    <md>
+                        <mrow>\lambda_n = r_{n,1} \beta_1 + r_{n,2} \beta_2 + \cdots + r_{n,q_n} \beta_{q_n},</mrow>
+                    </md>
+                    wo die Koeffizienten <m>r_{n,1}</m>, <m>r_{n,2}</m>, <m>\cdots</m>, <m>r_{n,q_n}</m> sämtlich ganz sind. Wir schreiben für alle <m>m = 1, 2, 3, \cdots</m>
+                    <md>
+                        <mrow>u_m = \sum_{n=1}^{\infty} a_n e^{-\lambda_n \sigma_0} e^{-i\left(r_{n,1} \varphi_1^{(m)} + r_{n,2} \varphi_2^{(m)} + \cdots + r_{n,q_n} \varphi_{q_n}^{(m)}\right)};</mrow>
+                    </md>
+                    hierbei können wir, weil die Zahlen <m>r_{n,q}</m> sämtlich <em>ganze</em> Zahlen sind, annehmen, daß die Größen <m>\varphi_\nu^{(m)}</m> sämtlich im Intervalle <m>0 \leqq \varphi \lt 2\pi</m> gewählt sind. Wir betrachten das Zahlenschema
+                    <md>
+                        <mrow>\begin{matrix} \varphi_1', \amp \varphi_2', \amp \cdots, \amp \varphi_\nu', \amp \cdots \\ \varphi_1'', \amp \varphi_2'', \amp \cdots, \amp \varphi_\nu'', \amp \cdots \\ \cdots \amp \cdots \amp \cdots \amp \cdots \amp \cdots \\ \varphi_1^{(m)}, \amp \varphi_2^{(m)}, \amp \cdots, \amp \varphi_\nu^{(m)}, \amp \cdots \\ \cdots \amp \cdots \amp \cdots \amp \cdots \amp \cdots \end{matrix}</mrow>
+                    </md>
+                    mit abzählbar vielen Reihen und mit endlich oder abzählbar vielen Kolonnen, je nachdem die Anzahl der Basiszahlen <m>\beta_1</m>, <m>\beta_2</m>, <m>\cdots</m> endlich oder abzählbar ist. Wegen <m>0 \leqq \varphi_\nu^{(m)} \lt 2\pi</m> läßt sich eine Folge positiver ganzer Zahlen <m>m_1 \lt m_2 \lt m_3 \cdots \lt m_l \cdots</m> derart wählen, daß bei jedem festen <m>\nu</m> die Folge
+                    <md>
+                        <mrow>\varphi_\nu^{(m_1)},\ \varphi_\nu^{(m_2)},\ \cdots,\ \varphi_\nu^{(m_l)},\ \cdots</mrow>
+                    </md>
+                    einem Grenzwerte <m>\varphi_\nu</m> zustrebt, d. h. daß
+                    <md>
+                        <mrow>\lim_{l \to \infty} \varphi_\nu^{(m_l)} = \varphi_\nu \qquad \text{existiert.}</mrow>
+                    </md>
+                </p>
+
+                <!-- page 151 (PDF 155) -->
+                <p>
+                    Dann behaupten wir: es ist
+                    <md>
+                        <mrow>u^* = \sum_{n=1}^{\infty} a_n e^{-\lambda_n \sigma_0} e^{-i(r_{n,1} \varphi_1 + r_{n,2} \varphi_2 + \cdots + r_{n,q_n} \varphi_{q_n})}.</mrow>
+                    </md>
+                    In der Tat, wegen der Konvergenz der Reihe <m>\sum |a_n|\, e^{-\lambda_n \sigma_0}</m> ist die unendliche Reihe
+                    <md>
+                        <mrow>f(\theta_1, \theta_2, \cdots, \theta_\nu, \cdots) = \sum_{n=1}^{\infty} a_n e^{-\lambda_n \sigma_0} e^{-i(r_{n,1} \theta_1 + r_{n,2} \theta_2 + \cdots + r_{n,q_n} \theta_{q_n})}</mrow>
+                    </md>
+                    für <m>-\infty \lt \theta_\nu \lt \infty</m> gleichmäßig konvergent, und es ist daher
+                    <md>
+                        <mrow>u^* \amp = \lim_{m \to \infty} u_m = \lim_{l \to \infty} u_{m_l}</mrow>
+                        <mrow>\amp = \lim_{l \to \infty} \sum_{n=1}^{\infty} a_n e^{-\lambda_n \sigma_0} e^{-i\left(r_{n,1} \varphi_1^{(m_l)} + r_{n,2} \varphi_2^{(m_l)} + \cdots + r_{n,q_n} \varphi_{q_n}^{(m_l)}\right)}</mrow>
+                        <mrow>\amp = \sum_{n=1}^{\infty} \lim_{l \to \infty} \left\{ a_n e^{-\lambda_n \sigma_0} e^{-i\left(r_{n,1} \varphi_1^{(m_l)} + r_{n,2} \varphi_2^{(m_l)} + \cdots + r_{n,q_n} \varphi_{q_n}^{(m_l)}\right)} \right\}</mrow>
+                        <mrow>\amp = \sum_{n=1}^{\infty} a_n e^{-\lambda_n \sigma_0} e^{-i(r_{n,1} \varphi_1 + r_{n,2} \varphi_2 + \cdots + r_{n,q_n} \varphi_{q_n})}.</mrow>
+                    </md>
+                    Es ist somit die Existenz endlich oder abzählbar vieler Zahlen <m>\varphi_1</m>, <m>\varphi_2</m>, <m>\cdots</m>, <m>\varphi_\nu</m>, <m>\cdots</m> derart bewiesen, daß
+                    <md>
+                        <mrow>u^* = \sum_{n=1}^{\infty} a_n e^{-\lambda_n \sigma_0} e^{-i(r_{n,1} \varphi_1 + r_{n,2} \varphi_2 + \cdots + r_{n,q_n} \varphi_{q_n})}</mrow>
+                    </md>
+                    ist, d. h. es ist <m>u^*</m> ein Element der Menge <m>U</m>. Hiermit ist der <xref ref="bohr-1918-thm-3" text="custom">Satz 3</xref> bewiesen.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: "Bemerkung zu Satz III:" (spaced run-in words; the page prints the Roman numeral), kept in the paragraph. -->
+        <p>
+            <em>Bemerkung zu <xref ref="bohr-1918-thm-3" text="custom">Satz III</xref></em>: In dem obigen Satze <m>U = W</m> war über die Exponentenfolge <m>\lambda_1</m>, <m>\lambda_2</m>, <m>\cdots</m> vorausgesetzt, daß sie eine <em>ganzzahlige</em> Basis besitzt. Wir werden zeigen, daß diese Bedingung <em>wesentlich</em> ist, d. h. daß der Satz nicht mehr gilt, wenn die Bedingung weggelassen wird. Dies zeigen wir dadurch, daß wir eine Dirichletsche Reihe <m>\sum a_n e^{-\lambda_n s}</m> konstruieren, für die (sogar bei <em>jedem</em> <m>\sigma_0 \gt A</m>) die Menge <m>U = U(\sigma_0)</m> <em>nicht</em> abgeschlossen ist.
+        </p>
+
+        <p>
+            Wir gehen von der Exponentenfolge
+            <md>
+                <mrow>\lambda_1 = 1 + \frac{1}{2}, \quad \lambda_2 = 3 + \frac{1}{6}, \quad \cdots, \quad \lambda_n = 2n - 1 + \frac{1}{2(2n-1)}, \quad \cdots</mrow>
+            </md>
+            aus, welche (nach <xref ref="bohr-1918-sec-1" text="custom">§ 1</xref>) keine ganzzahlige Basis besitzt, und betrachten die Dirichletsche Reihe
+            <!-- page 152 (PDF 156) -->
+            <md>
+                <mrow>f(s) = \sum_{n=1}^{\infty} e^{-\lambda_n s} = \sum_{n=1}^{\infty} e^{-\left(2n - 1 + \frac{1}{2(2n-1)}\right) s},</mrow>
+            </md>
+            deren absolute Konvergenzabszisse offenbar gleich Null ist. Weil <m>B = \{\beta_1\} = \{1\}</m> eine Basis der Exponentenfolge ist, besteht für jedes <m>\sigma_0 \gt 0</m> die Menge <m>U = U(\sigma_0)</m> aus denjenigen Werten <m>u</m>, welche die Funktion
+            <md>
+                <mrow>F(x_1) = \sum_{n=1}^{\infty} e^{-\lambda_n x_1} = f(x_1)</mrow>
+            </md>
+            annimmt, wenn die Variable <m>x_1</m> die Gerade <m>\Re(x_1) = \sigma_0</m> durchläuft, d. h. die Menge <m>U = U(\sigma_0)</m> ist mit der Menge <m>V = V(\sigma_0)</m> aller Werte <m>v</m> identisch, welche die Funktion <m>f(\sigma_0 + it)</m> für <m>-\infty \lt t \lt \infty</m> annimmt. Wir führen den Nachweis, daß diese Menge <m>U(\sigma_0)</m> nicht abgeschlossen ist, dadurch, daß wir zeigen, daß die Zahl
+            <md>
+                <mrow>z = -\sum_{n=1}^{\infty} e^{-\lambda_n \sigma_0} = -\sum_{n=1}^{\infty} e^{-\left(2n - 1 + \frac{1}{2(2n-1)}\right) \sigma_0}</mrow>
+            </md>
+            ein Häufungspunkt von <m>U</m> ist ohne zur Menge <m>U</m> zu gehören.
+        </p>
+
+        <p>
+            In der Tat ist für jedes reelle <m>t</m>
+            <md>
+                <mrow>f(\sigma_0 + it) = \sum_{n=1}^{\infty} e^{-\lambda_n (\sigma_0 + it)} = \sum_{n=1}^{\infty} e^{-\lambda_n \sigma_0} e^{-i\mu_n(t)},</mrow>
+            </md>
+            wo
+            <md>
+                <mrow>\mu_n(t) = \lambda_n t = t \left(2n - 1 + \frac{1}{2(2n-1)}\right)</mrow>
+            </md>
+            ist. Damit <m>e^{-i\mu_n(t)} = -1</m> ist, ist somit notwendig und hinreichend, daß
+            <md>
+                <mrow>t \left(2n - 1 + \frac{1}{2(2n-1)}\right) = (2q + 1)\pi</mrow>
+            </md>
+            ist, wo <m>q</m> eine <em>ganze</em> Zahl ist, also daß
+            <md>
+                <mrow>t = \frac{2q + 1}{2n - 1 + \frac{1}{2(2n-1)}} \cdot \pi = \frac{(2n-1)(2q+1)}{2(2n-1)^2 + 1} \cdot 2\pi</mrow>
+            </md>
+            ist. Hieraus folgt:
+        </p>
+
+        <p>
+            1. Weil <m>2n - 1</m> zu <m>2(2n-1)^2 + 1</m> teilerfremd ist, hat offenbar jede Lösung <m>t</m> der Gleichung <m>e^{-i\mu_n(t)} = -1</m> die Form
+            <md>
+                <mrow>t = \frac{\alpha (2n - 1)}{\beta} \cdot 2\pi,</mrow>
+            </md>
+            wo <m>\alpha</m> und <m>\beta</m> von Null verschiedene ganze Zahlen sind, von denen <m>\beta</m> zu <m>2n - 1</m> teilerfremd ist. Hieraus schließen wir, daß es kein derartiges <m>t</m> gibt, das <em>gleichzeitig</em> den unendlich vielen Gleichungen
+            <md>
+                <mrow>e^{-i\mu_n(t)} = -1 \qquad (n = 1, 2, 3, \cdots)</mrow>
+            </md>
+            <!-- page 153 (PDF 157) -->
+            genügt, und daraus weiter, daß für kein reelles <m>t</m> die Gleichung
+            <md>
+                <mrow>\sum_{n=1}^{\infty} e^{-\lambda_n \sigma_0} e^{-i\mu_n(t)} = -\sum_{n=1}^{\infty} e^{-\lambda_n \sigma_0},</mrow>
+            </md>
+            d. h. die Gleichung
+            <md>
+                <mrow>f(\sigma_0 + it) = z</mrow>
+            </md>
+            besteht. Die Zahl <m>z</m> gehört also nicht der Menge <m>U</m> an.
+        </p>
+
+        <p>
+            2. Dagegen ist <m>z</m> Häufungspunkt der Menge <m>U</m>. Um dies zu beweisen genügt es offenbar auf Grund der gleichmäßigen Konvergenz von
+            <md>
+                <mrow>\sum_{n=1}^{\infty} e^{-\lambda_n \sigma_0} e^{-i\mu_n(t)} \qquad (-\infty \lt t \lt \infty)</mrow>
+            </md>
+            zu beweisen, daß es zu jedem gegebenen <m>N \gt 1</m> eine reelle Zahl <m>t</m> gibt, welche die <m>N</m> Gleichungen
+            <md>
+                <mrow>e^{-i\mu_n(t)} = -1 \qquad (n = 1, 2, \cdots, N)</mrow>
+            </md>
+            gleichzeitig erfüllt, also eine Zahl <m>t = t_0</m>, für welche die <m>N</m> Gleichungen
+            <md>
+                <mrow>t_0 = \frac{(2n-1)(2q_n+1)}{2(2n-1)^2 + 1} \cdot 2\pi \qquad (n = 1, 2, \cdots, N)</mrow>
+            </md>
+            in ganzen Zahlen <m>q_1</m>, <m>q_2</m>, <m>\cdots</m>, <m>q_N</m> lösbar sind. Dies ist aber offenbar für
+            <md>
+                <mrow>t_0 = 2\pi \prod_{n=1}^{N} (2n - 1) = 1 \cdot 3 \cdot 5 \cdots (2N - 1) \cdot 2\pi</mrow>
+            </md>
+            der Fall. Hiermit ist die Behauptung bewiesen.
+        </p>
+    </section>
+
+    <!-- Original: § 6. -->
+    <section xml:id="bohr-1918-sec-6">
+        <title>Eine Klasseneinteilung Dirichletscher Reihen</title>
+
+        <p>
+            Bei den Betrachtungen in diesem Paragraphen gehen wir von einer beliebig gegebenen, <em>festgehaltenen</em> Exponentenfolge
+            <md>
+                <mrow>\lambda_1 \lt \lambda_2 \lt \lambda_3 \cdots \lt \lambda_n \cdots \qquad (\lambda_n \to \infty)</mrow>
+            </md>
+            aus und werden eine Klasseneinteilung aller zu dieser Exponentenfolge gehöriger Dirichletscher Reihen <m>\sum a_n e^{-\lambda_n s}</m> vornehmen.
+        </p>
+
+        <p>
+            Es sei
+            <md>
+                <mrow>B = \{\beta_1,\ \beta_2,\ \cdots\}</mrow>
+            </md>
+            eine (beliebig ausgewählte) Basis der gegebenen Zahlenfolge <m>\lambda_1</m>, <m>\lambda_2</m>, <m>\cdots</m>, und es sei
+            <md>
+                <mrow>\lambda_n = r_{n,1} \beta_1 + r_{n,2} \beta_2 + \cdots + r_{n,q_n} \beta_{q_n}</mrow>
+            </md>
+            die Darstellung von <m>\lambda_n</m> durch Zahlen der Basis <m>B</m>. Wir führen den Begriff <em>Äquivalenz</em> Dirichletscher Reihen durch die folgende Definition ein.
+        </p>
+
+        <!-- page 154 (PDF 158) -->
+        <!-- Original: "Definition:" (spaced run-in word), unnumbered; kept in the paragraph (see notes). -->
+        <p>
+            <em>Definition</em>: <em>Eine Dirichletsche Reihe <m>\sum a_n e^{-\lambda_n s}</m> heißt einer Dirichletschen Reihe <m>\sum b_n e^{-\lambda_n s}</m> äquivalent, was wir durch</em>
+            <md>
+                <!-- The lower limit of the second sum is worn (it looks like q = 1); read as n = 1, as in the first sum. -->
+                <mrow>\sum_{n=1}^{\infty} a_n e^{-\lambda_n s} \sim \sum_{n=1}^{\infty} b_n e^{-\lambda_n s}</mrow>
+            </md>
+            <em>bezeichnen werden, wenn es eine (je nachdem die Basis <m>B</m> endlich oder abzählbar viele Zahlen enthält) endliche oder abzählbare Folge reeller Zahlen <m>\varphi_1</m>, <m>\varphi_2</m>, <m>\cdots</m>, <m>\varphi_m</m>, <m>\cdots</m> derart gibt, daß für jedes <m>n = 1, 2, 3, \cdots</m></em>
+            <md>
+                <mrow>b_n = a_n e^{-i(r_{n,1} \varphi_1 + r_{n,2} \varphi_2 + \cdots + r_{n,q_n} \varphi_{q_n})} \qquad \textit{ist.}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Zu dieser Definition fügen wir sogleich die folgenden Bemerkungen hinzu:
+        </p>
+
+        <!-- Original: I. (Bemerkung) -->
+        <remark xml:id="bohr-1918-rem-I">
+            <title>I</title>
+            <p>
+                <em>Die Definition der Äquivalenz ist von der speziellen Wahl der benutzten Basis <m>B</m> unabhängig.</em>
+            </p>
+            <p>
+                In der Tat, es seien <m>B = \{\beta_1,\ \beta_2,\ \cdots\}</m> und <m>C = \{\gamma_1,\ \gamma_2,\ \cdots\}</m> zwei verschiedene Basen der Exponentenfolge <m>\lambda_1</m>, <m>\lambda_2</m>, <m>\cdots</m>, und es sei
+                <md>
+                    <mrow>\amp \lambda_n = r_{n,1} \beta_1 + r_{n,2} \beta_2 + \cdots + r_{n,q_n} \beta_{q_n}</mrow>
+                    <mrow>\text{bzw.}\quad \amp \lambda_n = R_{n,1} \gamma_1 + R_{n,2} \gamma_2 + \cdots + R_{n,Q_n} \gamma_{Q_n}</mrow>
+                </md>
+                die Darstellung von <m>\lambda_n</m> durch Zahlen der Basis <m>B</m> bzw. <m>C</m>; ferner sei
+                <md>
+                    <mrow>\gamma_n = r_1^{(n)} \beta_{n_1} + r_2^{(n)} \beta_{n_2} + \cdots + r_m^{(n)} \beta_{n_m}</mrow>
+                </md>
+                die Darstellung von <m>\gamma_n</m> durch Zahlen der Basis <m>B</m>. Es werde nunmehr die Existenz einer endlichen oder abzählbaren Folge reeller Zahlen <m>\varphi_1</m>, <m>\varphi_2</m>, <m>\cdots</m>, <m>\varphi_m</m>, <m>\cdots</m> derart angenommen, daß
+                <md>
+                    <mrow>b_n = a_n e^{-i(r_{n,1} \varphi_1 + r_{n,2} \varphi_2 + \cdots + r_{n,q_n} \varphi_{q_n})} \qquad (n = 1, 2, 3, \cdots)</mrow>
+                </md>
+                ist. Dann folgt sofort die Existenz einer entsprechenden Folge reeller Zahlen <m>\Phi_1</m>, <m>\Phi_2</m>, <m>\cdots</m>, <m>\Phi_m</m>, <m>\cdots</m> derart, daß
+                <md>
+                    <mrow>b_n = a_n e^{-i(R_{n,1} \Phi_1 + R_{n,2} \Phi_2 + \cdots + R_{n,Q_n} \Phi_{Q_n})} \qquad (n = 1, 2, 3, \cdots)</mrow>
+                </md>
+                ist; wir haben in der Tat nur
+                <md>
+                    <mrow>\Phi_n = r_1^{(n)} \varphi_{n_1} + r_2^{(n)} \varphi_{n_2} + \cdots + r_m^{(n)} \varphi_{n_m} \qquad \text{zu setzen.}</mrow>
+                </md>
+            </p>
+        </remark>
+
+        <!-- Original: II. (Bemerkung) -->
+        <remark xml:id="bohr-1918-rem-II">
+            <title>II</title>
+            <p>
+                <em>Es ist</em>
+                <md>
+                    <mrow>\sum a_n e^{-\lambda_n s} \sim \sum a_n e^{-\lambda_n s}.</mrow>
+                </md>
+            </p>
+            <p>
+                Denn es ist
+                <md>
+                    <mrow>a_n = a_n e^{-i(r_{n,1} \cdot 0 + r_{n,2} \cdot 0 + \cdots + r_{n,q_n} \cdot 0)}.</mrow>
+                </md>
+            </p>
+        </remark>
+
+        <!-- Original: III. (Bemerkung) -->
+        <remark xml:id="bohr-1918-rem-III">
+            <title>III</title>
+            <p>
+                <em>Aus</em>
+                <md>
+                    <mrow>\amp \sum a_n e^{-\lambda_n s} \sim \sum b_n e^{-\lambda_n s}</mrow>
+                    <mrow>\textit{folgt}\quad \amp \sum b_n e^{-\lambda_n s} \sim \sum a_n e^{-\lambda_n s}.</mrow>
+                </md>
+            </p>
+            <p>
+                <!-- page 155 (PDF 159) -->
+                <md>
+                    <mrow>\text{Denn aus}\quad \amp b_n = a_n e^{-i(r_{n,1} \varphi_1 + r_{n,2} \varphi_2 + \cdots + r_{n,q_n} \varphi_{q_n})}</mrow>
+                    <mrow>\text{folgt}\quad \amp a_n = b_n e^{-i(r_{n,1}(-\varphi_1) + r_{n,2}(-\varphi_2) + \cdots + r_{n,q_n}(-\varphi_{q_n}))}</mrow>
+                </md>
+            </p>
+        </remark>
+
+        <!-- Original: IV. (Bemerkung) -->
+        <remark xml:id="bohr-1918-rem-IV">
+            <title>IV</title>
+            <p>
+                <em>Aus</em>
+                <md>
+                    <mrow>\amp \sum a_n e^{-\lambda_n s} \sim \sum b_n e^{-\lambda_n s}</mrow>
+                    <mrow>\textit{und}\quad \amp \sum b_n e^{-\lambda_n s} \sim \sum c_n e^{-\lambda_n s}</mrow>
+                    <mrow>\textit{folgt}\quad \amp \sum a_n e^{-\lambda_n s} \sim \sum c_n e^{-\lambda_n s}.</mrow>
+                </md>
+            </p>
+            <p>
+                <md>
+                    <mrow>\text{Denn aus}\quad \amp b_n = a_n e^{-i(r_{n,1} \varphi_1 + \cdots + r_{n,q_n} \varphi_{q_n})}</mrow>
+                    <mrow>\text{und}\quad \amp c_n = b_n e^{-i(r_{n,1} \varphi_1' + \cdots + r_{n,q_n} \varphi_{q_n}')}</mrow>
+                    <mrow>\text{folgt}\quad \amp c_n = a_n e^{-i(r_{n,1}(\varphi_1 + \varphi_1') + \cdots + r_{n,q_n}(\varphi_{q_n} + \varphi_{q_n}'))}.</mrow>
+                </md>
+            </p>
+        </remark>
+
+        <p>
+            Auf Grund der obigen Definition und der zugefügten Bemerkungen teilen wir nunmehr die sämtlichen zu der gegebenen Exponentenfolge <m>\lambda_1</m>, <m>\lambda_2</m>, <m>\cdots</m> gehörigen Dirichletschen Reihen derart in Klassen ein, <em>daß zwei Dirichletsche Reihen <m>\sum a_n e^{-\lambda_n s}</m> und <m>\sum b_n e^{-\lambda_n s}</m> dann und nur dann zu derselben Klasse gerechnet werden, wenn sie einander äquivalent sind.</em>
+        </p>
+
+        <p>
+            Wir bemerken zur Orientierung, daß eine Transformation <m>s = s' + i\tau</m> die Klasse einer Dirichletschen Reihe nicht ändert, d. h. es ist bei jedem reellen <m>\tau</m>
+            <md>
+                <mrow>\sum a_n e^{-\lambda_n s} \sim \sum a_n e^{-i\lambda_n \tau} \cdot e^{-\lambda_n s};</mrow>
+            </md>
+            denn es ist ja
+            <md>
+                <mrow>b_n = a_n e^{-i\lambda_n \tau} = a_n e^{-i(r_{n,1}(\beta_1 \tau) + r_{n,2}(\beta_2 \tau) + \cdots + r_{n,q_n}(\beta_{q_n} \tau))}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: "Beispiel." (spaced run-in word), kept in the paragraph. -->
+        <p>
+            <em>Beispiel</em>. Wir betrachten speziell die Exponentenfolge
+            <md>
+                <mrow>\lambda_1 = \log 1, \quad \lambda_2 = \log 2, \quad \cdots, \quad \lambda_n = \log n, \quad \cdots.</mrow>
+            </md>
+            Benutzen wir die (ganzzahlige) Basis
+            <md>
+                <mrow>B = \{\log 2,\ \log 3,\ \log 5,\ \cdots,\ \log p_n,\ \cdots\},</mrow>
+            </md>
+            so wird die Darstellung von <m>\lambda_n</m> mittels Zahlen der Basis durch
+            <md>
+                <!-- The exponents v_1, v_2, ..., v_m are read as Latin v (round-bottomed, like the v of |v - u| on PDF 146); see notes. -->
+                <mrow>\lambda_n = \log n = v_1 \log p_{n_1} + v_2 \log p_{n_2} + \cdots + v_m \log p_{n_m}</mrow>
+            </md>
+            gegeben, wo <m>p_{n_1}^{v_1} \cdot p_{n_2}^{v_2} \cdots p_{n_m}^{v_m}</m> die Zerlegung von <m>n</m> im Primfaktoren bedeutet. Die allgemeine Form einer zu einer gegebenen Dirichletschen Reihe <m>\sum a_n e^{-s \log n}</m> äquivalenten Dirichletschen Reihe <m>\sum b_n e^{-s \log n}</m> ist also durch
+            <md>
+                <mrow>\sum b_n e^{-s \log n} = \sum a_n e^{-i(v_1 \varphi_{n_1} + v_2 \varphi_{n_2} + \cdots + v_m \varphi_{n_m})} \cdot e^{-s \log n}</mrow>
+            </md>
+            gegeben. In anderer Schreibweise sind, wenn wir <m>z_m</m> statt <m>e^{-i\varphi_m}</m> setzen, die zu <m>\sum a_n \cdot n^{-s}</m> äquivalenten Dirichletschen Reihen <m>\sum b_n n^{-s}</m> durch
+            <md>
+                <mrow>\sum b_n n^{-s} \amp = \sum a_n z_{n_1}^{v_1} z_{n_2}^{v_2} \cdots z_{n_m}^{v_m} \cdot n^{-s}</mrow>
+                <mrow>\amp = a_1 + a_2 z_1 \cdot 2^{-s} + a_3 z_2 \cdot 3^{-s} + a_4 z_1^2 \cdot 4^{-s} + a_5 z_3 \cdot 5^{-s} + a_6 z_1 z_2 \cdot 6^{-s} + \cdots</mrow>
+            </md>
+            <!-- page 156 (PDF 160) -->
+            gegeben, wo <m>z_1</m>, <m>z_2</m>, <m>z_3</m>, <m>\cdots</m> eine beliebige abzählbare Folge von auf dem Einheitskreise gelegenen Zahlen bedeuten.
+        </p>
+
+        <p>
+            Es sei <m>\lambda_1</m>, <m>\lambda_2</m>, <m>\cdots</m> eine beliebige Exponentenfolge und
+            <md>
+                <!-- The subscript of the second λ is worn (a speck beside it); read as n. -->
+                <mrow>\sum a_n e^{-\lambda_n s} \sim \sum b_n e^{-\lambda_n s}.</mrow>
+            </md>
+            Dann ist speziell
+            <md>
+                <mrow>|a_n| = |b_n| \qquad (n = 1, 2, \cdots)</mrow>
+            </md>
+            und die beiden Reihen <m>\sum a_n e^{-\lambda_n s}</m> und <m>\sum b_n e^{-\lambda_n s}</m> haben somit dieselbe absolute Konvergenzabszisse <m>A</m>, d. h. <em>die absolute Konvergenzabszisse <m>A</m> ist nur von der Klasse abhängig</em>. Wir beweisen nunmehr den Satz:
+        </p>
+
+        <!-- An unnumbered Satz, printed in italics without a heading; kept as a paragraph (see notes). -->
+        <p>
+            <em>Es seien <m>f(s) = \sum a_n e^{-\lambda_n s}</m> und <m>g(s) = \sum b_n e^{-\lambda_n s}</m> zwei äquivalente Dirichletsche Reihen mit der absoluten Konvergenzabszisse <m>A</m>, und es sei <m>\sigma_0 \gt A</m>. Es bezeichne ferner <m>U_f</m> bzw. <m>U_g</m> die zu <m>f(s)</m> bzw. <m>g(s)</m> gehörige Menge <m>U = U(\sigma_0)</m>. Dann ist die Menge <m>U_f</m> mit der Menge <m>U_g</m> identisch.</em>
+        </p>
+
+        <p>
+            Wir haben zu zeigen, daß die Mengen <m>U_f</m> und <m>U_g</m> der Werte, welche die Funktion
+            <md>
+                <mrow>F(x_1, x_2, \cdots) = \sum_{n=1}^{\infty} a_n e^{-(r_{n,1} x_1 + r_{n,2} x_2 + \cdots + r_{n,q_n} x_{q_n})}</mrow>
+            </md>
+            bzw. die Funktion
+            <md>
+                <mrow>G(x_1, x_2, \cdots) = \sum_{n=1}^{\infty} b_n e^{-(r_{n,1} x_1 + r_{n,2} x_2 + \cdots + r_{n,q_n} x_{q_n})}</mrow>
+            </md>
+            für <m>\Re(x_1) = \beta_1 \sigma_0</m>, <m>\Re(x_2) = \beta_2 \sigma_0</m>, <m>\cdots</m> annimmt, identisch sind. Dies folgt aber sofort daraus, daß nach Annahme
+            <md>
+                <mrow>b_n = a_n e^{-i(r_{n,1} \varphi_1 + r_{n,2} \varphi_2 + \cdots + r_{n,q_n} \varphi_{q_n})} \qquad (n = 1, 2, 3, \cdots)</mrow>
+            </md>
+            ist, also
+            <md>
+                <mrow>G(x_1, x_2, \cdots) = F(x_1 + i\varphi_1,\ x_2 + i\varphi_2,\ \cdots) \qquad \text{ist.}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Aus diesem Satze, daß für jedes <m>\sigma_0 \gt A</m> die Menge <m>U = U(\sigma_0)</m> nur von der Klasse abhängt, ergibt sich sofort der folgende Satz, aus welchem die Bedeutung des Äquivalenzbegriffes für unsere Probleme hervorgeht.
+        </p>
+
+        <!-- Original: Satz 4 -->
+        <theorem xml:id="bohr-1918-thm-4">
+            <statement>
+                <p>
+                    Es sei eine Klasse Dirichletscher Reihen mit der absoluten Konvergenzabszisse <m>A</m> <m>(\lt \infty)</m> gegeben. Dann ist für jedes <m>\sigma_0 \gt A</m> die Menge <m>W = W(\sigma_0)</m> der Werte, welche eine zu dieser Klasse gehörige Dirichletsche Reihe <m>f(s) = \sum a_n e^{-\lambda_n s}</m> in unendlicher Nähe der Geraden <m>\sigma = \sigma_0</m> annimmt, nur von der Klasse und nicht von der speziellen Wahl der zur Klasse gehörigen Dirichletschen Reihe <m>f(s)</m> abhängig.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            In der Tat ist <m>W</m> die abgeschlossene Hülle der Menge <m>U</m>, und die Menge <m>U</m> nur von der Klasse abhängig.
+        </p>
+    </section>
 </chapter>
