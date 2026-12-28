@@ -1,0 +1,17 @@
+entry: dingler-1918
+decisions:
+  - pdf_page: 45
+    where: "every \\prec in the entry (first in definition 1, PDF 45)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints a curved precedence sign (≺) for the order relation (x ≺ e, x ≺ t, t ≺ x on PDF 45). It is clearly different from the straight < that the same article uses for comparing series (G_1 < G on PDF 46), so \\prec is the right reading. The conventions name only ≦ and <. Whether to add a book-wide rule for ≺ is up to the maintainers; this entry needs no change."
+  - pdf_page: 46
+    where: "Part I, second Satz (dingler-1918-satz-2), statement"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints the misprint 'letstes' (clear in the zoom). The transcription had silently corrected it to 'letztes'. It is now kept as printed, with an XML comment."
+summary: "One real error: the misprint 'letstes' on PDF 46 had been silently corrected, and it is now kept as printed with a comment. The \\prec check is rejected because the page plainly shows ≺, which is distinct from the plain < used elsewhere in the article."
