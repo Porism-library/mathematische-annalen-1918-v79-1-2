@@ -180,9 +180,8 @@
                 <mrow>\lambda_1 = 1,\ \lambda_2 = \frac{1}{2},\ \cdots,\ \lambda_n = \frac{1}{n},\ \cdots</mrow>
             </md>
             der Fall. Denn weil diese Menge die Basis <m>\{1\}</m> hat, ist offenbar ihre allgemeinste Basis durch <m>\{r\}</m> gegeben, wo <m>r</m> eine beliebige von Null verschiedene rationale Zahl bedeutet, und es existiert keine rationale Zahl <m>r \neq 0</m>, für welche die Zahlen
-            <!-- The subscript of λ in the numerator has the shape of the Greek ν (pointed, with a hook), while the condition at the right reads n; kept as printed. -->
             <md>
-                <mrow>\frac{\lambda_\nu}{r} = \frac{1}{nr} \qquad (n = 1, 2, 3, \cdots)</mrow>
+                <mrow>\frac{\lambda_n}{r} = \frac{1}{nr} \qquad (n = 1, 2, 3, \cdots)</mrow>
             </md>
             sämtlich ganz sind. <mdash/> Allgemeiner bemerken wir, daß eine Menge <xref ref="bohr-1918-eq-1"/>, die aus lauter rationalen Zahlen <m>\lambda_n</m> besteht, offenbar dann und nur dann eine ganzzahlige Basis besitzt, wenn bei passender Wahl eines ganzen <m>N \geqq 1</m> die sämtlichen Zahlen <m>N\lambda_1</m>, <m>N\lambda_2</m>, <m>\cdots</m>, <m>N\lambda_n</m>, <m>\cdots</m> ganze Zahlen sind.
         </p>
@@ -957,7 +956,7 @@
                 <!-- The exponents v_1, v_2, ..., v_m are read as Latin v (round-bottomed, like the v of |v - u| on PDF 146); see notes. -->
                 <mrow>\lambda_n = \log n = v_1 \log p_{n_1} + v_2 \log p_{n_2} + \cdots + v_m \log p_{n_m}</mrow>
             </md>
-            gegeben, wo <m>p_{n_1}^{v_1} \cdot p_{n_2}^{v_2} \cdots p_{n_m}^{v_m}</m> die Zerlegung von <m>n</m> im Primfaktoren bedeutet. Die allgemeine Form einer zu einer gegebenen Dirichletschen Reihe <m>\sum a_n e^{-s \log n}</m> äquivalenten Dirichletschen Reihe <m>\sum b_n e^{-s \log n}</m> ist also durch
+            gegeben, wo <m>p_{n_1}^{v_1} \cdot p_{n_2}^{v_2} \cdots p_{n_m}^{v_m}</m> die Zerlegung von <m>n</m> in Primfaktoren<fn xml:id="bohr-1918-corrected-1">The original prints <q>im</q>, an apparent typo.</fn> bedeutet. Die allgemeine Form einer zu einer gegebenen Dirichletschen Reihe <m>\sum a_n e^{-s \log n}</m> äquivalenten Dirichletschen Reihe <m>\sum b_n e^{-s \log n}</m> ist also durch
             <md>
                 <mrow>\sum b_n e^{-s \log n} = \sum a_n e^{-i(v_1 \varphi_{n_1} + v_2 \varphi_{n_2} + \cdots + v_m \varphi_{n_m})} \cdot e^{-s \log n}</mrow>
             </md>

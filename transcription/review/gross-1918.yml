@@ -14,4 +14,14 @@ decisions:
     verdict: fixed
     cause: mended
     note: "Zoomed side by side, the subscript of φ in the third member is short, like the φ_{i_n} of the Φ_1 display, and unlike the taller h_n of the φ_{h_n} just before it. The page prints φ_{i_n}(z), a misprint for φ_{h_n}(z). It is now kept as printed, with a comment."
+  - pdf_page: 207
+    where: 'p. 203, footnote'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\zeta_1 = iz_1^{2^{l_0}}'
+    corrected: '\zeta_1 = iz^{2^{l_0}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both findings were confirmed on the scan. In each the transcription had quietly corrected the print (absolute-value bars supplied in § 7, the subscript i_n set right to h_n in § 8). Both formulas are now kept as printed, with comments giving the intended reading."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

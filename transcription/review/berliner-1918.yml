@@ -21,4 +21,59 @@ decisions:
     verdict: fixed
     cause: added
     note: "The denominator shows plain phi(t) - z_lambda. The gap under the fraction bar is the same as in the unbarred first fraction, and no bar is visible (the next line's phi-bar is clearly barred). Set as printed with a comment. It makes no difference mathematically, since phi-bar ≡ phi by (56)."
+  - pdf_page: 23
+    where: 'p. 19'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'f_1(t) : f_2(t) : f(t)'
+    corrected: 'f_1(t) : f_2(t) : f_3(t)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 26
+    where: 'p. 22'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Punkt der Kure'
+    corrected: 'Punkt der Kurve'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 26
+    where: 'p. 22, footnote'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\varrho \overline{x} = k_\lambda x_\lambda'
+    corrected: '\varrho \overline{x}_\lambda = k_\lambda x_\lambda'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 29
+    where: 'p. 25, (28)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\psi(t)\, dt}{\varphi(t) - z}}'
+    corrected: '\frac{\psi(t)\, dt}{\varphi(t) - z_\lambda}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 29
+    where: 'p. 25'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\pi_1 = \pi_3 = \pi_3 = \pi'
+    corrected: '\pi_1 = \pi_2 = \pi_3 = \pi'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 32
+    where: 'p. 28, (31)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{d^\nu \overline{\tau}}{d\overline{s}}'
+    corrected: '\frac{d^\nu \overline{\tau}}{d\overline{s}^\nu}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two of the three findings were real and are fixed: a bar dropped from s-bar on PDF 35, and a bar over phi on PDF 39 that the page does not print. The doubtful second exponent of (57) on PDF 38 keeps its bars, as the first exponent and the mathematics require."
+corrections: "2026-12-28: 6 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

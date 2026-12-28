@@ -892,7 +892,7 @@
             <md>
                 <mrow>L - \varphi(x) = L(A_x^a).</mrow>
             </md>
-            <m>\varphi(x)</m> ist stetig, denn nach einer schon erwähnten Eigenschaft der äußeren Masse<!-- As printed: "Masse" (ss), where the article elsewhere has "Maße". --> ist
+            <m>\varphi(x)</m> ist stetig, denn nach einer schon erwähnten Eigenschaft der äußeren Maße<fn xml:id="hausdorff-1918-corrected-1">The original prints <q>Masse</q>, an apparent typo.</fn> ist
             <md>
                 <mrow>L(A_0^x) \to L(A_0^\xi), \quad L(A_x^a) \to L(A_\xi^a),</mrow>
             </md>

@@ -63,4 +63,41 @@ decisions:
     verdict: fixed
     cause: mended
     note: "zoomed, the first base digit has the flat top bar of a 5, unlike the round 3 of the second fraction. It is a misprint (the equality and E_n need 3) and is now kept as printed, 8[5+2√2]^9, with a comment giving the needed 3"
+  - pdf_page: 9
+    where: 'p. 5'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '|P_{2n}(x)</m>, croît'
+    corrected: '|P_{2n}(x)|</m>, croît'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 13
+    where: 'p. 9'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'soint tels'
+    corrected: 'soient tels'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 13
+    where: 'p. 9'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'ou <m>P_{2n+1}(x)</m>'
+    corrected: 'où <m>P_{2n+1}(x)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 14
+    where: 'p. 10'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum_{i=0}^{i=n+1} A_i'
+    corrected: '\sum_{i=0}^{i=n} A_i'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Nine findings settled on the scan. Fixed: two quiet corrections of misprints are now kept as printed ('asses', the 5 in the Cotes bound), and two XREF comments for references to works outside the book were added. Rejected: five findings that were already right, settled by the conventions, or not expressible in PreTeXt. Three new rules (∼, bylines, external references) were added to conventions.md."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
