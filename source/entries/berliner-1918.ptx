@@ -1,8 +1,628 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<chapter xml:id="berliner-1918" xmlns:xi="http://www.w3.org/2001/XInclude">
+<chapter xml:id="berliner-1918" xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über zwei neue projektive natürliche Geometrien</title>
+    <!-- Byline as printed: "Von H. Berliner in Bern." -->
     <author>H. Berliner</author>
-    <p>
-        Not yet transcribed (printed pages 13-39).
-    </p>
+
+    <!-- page 13 (PDF 17) -->
+    <!-- Original: § 1. -->
+    <section xml:id="berliner-1918-sec-1">
+        <title>Abszissen- und Ordinatenwinkelsysteme</title>
+
+        <p>
+            Wir legen in der Ebene ein eigentliches (nicht in einen Punkt oder eine Gerade ausgeartetes) komplexes Dreieck <m>A_1 A_2 A_3</m>, in dem den Ecken <m>A_1</m>, <m>A_2</m>, <m>A_3</m> die Seiten <m>a_1</m>, <m>a_2</m>, <m>a_3</m> gegenüberliegen, und drei <em>voneinander verschiedene</em> komplexe Zahlen <m>z_1</m>, <m>z_2</m>, <m>z_3</m> zugrunde und weisen in jedem Grundgebilde der Ebene, dessen Träger ein Punkt <m>P</m> oder eine Gerade <m>g</m> ist, den drei Elementen <m>PA_1</m>, <m>PA_2</m>, <m>PA_3</m> bzw. <m>ga_1</m>, <m>ga_2</m>, <m>ga_3</m> der Reihe nach die drei Grundzahlen <m>z_1</m>, <m>z_2</m>, <m>z_3</m> als <em>Abszissen</em> zu und jedem weiteren Element <m>s</m> von <m>P</m> bzw. <m>Q</m> von <m>g</m> diejenige Zahl <m>z</m> als Abszisse, die sich aus der Gleichung zwischen den Doppelverhältnissen
+            <md>
+                <mrow xml:id="berliner-1918-eq-1" number="yes">\frac{z_3 - z_1}{z_3 - z_2} : \frac{z - z_1}{z - z_2} = (PA_1,\, PA_2,\, PA_3,\, s) \quad\text{bzw.}\quad = (ga_1,\, ga_2,\, ga_3,\, Q)</mrow>
+            </md>
+            ergibt, also
+            <md>
+                <mrow xml:id="berliner-1918-eq-2" number="yes">\amp z = \frac{z_1 (z_2 - z_3)(PA_1,\, PA_2,\, PA_3,\, s) + z_2 (z_3 - z_1)}{(z_2 - z_3)(PA_1,\, PA_2,\, PA_3,\, s) + (z_3 - z_1)}</mrow>
+                <mrow>\text{bzw.}\quad \amp z = \frac{z_1 (z_2 - z_3)(ga_1,\, ga_2,\, ga_3,\, Q) + z_2 (z_3 - z_1)}{(z_2 - z_3)(ga_1,\, ga_2,\, ga_3,\, Q) + z_3 - z_1}.</mrow>
+            </md>
+            Es wird somit jedem Grundgebilde der Ebene, das keine Seite bzw. Ecke von <m>A_1 A_2 A_3</m> enthält, ein <em>eigentliches Abszissensystem</em> zugeordnet, in dem durch jede Abszisse ein Element des Gebildes und umgekehrt <em>eindeutig</em> bestimmt wird; hierbei sind nach <xref ref="berliner-1918-eq-1"/> alle komplexe Zahlen, deren absoluter Betrag unendlich groß ist, die Abszisse eines einzigen Elementes und also als <em>eine</em> Zahl anzusehen. In einem solchen Abszissensystem entspricht, wie leicht einzusehen, einer stetigen Änderung der Abszissen eine gleichfalls stetige Änderung der Elemente und umgekehrt. Einem Grundgebilde aber, das eine Seite <m>a_\lambda</m> bzw. Ecke <m>A_\lambda</m> <m>(\lambda = 1, 2, 3)</m> von <m>A_1 A_2 A_3</m> enthält, wird nur ein <em>uneigentliches Abszissensystem</em> zugeordnet, in dem <em>jedem</em> von <m>a_\lambda</m> bzw. <m>A_\lambda</m> verschiedenen Element eine und dieselbe Abszisse,
+            <!-- page 14 (PDF 18) -->
+            nämlich <m>z_\lambda</m> entspricht, während die Abszisse von <m>a_\lambda</m> bzw. <m>A_\lambda</m> unbestimmt ist. In den Grundgebilden endlich, deren Träger die Ecken oder Seiten von <m>A_1 A_2 A_3</m> sind, ist die Abszisse eines <em>jeden</em> Elementes unbestimmt.
+        </p>
+
+        <p>
+            <!-- "ans (1)": the page prints "ans" (an n where "aus" has u), kept as printed. -->
+            Wir können aber auch anstelle der drei Zahlen <m>z_1</m>, <m>z_2</m>, <m>z_3</m> drei <em>in bezug auf</em> mod <m>\pi</m> <em>voneinander verschiedene</em> komplexe Winkel <m>\omega_1</m>, <m>\omega_2</m>, <m>\omega_3</m> zugrunde legen und sodann in jedem Grundgebilde, dessen Träger ein Punkt <m>P</m> oder eine Gerade <m>g</m> ist, den drei Elementen <m>PA_1</m>, <m>PA_2</m>, <m>PA_3</m> bzw. <m>ga_1</m>, <m>ga_2</m>, <m>ga_3</m> der Reihe nach <m>\omega_1</m>, <m>\omega_2</m>, <m>\omega_3</m> als <em>Ordinatenwinkel</em> zuweisen und jedem weiteren Element <m>s</m> von <m>P</m> bzw. <m>Q</m> von <m>g</m> denjenigen bis auf additive ganze Vielfache von <m>\pi</m> eindeutig bestimmten Ordinatenwinkel <m>\omega</m>, dessen Tangens sich ans <xref ref="berliner-1918-eq-1"/> oder <xref ref="berliner-1918-eq-2"/> ergibt, wenn darin <m>z_\lambda = \operatorname{tg} \omega_\lambda</m> <m>(\lambda = 1, 2, 3)</m> und <m>z = \operatorname{tg} \omega</m> gesetzt wird. Analog wie vorher wird jetzt jedem Grundgebilde, das keine Seite bzw. Ecke von <m>A_1 A_2 A_3</m> enthält, ein eigentliches und jedem nur eine Seite <m>a_\lambda</m> bzw. Ecke <m>A_\lambda</m> enthaltenden Grundgebilde ein uneigentliches Ordinatenwinkelsystem zugeordnet, und in den von den Ecken oder Seiten von <m>A_1 A_2 A_3</m> getragenen Grundgebilden ist der Ordinatenwinkel eines jeden Elementes unbestimmt.
+        </p>
+
+        <p>
+            Es ist nun klar, daß das in der projektiven Geometrie gültige Gesetz der Dualität auch noch für solche Eigenschaften gilt, die sich auf die Abszissen oder Ordinatenwinkel beziehen, da das Grunddreieck und die Grundzahlen bzw. Grundwinkel, durch welche den Grundgebilden die Abszissen- bzw. Ordinatenwinkelsysteme zugeordnet werden, in bezug auf die Punkte und Gerade der Ebene in symmetrischer Weise genommen sind.
+        </p>
+
+        <p>
+            Sind nun <m>z'</m>, <m>z''</m> die Abszissen (Tangenten der Ordinatenwinkel <m>\omega'</m>, <m>\omega''</m>) zweier Punkte <m>P'</m>, <m>P''</m> oder zweier Geraden <m>g'</m>, <m>g''</m> in dem der Verbindungsgeraden <m>P'P''</m> bzw. dem Schnittpunkt <m>g'g''</m> zugeordneten Systeme und <m>x_\lambda'</m>, <m>x_\lambda''</m> bzw. <m>\xi_\lambda'</m>, <m>\xi_\lambda''</m> <m>(\lambda = 1, 2, 3)</m> die homogenen projektiven Dreieckskoordinaten<!-- Original: footnote *), page 14 --><fn xml:id="berliner-1918-fn-dreieckskoordinaten">Hier und überall im folgenden, wo von Dreieckskoordinaten die Rede ist, sollen das Fundamentaldreieck des Koordinatensystems unser Grunddreieck <m>A_1 A_2 A_3</m> und der Fundamentalpunkt und die <mdash/> Gerade Pol und Polare in bezug auf <m>A_1 A_2 A_3</m> sein.</fn> von <m>P'</m>, <m>P''</m> bzw. <m>g'</m>, <m>g''</m>, so ist
+            <!-- The page sets (3) and (3') side by side on one line, joined by "bzw."; here they are two lines. -->
+            <md>
+                <mrow xml:id="berliner-1918-eq-3" number="yes">z' = \frac{\sum\limits_{\lambda=1}^{3} (z_{\lambda+1} - z_{\lambda+2})\, z_\lambda (x_\lambda'' : x_\lambda')}{\sum\limits_{\lambda=1}^{3} (z_{\lambda+1} - z_{\lambda+2}) (x_\lambda'' : x_\lambda')}</mrow>
+            </md>
+            <md>
+                <mrow xml:id="berliner-1918-eq-3p">\text{bzw.}\quad z' = \frac{\sum\limits_{\lambda=1}^{3} (z_{\lambda+1} - z_{\lambda+2})\, z_\lambda (\xi_\lambda'' : \xi_\lambda')}{\sum\limits_{\lambda=1}^{3} (z_{\lambda+1} - z_{\lambda+2}) (\xi_\lambda'' : \xi_\lambda')}, \tag{3'}</mrow>
+            </md>
+            wo hier wie überall im folgenden anstelle der Indizes <m>\lambda + 1</m>, <m>\lambda + 2</m> ihre kleinsten positiven Reste (mod. 3) zu setzen sind; und <m>z''</m> erhält man hieraus durch Vertauschung von <m>x_\lambda'</m> mit <m>x_\lambda''</m> bzw. <m>\xi_\lambda'</m> mit <m>\xi_\lambda''</m>. Ferner ist dann, falls <m>P'P''</m> keine Ecke bzw. <m>g'g''</m> keine Seite von <m>A_1 A_2 A_3</m> enthält:
+            <!-- page 15 (PDF 19) -->
+            <!-- The page sets (4) and (4') side by side on one line, joined by "bzw."; here they are two displays. -->
+            <md>
+                <mrow xml:id="berliner-1918-eq-4" number="yes">\varrho \frac{x_\lambda'}{x_\lambda''} = \frac{z' - z_\lambda}{z'' - z_\lambda}</mrow>
+            </md>
+            <md>
+                <mrow xml:id="berliner-1918-eq-4p">\text{bzw.}\quad \varrho \frac{\xi_\lambda'}{\xi_\lambda''} = \frac{z' - z_\lambda}{z'' - z_\lambda} \quad (\lambda = 1, 2, 3), \tag{4'}</mrow>
+            </md>
+            wo <m>\varrho</m> von <m>\lambda</m> unabhängig und im Falle der Ordinatenwinkel in <xref ref="berliner-1918-eq-3"/> und <xref ref="berliner-1918-eq-4"/> <m>z_\lambda = \operatorname{tg} \omega_\lambda</m> <m>(\lambda = 1, 2, 3)</m> zu setzen ist. Sind ferner ein Punkt <m>P</m> und eine Gerade <m>g</m> inzident, <m>x_\lambda</m> und <m>\xi_\lambda</m> <m>(\lambda = 1, 2, 3)</m> die homogenen Dreieckskoordinaten von <m>P</m> und <m>g</m>, und ist <m>z</m> die Abszisse (der Tangens des Ordinatenwinkels) von <m>P</m> in dem <m>g</m> zugeordneten Systeme, so ist
+            <!-- The page sets (5) and (6) side by side on one line; here they are two displays. -->
+            <md>
+                <mrow xml:id="berliner-1918-eq-5" number="yes">z = -\frac{\sum\limits_{\lambda=1}^{3} z_{\lambda+1} z_{\lambda+2}\, \xi_\lambda x_\lambda}{\sum\limits_{\lambda=1}^{3} z_\lambda \xi_\lambda x_\lambda},</mrow>
+            </md>
+            <md>
+                <mrow xml:id="berliner-1918-eq-6" number="yes">\varrho\, \xi_\lambda x_\lambda = (z - z_\lambda)(z_{\lambda+1} - z_{\lambda+2}) \quad (\lambda = 1, 2, 3).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Vermöge des Dualitätsprinzipes folgt nun aus <xref ref="berliner-1918-eq-5"/>: Sind <m>P</m> und <m>g</m> inzident, so ist die Abszisse (der Ordinatenwinkel) von <m>P</m> in dem <m>g</m> zugeordneten Systeme gleich der Abszisse (dem Ordinatenwinkel) von <m>g</m> in dem <m>P</m> zugeordneten Systeme.
+        </p>
+
+        <p>
+            Sind von den Ecken und Seiten von <m>A_1 A_2 A_3</m> und den Grundzahlen (Grundwinkel) entweder alle reell oder nur eine Ecke <m>A_\lambda</m>, ihre Gegenseite <m>a_\lambda</m> und die Grundzahl <m>z_\lambda</m> (der Grundwinkel <m>\omega_\lambda</m>) reell, <m>A_{\lambda+1}</m>, <m>A_{\lambda+2}</m> und <m>a_{\lambda+1}</m>, <m>a_{\lambda+2}</m> und <m>z_{\lambda+1}</m>, <m>z_{\lambda+2}</m> (<m>\omega_{\lambda+1}</m>, <m>\omega_{\lambda+2}</m>) konjugiert imaginär, so entsprechen dann und nur dann in den Systemen, die reellen, keine Seite bzw. Ecke von <m>A_1 A_2 A_3</m> enthaltenden Grundgebilden zugeordnet sind, konjugiert imaginären Elementen stets ebensolche Abszissen (Ordinatenwinkel) und umgekehrt, also speziell reellen Elementen reelle Abszissen (Ordinatenwinkel) und umgekehrt. Ferner wird dann in jedem reellen, keine Seite bzw. Ecke von <m>A_1 A_2 A_3</m> enthaltenden Grundgebilde einer der beiden Sinne durch das Abszissensystem (Ordinatenwinkelsystem) als der positive festgelegt, nämlich derjenige, in dem die Abszissen (Ordinatenwinkel) wachsen. Bewegt sich nun ein Grundgebilde in der Ebene, so ändert sich sein positiver Sinn dann und nur dann, wenn der Träger des Grundgebildes eine und nur eine Seite bzw. Ecke von <m>A_1 A_2 A_3</m> durchschreitet.
+        </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="berliner-1918-sec-2">
+        <title>Zwei projektive Maßgeometrien</title>
+
+        <p>
+            Die durch Zugrundelegung eines beliebigen komplexen Dreiecks <m>A_1 A_2 A_3</m> und dreier komplexer Zahlen <m>z_1</m>, <m>z_2</m>, <m>z_3</m> oder Winkel <m>\omega_1</m>, <m>\omega_2</m>, <m>\omega_3</m> den Grundgebilden der Ebene zugeordneten Abszissen- bzw. Ordinatenwinkelsysteme führen nun zu je einer Maßgeometrie, in der nach <xref ref="berliner-1918-sec-1"/> das Gesetz der Dualität auch noch für die metrischen Eigenschaften gilt.
+        </p>
+
+        <p>
+            Wir definieren nämlich die Entfernung zweier Punkte <m>P'</m> und <m>P''</m> und den Winkel zweier Geraden <m>g'</m> und <m>g''</m> als <em>die Differenz der Abszissen</em>
+            <!-- page 16 (PDF 20) -->
+            <em><m>z'</m> und <m>z''</m> (Ordinatenwinkel <m>\omega'</m> und <m>\omega''</m>) von <m>P'</m> und <m>P''</m> in dem ihrer Verbindungsgeraden <m>P'P''</m> bzw. von <m>g'</m> und <m>g''</m> in dem ihrem Schnittpunkt <m>g'g''</m> zugeordneten Systeme</em>, also <m>\overline{P'P''} = z'' - z'</m> (<m>= \omega'' - \omega'</m>) und <m>\sphericalangle g'g'' = z'' - z'</m> (<m>= \omega'' - \omega'</m>); hierbei sind die nur bis auf additive ganze Vielfache von <m>\pi</m> eindeutig bestimmten reellen Komponenten der Ordinatenwinkel sämtlich in einem und demselben Intervall von der Länge <m>\pi</m>, also etwa zwischen <m>-\frac{\pi}{2}</m> (exkl.) und <m>\frac{\pi}{2}</m> (inkl.) zu nehmen. Es ist also sowohl in der Abszissen- als auch in der Ordinatenwinkelgeometrie die Entfernung zweier Punkte, deren Verbindungsgerade durch keine Ecke von <m>A_1 A_2 A_3</m> geht, stets auch <em>dem Vorzeichen nach</em> eindeutig bestimmt und von Null verschieden. Nur die Entfernung zweier von <m>A_1</m>, <m>A_2</m>, <m>A_3</m> verschiedener Punkte, deren Verbindungsgerade durch <em>eine</em> Ecke <m>A_\lambda</m> geht, ist gleich Null, und die Entfernung zweier Punkte, von denen der eine eine Ecke <m>A_\lambda</m> oder deren Verbindungsgerade eine Seite <m>a_\lambda</m> ist, ist unbestimmt. Die durch <m>A_1</m>, <m>A_2</m> oder <m>A_3</m> gehenden, von <m>a_1</m>, <m>a_2</m>, <m>a_3</m> aber verschiedenen Geraden sind also <em>Minimalgerade</em>. Das dazu Dualistische gilt von den Winkeln. Sind nun <m>x_\lambda'</m>, <m>x_\lambda''</m> <m>(\lambda = 1, 2, 3)</m> die Dreieckskoordinaten von <m>P'</m>, <m>P''</m>, so ist nach <xref ref="berliner-1918-eq-3"/> in der Abszissengeometrie
+            <!-- The index of the first product in (7), (8), (13), (14), (18), (19) is read as italic n: at 600 dpi it has the two arches of n, unlike the x-shaped curvature kappa of page 21. -->
+            <md>
+                <mrow xml:id="berliner-1918-eq-7" number="yes">\overline{P'P''} \amp = z'' - z'</mrow>
+                <mrow>\amp = \frac{-\prod\limits_{n=1}^{3} (z_{n+1} - z_{n+2}) \cdot \prod\limits_{\lambda=1}^{3} \left(\frac{x_{\lambda+1}''}{x_{\lambda+1}'} - \frac{x_{\lambda+2}''}{x_{\lambda+2}'}\right)}{\sum\limits_{\lambda=1}^{3} (z_{\lambda+1} - z_{\lambda+2})(x_\lambda'' : x_\lambda') \cdot \sum\limits_{\lambda=1}^{3} (z_{\lambda+1} - z_{\lambda+2})(x_{\lambda+1}'' : x_{\lambda+1}')(x_{\lambda+2}'' : x_{\lambda+2}')}</mrow>
+            </md>
+            und in der Ordinatenwinkelgeometrie, wenn zur Vereinfachung <m>\operatorname{tg} \omega_\lambda = z_\lambda</m> <m>(\lambda = 1, 2, 3)</m> gesetzt wird:
+            <!-- The bar over P'P'' in the first line of (8) is faint on the page; read as the overline of (7). The fraction's long denominator is broken over two lines on the page, as here. -->
+            <md>
+                <mrow xml:id="berliner-1918-eq-8" number="yes">\overline{P'P''} \amp = \omega'' - \omega'</mrow>
+                <mrow>\amp = \operatorname{arctg} \left[ \frac{-\prod\limits_{n=1}^{3} (z_{n+1} - z_{n+2}) \cdot \prod\limits_{\lambda=1}^{3} \left(\frac{x_{\lambda+1}''}{x_{\lambda+1}'} - \frac{x_{\lambda+2}''}{x_{\lambda+2}'}\right)}{\begin{gathered}\sum\limits_{\lambda=1}^{3} (z_{\lambda+1} - z_{\lambda+2}) z_\lambda (x_\lambda'' : x_\lambda') \cdot \sum\limits_{\lambda=1}^{3} (z_{\lambda+1} - z_{\lambda+2}) z_\lambda (x_{\lambda+1}'' : x_{\lambda+1}')(x_{\lambda+2}'' : x_{\lambda+2}') \\ + \sum\limits_{\lambda=1}^{3} (z_{\lambda+1} - z_{\lambda+2})(x_\lambda'' : x_\lambda') \cdot \sum\limits_{\lambda=1}^{3} (z_{\lambda+1} - z_{\lambda+2})(x_{\lambda+1}'' : x_{\lambda+1}')(x_{\lambda+2}'' : x_{\lambda+2}')\end{gathered}} \right].</mrow>
+            </md>
+            Die Ausdrücke für den Winkel <m>g'g''</m> erhält man hieraus, wenn anstelle von <m>x_\lambda'</m>, <m>x_\lambda''</m> die Linienkoordinaten <m>\xi_\lambda'</m>, <m>\xi_\lambda''</m> von <m>g'</m>, <m>g''</m> gesetzt werden.
+        </p>
+
+        <p>
+            Die so definierten Entfernungen und Winkel sind ebenso wie die Abszissen- und Ordinatenwinkelsysteme selbst gegenüber allen eigentlichen
+            <!-- page 17 (PDF 21) -->
+            Kollineationen und Korrelationen invariant, welche die Ecken und Seiten des Grunddreiecks <m>A_1 A_2 A_3</m> in Ruhe lassen bzw. die Ecken von <m>A_1 A_2 A_3</m> in die Gegenseiten überführen; und zwar sind diese Kollineationen und Korrelationen in der Abszissengeometrie stets und in der Ordinatenwinkelgeometrie im allgemeinen die einzigen, gegenüber denen die Entfernungen und Winkel invariant sind. Diese Kollineationen und Korrelationen sind also als <q>Bewegungen</q> bzw. <q>korrelative Bewegungen</q> (die eine Strecke in einen ihr gleichen Winkel überführen) in der Ebene anzusehen. Nunmehr sollen in beiden Geometrien zwei Strecken <m>P'P''</m> und <m>\overline{P}'\overline{P}''</m> oder zwei Winkel <m>g'g''</m> und <m>\overline{g}'\overline{g}''</m> <em>kongruent</em> genannt werden, wenn sie durch eine <q>Bewegung</q> zur <q>Deckung</q> gebracht werden können, wenn also <m>z' = \overline{z}'</m> und <m>z'' = \overline{z}''</m> (<m>\omega' \equiv \overline{\omega}'</m> und <m>\omega'' \equiv \overline{\omega}''</m> mod. <m>\pi</m>) ist, wo <m>z'</m>, <m>z''</m> die Abszissen (<m>\omega'</m>, <m>\omega''</m> die Ordinatenwinkel) von <m>P'</m>, <m>P''</m> im Systeme von <m>P'P''</m><!-- The page shows "P'P'" at the line end, the second prime of P'' lost in the print; read P'P''. --> bzw. von <m>g'</m>, <m>g''</m> im Systeme von <m>g'g''</m> und <m>\overline{z}'</m>, <m>\overline{z}''</m> (<m>\overline{\omega}'</m>, <m>\overline{\omega}''</m>) diejenigen von <m>\overline{P}'</m>, <m>\overline{P}''</m> im Systeme von <m>\overline{P}'\overline{P}''</m> bzw. von <m>\overline{g}'</m>, <m>\overline{g}''</m> im Systeme von <m>\overline{g}'\overline{g}''</m> bedeuten. Vom Begriffe der Kongruenz ist derjenige der <em>Gleichheit</em> zu unterscheiden. Zwei Strecken <m>P'P''</m> und <m>\overline{P}'\overline{P}''</m> oder zwei Winkel <m>g'g''</m> und <m>\overline{g}'\overline{g}''</m> sollen nämlich <em>nur</em> gleich, nicht aber kongruent genannt werden, wenn <m>z'' - z' = \overline{z}'' - \overline{z}'</m> (<m>\omega'' - \omega' \equiv \overline{\omega}'' - \overline{\omega}'</m> mod. <m>\pi</m>), nicht aber <m>z' = \overline{z}'</m> und <m>z'' = \overline{z}''</m> (<m>\omega' \equiv \overline{\omega}'</m> und <m>\omega'' \equiv \overline{\omega}''</m> mod. <m>\pi</m>) ist, wenn also <em>nur</em> die Entfernungen <m>P'P''</m> und <m>\overline{P}'\overline{P}''</m> bzw. die Winkel <m>g'g''</m> und <m>\overline{g}'\overline{g}''</m> einander gleich sind. Dementsprechend sollen nun zwei Polygone kongruent oder <em>nur</em> gleich genannt werden, wenn je zwei homologe Seiten und zugleich je zwei homologe Winkel derselben kongruent bzw. nur gleich sind. Analog sind die Begriffe der <q>korrelativen Kongruenz und Gleichheit</q> einer Strecke mit einem Winkel zu definieren.
+        </p>
+
+        <p xml:id="berliner-1918-p-polygon">
+            Die Summe der Seiten und Winkel eines geschlossenen Polygons <m>P_1 P_2 \cdots P_n</m> ist in beiden Geometrien stets gleich Null; hierbei ist das Polygon in einem Sinne zu durchlaufen, sodaß, wenn <m>\sum\limits_{\nu=1}^{n} P_\nu P_{\nu+1}</m> <m>(P_{n+1} \equiv P_1)</m> die Summe der Seiten ist, <m>\sum\limits_{\nu=1}^{n} \sphericalangle P_{\nu-1} P_\nu P_{\nu+1}</m> <m>(P_0 \equiv P_n,\ P_{n+1} \equiv P_1)</m> die Summe der Winkel sein wird.
+        </p>
+
+        <p>
+            Beiläufig bemerken wir, daß der <q>Kreis</q>, also der Ort der Punkte, deren <q>Entfernungen</q> von einem festen Punkt konstant sind, in beiden Geometrien eine dem Grunddreieck <m>A_1 A_2 A_3</m> umschriebene Kurve dritter Ordnung ist. Die in meiner Schrift <q><pubtitle>Involutionssysteme in der Ebene des Dreiecks</pubtitle></q>, Braunschweig 1914, III. Abschnitt<!-- XREF: outside this book (Berliner, Involutionssysteme in der Ebene des Dreiecks, Braunschweig 1914, III. Abschnitt) --> behandelten <m>p^3</m> sind <q>Kreise</q> vom Radius <m>\frac{\pi}{2}</m> in der Ordinatenwinkelgeometrie, deren Grundwinkel <m>0</m>, <m>\frac{\pi}{3}</m>, <m>\frac{2\pi}{3}</m> sind. Aber auch die allgemeinen <q>Kreise</q> in jeder Abszissen- oder Ordinatenwinkelgeometrie lassen eine analoge Behandlung zu.
+        </p>
+    </section>
+
+    <!-- page 18 (PDF 22) -->
+    <!-- Original: § 3. -->
+    <section xml:id="berliner-1918-sec-3">
+        <title>Abszissen von Punkten und Tangenten an einer Kurve. Bogenlänge und Krümmung</title>
+
+        <p>
+            Wir wollen uns nun zuerst mit der Abszissengeometrie allein beschäftigen. Wie wir sahen (<xref ref="berliner-1918-sec-1"/>), kommt jedem von <m>A_1</m>, <m>A_2</m>, <m>A_3</m> verschiedenen Punkt <m>P</m> in jeder ihn enthaltenden, von <m>a_1</m>, <m>a_2</m>, <m>a_3</m> verschiedenen Geraden <m>g</m> <em>eine</em> Abszisse zu; und zwar nimmt die Abszisse von <m>P</m> in den sämtlichen durch <m>P</m> gehenden Geraden jeden Wert <em>nur</em> einmal an, falls <m>P</m> außerhalb <m>a_1</m>, <m>a_2</m> und <m>a_3</m> liegt. Denn die Abszisse von <m>P</m> in einer durch <m>P</m> gehenden Geraden <m>g</m> ist dieselbe wie die von <m>g</m> im Systeme von <m>P</m> (<xref ref="berliner-1918-sec-1"/>). Es kann also von der Abszisse eines Punktes keine Rede sein, solange nicht feststeht, von welcher Geraden er als Element angesehen wird. Liegt aber ein Punkt <m>P</m> auf einer Kurve, die in <m>P</m> eine Tangente besitzt, so wollen wir <m>P</m> stets als Element des von seiner Tangente getragenen Grundgebildes ansehen und seine Abszisse in dem Systeme, das seiner Tangente zugeordnet ist, <em>die Abszisse von <m>P</m> auf der Kurve</em> nennen. Dual nennen wir, wenn eine Gerade <m>t</m> eine Tangente an einer Kurve ist, die Abszisse von <m>t</m> im Systeme, das ihrem Berührungspunkte zugeordnet ist, <em>die Abszisse von <m>t</m> an der Kurve.</em> Die beiden Abszissen eines Punktes und seiner Tangente an einer Kurve sind nun nach <xref ref="berliner-1918-sec-1"/> einander gleich. Die Abszisse eines Punktes <m>P</m> auf einer Kurve, die in <m>P</m> <em>eine</em> Tangente besitzt, ist also (<xref ref="berliner-1918-sec-1"/>) <em>nur</em> dann unbestimmt, wenn <m>P</m> mit einer Ecke oder seine Tangente mit einer Seite von <m>A_1 A_2 A_3</m> zusammenfällt. Diese Unbestimmtheit wollen wir aber dadurch heben, daß wir dann unter der Abszisse von <m>P</m> auf der Kurve den Grenzwert verstehen, dem die Abszisse eines sich <m>P</m> unbegrenzt nähernden Punktes auf der Kurve zustrebt, vorausgesetzt, daß ein solcher Grenzwert existiert.
+        </p>
+
+        <p>
+            Bezeichnen wir nun die Abszisse eines Punktes <m>P</m> auf einer Kurve mit <m>\tau</m>, und sind <m>x_\lambda</m> <m>(\lambda = 1, 2, 3)</m> die projektiven Punktkoordinaten von <m>P</m>, <m>x_\lambda + dx_\lambda</m> die des <m>P</m> unendlich benachbarten Kurvenpunktes <m>P'</m> und <m>\xi_\lambda</m> die Linienkoordinaten der Tangente <m>t</m> von <m>P</m>, wo also <m>t \equiv PP'</m> ist, so ist nach <xref ref="berliner-1918-eq-3"/> und <xref ref="berliner-1918-eq-5"/>, wie eine einfache Rechnung zeigt:
+            <md>
+                <mrow xml:id="berliner-1918-eq-9" number="yes">\tau = \frac{\sum\limits_{\lambda=1}^{3} (z_{\lambda+1} - z_{\lambda+2})\, z_\lambda (dx_\lambda : x_\lambda)}{\sum\limits_{\lambda=1}^{3} (z_{\lambda+1} - z_{\lambda+2}) (dx_\lambda : x_\lambda)} = -\frac{d \ln \prod\limits_{\lambda=1}^{3} (x_{\lambda+1} : x_{\lambda+2})^{z_{\lambda+1} \cdot z_{\lambda+2}}}{d \ln \prod\limits_{\lambda=1}^{3} (x_{\lambda+1} : x_{\lambda+2})^{z_\lambda}},</mrow>
+            </md>
+            <!-- The mark after (9) is a small blurred dot; read as a comma before (10). -->
+            <md>
+                <mrow xml:id="berliner-1918-eq-10" number="yes">\tau = -\left[\sum\limits_{\lambda=1}^{3} z_{\lambda+1} \cdot z_{\lambda+2} \cdot \xi_\lambda x_\lambda\right] : \left[\sum\limits_{\lambda=1}^{3} z_\lambda \xi_\lambda x_\lambda\right].</mrow>
+            </md>
+        </p>
+        <!-- page 19 (PDF 23) -->
+        <p>
+            Der so definierte Begriff der Abszisse eines Punktes auf einer Kurve gilt für jede Kurve, deren Punkte Tangenten besitzen. Es soll aber hier der Kurvenbegriff eingeschränkt und von nun an unter einer Kurve nur ein Ort solcher Punkte verstanden werden, deren Dreieckskoordinaten <m>x_1</m>, <m>x_2</m>, <m>x_3</m> drei Gleichungen von der Form
+            <md>
+                <mrow xml:id="berliner-1918-eq-11" number="yes">\mu x_\lambda = f_\lambda(t) \qquad (\lambda = 1, 2, 3)</mrow>
+            </md>
+            <!-- "f_1(t) : f_2(t) : f(t)": the page prints the third f without a subscript; kept as printed. -->
+            genügen, wo die <m>f_\lambda</m> drei <em>eindeutige analytische</em> Funktionen eines <em>komplexen</em> Parameters <m>t</m> in einem gewissen Bereiche sind; und zwar soll derjenige zweifach ausgedehnte Bereich <m>B'</m> der <m>t</m>-Ebene, innerhalb dessen die Verhältnisse der Funktionen <m>f_1(t) : f_2(t) : f(t)</m> bis auf Pole regulär sind, <em>der Gültigkeitsbereich der Kurvenpunkte</em> heißen.
+        </p>
+
+        <p>
+            Ist nun eine Kurve durch solche drei Gleichungen <xref ref="berliner-1918-eq-11"/> gegeben, so ist nach <xref ref="berliner-1918-eq-9"/>
+            <!-- In the second line of (12) the subscript of the second z of the numerator is broken on the page and the upper limit 3 of the denominator's sum is faint; read z_{lambda+2} and 3, as in the line above. -->
+            <md>
+                <mrow xml:id="berliner-1918-eq-12" number="yes">\tau \amp = \frac{\sum\limits_{\lambda=1}^{3} (z_{\lambda+1} - z_{\lambda+2})\, z_\lambda [f_\lambda'(t) : f_\lambda(t)]}{\sum\limits_{\lambda=1}^{3} (z_{\lambda+1} - z_{\lambda+2}) [f_\lambda'(t) : f_\lambda(t)]}</mrow>
+                <mrow>\amp = -\frac{\sum\limits_{\lambda=1}^{3} z_{\lambda+1} \cdot z_{\lambda+2} f_\lambda(t) [f_{\lambda+1}(t) f_{\lambda+2}'(t) - f_{\lambda+2}(t) f_{\lambda+1}'(t)]}{\sum\limits_{\lambda=1}^{3} z_\lambda f_\lambda(t) [f_{\lambda+1}(t) f_{\lambda+2}'(t) - f_{\lambda+2}(t) f_{\lambda+1}'(t)]} = \varphi(t).</mrow>
+            </md>
+            Es ist also <m>\tau = \varphi(t)</m> eine bis auf Pole reguläre eindeutige analytische Funktion von <m>t</m> im ganzen Gültigkeitsbereich <m>B'</m> der Punkte der durch <xref ref="berliner-1918-eq-11"/> dargestellten Kurve. Denn in <m>B'</m> ist <m>f_{\lambda+1}(t) : f_{\lambda+2}(t)</m>, also auch <m>[f_{\lambda+1}(t) : f_{\lambda+2}(t)]'</m> <m>(\lambda = 1, 2, 3)</m> und mithin auch
+            <md>
+                <mrow>\amp [f_{\lambda+2} : f_{\lambda+1}] \cdot [f_{\lambda+2} : f_\lambda] \cdot [f_\lambda : f_{\lambda+2}]' : [f_{\lambda+2} : f_{\lambda+1}]'</mrow>
+                <mrow>\amp \quad = f_{\lambda+1} [f_{\lambda+2} f_\lambda' - f_\lambda f_{\lambda+2}'] : f_\lambda [f_{\lambda+1} f_{\lambda+2}' - f_{\lambda+2} f_{\lambda+1}']</mrow>
+            </md>
+            bis auf Pole regulär und eindeutig; folglich ist auch <m>\varphi(t)</m>, die nach <xref ref="berliner-1918-eq-12"/>, wenn darin Zähler und Nenner durch etwa <m>f_1 [f_2 f_3' - f_3 f_2']</m> dividiert werden, nur aus den letztgenannten Quotienten zusammengesetzt ist, in <m>B'</m> bis auf Pole regulär und eindeutig.
+        </p>
+
+        <p>
+            Unter dem <em>Bogenelement <m>ds</m></em> einer Kurve ist die auch dem Vorzeichen nach bestimmte <q>Entfernung</q> (<xref ref="berliner-1918-sec-2"/>) zweier unendlich benachbarter Punkte <m>(x_\lambda)</m> und <m>(x_\lambda + dx_\lambda)</m> der Kurve zu verstehen; es ist also nach <xref ref="berliner-1918-eq-7"/> unter Vernachlässigung unendlich kleiner Größen höherer Ordnung:
+            <!-- page 20 (PDF 24) -->
+            <md>
+                <mrow xml:id="berliner-1918-eq-13" number="yes">ds \amp = \frac{\prod\limits_{n=1}^{3} (z_{n+1} - z_{n+2}) \cdot \prod\limits_{\lambda=1}^{3} \left(\frac{dx_{\lambda+1}}{x_{\lambda+1}} - \frac{dx_{\lambda+2}}{x_{\lambda+2}}\right)}{\left[\sum\limits_{\lambda=1}^{3} (z_{\lambda+1} - z_{\lambda+2})(dx_\lambda : x_\lambda)\right]^2}</mrow>
+                <mrow>\amp = \frac{\prod\limits_{n=1}^{3} (z_{n+1} - z_{n+2}) \cdot \prod\limits_{\lambda=1}^{3} d \ln (x_{\lambda+1} : x_{\lambda+2})}{\left[d \ln \prod\limits_{\lambda=1}^{3} (x_{\lambda+1} : x_{\lambda+2})^{z_\lambda}\right]^2}.</mrow>
+            </md>
+            Ist nun die Kurve durch <xref ref="berliner-1918-eq-11"/> gegeben, so ist nach <xref ref="berliner-1918-eq-13"/>:
+            <md>
+                <mrow xml:id="berliner-1918-eq-14" number="yes">\frac{ds}{dt} = -\frac{\prod\limits_{n=1}^{3} (z_{n+1} - z_{n+2}) \cdot \prod\limits_{\lambda=1}^{3} [f_{\lambda+1}(t) f_{\lambda+2}'(t) - f_{\lambda+2}(t) f_{\lambda+1}'(t)]}{\left\{\sum\limits_{\lambda=1}^{3} z_\lambda f_\lambda(t) [f_{\lambda+1}(t) f_{\lambda+2}'(t) - f_{\lambda+2}(t) f_{\lambda+1}'(t)]\right\}^2} = \psi(t).</mrow>
+            </md>
+            Es ist also auch <m>\psi(t)</m> eine bis auf Pole reguläre eindeutige analytische Funktion von <m>t</m> im ganzen Gültigkeitsbereich <m>B'</m> der Punkte der durch <xref ref="berliner-1918-eq-11"/> dargestellten Kurve. Denn nach <xref ref="berliner-1918-eq-9"/> und <xref ref="berliner-1918-eq-13"/> ist
+            <md>
+                <mrow xml:id="berliner-1918-eq-15" number="yes">\frac{ds}{(\tau - z_{\lambda+1})(\tau - z_{\lambda+2})} = \frac{d \ln (x_{\lambda+1} : x_{\lambda+2})}{z_{\lambda+1} - z_{\lambda+2}},</mrow>
+            </md>
+            also nach <xref ref="berliner-1918-eq-11"/> und <xref ref="berliner-1918-eq-12"/>
+            <md>
+                <mrow xml:id="berliner-1918-eq-16" number="yes">\psi(t) = \frac{ds}{dt} = \frac{[\varphi(t) - z_{\lambda+1}][\varphi(t) - z_{\lambda+2}]}{z_{\lambda+1} - z_{\lambda+2}} \cdot \frac{[f_{\lambda+1}(t) : f_{\lambda+2}(t)]'}{f_{\lambda+1}(t) : f_{\lambda+2}(t)},</mrow>
+            </md>
+            folglich ist <m>\psi(t)</m> ebenso wie <m>f_{\lambda+1}(t) : f_{\lambda+2}(t)</m> und <m>\varphi(t)</m> überall in <m>B'</m> bis auf Pole regulär und eindeutig.
+        </p>
+
+        <p>
+            Unter dem <em>Kontingenzwinkel <m>d\omega</m></em> einer Kurve ist der <q>Winkel</q> (<xref ref="berliner-1918-sec-2"/>) der beiden Tangenten <m>t</m> und <m>t'</m> in zwei unendlich benachbarten Punkten <m>P</m> und <m>P'</m> der Kurve zu verstehen; es ist also, wenn <m>\tau</m> und <m>\tau + d\tau</m> die Abszissen von <m>P</m> und <m>P'</m> und folglich auch von <m>t</m> und <m>t'</m> an der Kurve sind und <m>ds</m> das Bogenelement in <m>P</m>, also <m>\tau + ds</m> die Abszisse von <m>P'</m> im Systeme von <m>t</m> und mithin auch die von <m>t</m> im Systeme von <m>P'</m> ist:
+            <md>
+                <mrow xml:id="berliner-1918-eq-17" number="yes">d\omega = \sphericalangle tt' = \tau + d\tau - (\tau + ds) = d\tau - ds.</mrow>
+            </md>
+            Nun ist aber nach <xref ref="berliner-1918-eq-9"/> und <xref ref="berliner-1918-eq-13"/>
+            <md>
+                <mrow xml:id="berliner-1918-eq-18" number="yes">d\tau = \frac{\prod\limits_{n=1}^{3} (z_{n+1} - z_{n+2}) \cdot \sum\limits_{\lambda=1}^{3} \frac{d^2 x_\lambda}{x_\lambda} d \ln (x_{\lambda+1} : x_{\lambda+2})}{\left[d \ln \prod\limits_{\lambda=1}^{3} (x_{\lambda+1} : x_{\lambda+2})^{z_\lambda}\right]^2} + ds, \qquad \text{also:}</mrow>
+            </md>
+            <!-- page 21 (PDF 25) -->
+            <md>
+                <mrow xml:id="berliner-1918-eq-19" number="yes">d\omega = \frac{\prod\limits_{n=1}^{3} (z_{n+1} - z_{n+2}) \cdot \sum\limits_{\lambda=1}^{3} \frac{d^2 x_\lambda}{x_\lambda} d \ln (x_{\lambda+1} : x_{\lambda+2})}{\left[d \ln \prod\limits_{\lambda=1}^{3} (x_{\lambda+1} : x_{\lambda+2})^{z_\lambda}\right]^2}.</mrow>
+            </md>
+            Ist die Kurve durch <xref ref="berliner-1918-eq-11"/> gegeben, so ist nach <xref ref="berliner-1918-eq-17"/>, <xref ref="berliner-1918-eq-12"/> und <xref ref="berliner-1918-eq-14"/>:
+            <md>
+                <mrow xml:id="berliner-1918-eq-20" number="yes">\frac{d\omega}{dt} = \varphi'(t) - \psi(t) = \chi(t).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Nach <xref ref="berliner-1918-eq-14"/> und <xref ref="berliner-1918-eq-20"/> sind nun die Länge <m>s</m> und die <em>ganze</em> Krümmung <m>\omega</m> eines Bogens zwischen zwei den Parameterwerten <m>t_0</m> und <m>t</m> des Gültigkeitsbereiches <m>B'</m> entsprechenden Punkten der durch <xref ref="berliner-1918-eq-11"/> dargestellten Kurve miteinander durch die Relation <m>s + \omega = \varphi(t) - \varphi(t_0) = \tau - \tau_0</m> verbunden, wobei, wenn <m>\int\limits_{t_0}^{t} \psi(t)\, dt</m> vom Integrationswege und also <m>s</m> und <m>\omega</m> auch von den Zwischenpunkten des Kurvenbogens abhängig sind, der Kurvenbogen in seiner ganzen Ausdehnung für <m>s</m> und <m>\omega</m> derselbe sein muß. Für einen geschlossenen Bogen, für den <m>\tau = \tau_0</m> ist, ist also stets, wie es übrigens auch nach <xref ref="berliner-1918-sec-2"/> (Ende)<!-- the end of § 2: the paragraph on the sum of the sides and angles of a closed polygon, page 17 --> sein muß: <m>s + \omega = 0</m>.
+        </p>
+
+        <p>
+            Die <em>Krümmung</em> <m>\kappa</m> in einem Kurvenpunkt ist nun definiert durch
+            <md>
+                <mrow xml:id="berliner-1918-eq-21" number="yes">\kappa = \frac{d\omega}{ds} = \frac{\sum\limits_{\lambda=1}^{3} (d^2 x_\lambda : x_\lambda)\, d \ln (x_{\lambda+1} : x_{\lambda+2})}{\prod\limits_{\lambda=1}^{3} d \ln (x_{\lambda+1} : x_{\lambda+2})}</mrow>
+            </md>
+            oder nach <xref ref="berliner-1918-eq-20"/> und <xref ref="berliner-1918-eq-14"/>:
+            <md>
+                <mrow xml:id="berliner-1918-eq-22" number="yes">\kappa = \chi(t) : \psi(t) = \frac{\varphi'(t)}{\psi(t)} - 1.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Die Krümmung <m>\kappa</m> und die Differentialquotienten <m>\frac{d\tau}{ds} = \kappa + 1</m> und <m>\frac{d\tau}{d\omega} = \frac{\kappa + 1}{\kappa}</m> sind also nach <xref ref="berliner-1918-eq-21"/> nur vom Grunddreieck <m>A_1 A_2 A_3</m>, nicht aber von den Grundzahlen <m>z_1</m>, <m>z_2</m>, <m>z_3</m> abhängig.
+        </p>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="berliner-1918-sec-4">
+        <title>Natürliche Gleichungen und Parameterdarstellungen einer Kurve</title>
+
+        <p>
+            <!-- "chi(t). die": the page prints a full stop here; kept as printed. -->
+            Wie wir sahen, sind bei jeder mittels eines Parameters <m>t</m> dargestellten Kurve die Abszisse <m>\tau</m> eines Punktes auf der Kurve und die Differentialquotienten <m>\frac{ds}{dt}</m> und <m>\frac{d\omega}{dt}</m> drei eindeutige analytische Funktionen von <m>t</m>: <m>\tau = \varphi(t)</m>, <m>\frac{ds}{dt} = \psi(t)</m> und <m>\frac{d\omega}{dt} = \chi(t)</m>. die überall im Gültigkeitsbereich <m>B'</m> der Kurvenpunkte bis auf Pole regulär und miteinander durch die Relation <xref ref="berliner-1918-eq-20"/> verbunden sind. Nunmehr wollen wir zeigen, daß die Kenntnis irgend zweier dieser drei Funktionen <m>\varphi(t)</m>, <m>\psi(t)</m>, <m>\chi(t)</m> allein genügt, um die <q>Gestalt</q> (im
+            <!-- page 22 (PDF 26) -->
+            <!-- "Kure": the page prints "Kure" (for "Kurve"); kept as printed. -->
+            <!-- In footnote *) the transformation is printed "rho x-bar = k_lambda x_lambda", with no subscript on x-bar (a gap where one would stand); kept as printed. -->
+            Sinne der Abszissengeometrie) der Kurve<!-- Original: footnote *), page 22 --><fn xml:id="berliner-1918-fn-gestalt">Wir sagen nämlich von zwei Kurven, daß sie dieselbe <q>Gestalt</q> haben, wenn sie, höchstens mit Ausnahme von einer <em>endlichen</em> Anzahl von Punkten, in der Weise aufeinander ein-eindeutig bezogen werden können, daß, wenn aus den beiden zweidimensionalen Mannigfaltigkeiten der (komplexen) Punkte der Kurven <em>irgend</em> zwei <em>einander entsprechende</em> eindimensionale Punktmannigfaltigkeiten herausgegriffen werden und in diesen je ein veränderliches Polygon von gleicher Seitenanzahl eingeschrieben wird, diese beiden Polygone stets der <q>Gleichheit</q> (<xref ref="berliner-1918-sec-2"/>) zustreben werden, sobald alle Polygonseiten einzeln nach Null streben werden und dementsprechend ihre Anzahl über jede Zahl wachsen wird. Zwei Kurven sind also <em>nur</em> dann von derselben Gestalt, wenn sie, höchstens mit Ausnahme von einer <em>endlichen</em> Anzahl von Punkten, so aufeinander ein-eindeutig bezogen werden können, daß in je zwei entsprechenden Punkten dieser Kurven <m>\frac{ds_1}{ds_2} = 1</m>, <m>\frac{d\omega_1}{d\omega_2} = 1</m> sein wird, wo <m>ds_1</m>, <m>ds_2</m> die Bogenelemente und <m>d\omega_1</m>, <m>d\omega_2</m> die Kontingenzwinkel der beiden Kurven bedeuten. Zwei Kurven haben folglich <em>nur</em> dann dieselbe Gestalt, wenn sie solche Parameterdarstellungen <m>\mu x_\lambda = f_\lambda(t)</m>, <m>\mu x_\lambda = F_\lambda(t)</m> <m>(\lambda = 1, 2, 3)</m> zulassen, deren Gültigkeitsbereiche (<xref ref="berliner-1918-sec-3"/>) bis auf eine endliche Anzahl von Stellen identisch sind und für die überall in gemeinsamen Gültigkeitsbereiche <m>\frac{ds_1}{dt} = \frac{ds_2}{dt}</m>, <m>\frac{d\omega_1}{dt} = \frac{d\omega_2}{dt}</m> ist. Insbesondere haben also zwei <q>kongruente</q> (<xref ref="berliner-1918-sec-2"/>) Kurven, die durch eine <q>Bewegung</q>, also durch eine Transformation von der Form <m>\varrho \overline{x} = k_\lambda x_\lambda</m> <m>(\lambda = 1, 2, 3)</m> ineinander übergeführt werden können, nach <xref ref="berliner-1918-eq-13"/> und <xref ref="berliner-1918-eq-19"/> stets dieselbe Gestalt.</fn>), nicht aber um ihre Lage in der Ebene zu bestimmen; ferner, daß alle diejenigen und nur diejenigen Kurven, für die diese drei Funktionen dieselben sein können, <q>kongruent</q> (<xref ref="berliner-1918-sec-2"/>) sind; und endlich, daß durch die Kenntnis von <m>\varphi(t)</m>, <m>\psi(t)</m> oder <m>\varphi(t)</m>, <m>\chi(t)</m> und die Annahme eines beliebigen außerhalb der Seiten von <m>A_1 A_2 A_3</m> gelegenen Punktes <m>P_0</m> als den einem Parameterwert <m>t_0</m> entsprechenden Punkt der Kure, wo <m>t_0</m> eine im Endlichen gelegene reguläre Stelle des gemeinsamen Bereiches der drei Funktionen <m>\frac{\psi(t)}{\varphi(t) - z_\lambda}</m> bzw. <m>\frac{\varphi'(t) - \chi(t)}{\varphi(t) - z_\lambda}</m> <m>(\lambda = 1, 2, 3)</m> ist, oder durch die Kenntnis von <m>\psi(t)</m>, <m>\chi(t)</m> und die Annahme eines beliebigen außerhalb <m>a_1</m>, <m>a_2</m>, <m>a_3</m> gelegenen Punktes <m>P_0</m> und irgendeiner durch <m>P_0</m>, aber durch keine Ecke von <m>A_1 A_2 A_3</m> gehenden Geraden als die einem Parameterwerte <m>t_0</m> entsprechenden Punkt und Tangente der Kurve, wo jetzt <m>t_0</m> irgendeine im Endlichen gelegene reguläre Stelle des Bereiches von <m>\psi(t)</m> ist, die Kurve vollständig auch ihrer Lage nach bestimmt wird; und wir werden daher <m>\tau = \varphi(t)</m>, <m>\frac{ds}{dt} = \psi(t)</m>, <m>\frac{d\omega}{dt} = \chi(t)</m> <em>die drei natürlichen Gleichungen der Kurve</em> nennen.<!-- Original: footnote **), page 22 --><fn xml:id="berliner-1918-fn-natuerlich">Ebenso wie man in der Euklidischen Geometrie von <em>natürlichen</em> Gleichungen einer Kurve spricht, trotzdem diese Gleichungen nur metrische Eigenschaften, also Beziehungen der Kurve zu den unendlichfernen Kreispunkten, die an und für sich mit der Kurve nichts zu tun haben, ausdrücken, sprechen wir auch hier von <em>natürlichen</em> Gleichungen, welche <q>metrische</q> Eigenschaften ausdrücken, also solche, die <!-- footnote continues at the foot of page 23 (PDF 27) --> zwar von keinem Koordinatensystem, aber von den Abszissensystemen der Grundgebilde, also vom Grunddreieck und den Grundzahlen abhängen, weil eben erst diese mittels der Abszissensysteme unsere Maßgeometrie festlegen, ohne die von <q>metrischen</q> Eigenschaften der Kurve überhaupt nicht gesprochen werden kann.</fn>)
+        </p>
+
+        <!-- page 23 (PDF 27) -->
+        <p>
+            In der Tat folgt aus <xref ref="berliner-1918-eq-15"/>:
+            <!-- In (23) a speck stands above the subscript of z in the denominator; read z_lambda. -->
+            <md>
+                <mrow xml:id="berliner-1918-eq-23" number="yes">\frac{d \ln x_\lambda}{dt} = \frac{\psi(t)}{\varphi(t) - z_\lambda} + \varrho(t), \qquad (\lambda = 1, 2, 3),</mrow>
+            </md>
+            wo <m>\varrho(t)</m> eine willkürliche Funktion von <m>t</m> bedeutet, und mithin:
+            <md>
+                <mrow xml:id="berliner-1918-eq-24" number="yes">x_\lambda = c_\lambda \cdot e^{\int\limits_{t_0}^{t} \left[\frac{\psi(t)}{\varphi(t) - z_\lambda} + \varrho(t)\right] dt} \qquad (\lambda = 1, 2, 3),</mrow>
+            </md>
+            wo <m>t_0</m> irgendeine solche im Endlichen gelegene Stelle des gemeinsamen Bereiches der beiden Funktionen <m>\varphi(t)</m>, <m>\psi(t)</m> ist, für die alle drei Funktionen <m>\frac{\psi(t)}{\varphi(t) - z_\lambda}</m> <m>(\lambda = 1, 2, 3)</m> regulär sind, und die <m>c_\lambda</m> willkürliche, aber endliche und nicht verschwindende Konstanten bedeuten. Nun kommt es aber bei den <m>x_\lambda</m> nur auf ihre Verhältnisse an, ferner müssen (<xref ref="berliner-1918-sec-3"/>) die <m>x_\lambda</m> eindeutige Funktionen des Parameters sein; folglich ist die Darstellung <xref ref="berliner-1918-eq-24"/> gleichbedeutend mit
+            <md>
+                <mrow xml:id="berliner-1918-eq-25" number="yes">\mu x_\lambda = c_\lambda \cdot e^{\int\limits_{t_0}^{t} \frac{\psi(t)\, dt}{\varphi(t) - z_\lambda}} = f_\lambda(t), \qquad (\lambda = 1, 2, 3),</mrow>
+            </md>
+            wo <m>\mu</m> ein Proportionalitätsfaktor bedeutet, und wobei der Bereich <m>B</m>, in dem <m>\varphi(t)</m> und <m>\psi(t)</m> bis auf Pole reguläre eindeutige analytische Funktionen von <m>t</m> sind, nach Ausscheidung aller Pole von <m>\frac{\psi(t)}{\varphi(t) - z_\lambda}</m> <m>(\lambda = 1, 2, 3)</m>, wenn nötig, zu einem einfach zusammenhängenden gemacht werden muß damit die drei Integrale <m>\int\limits_{t_0}^{t} \frac{\psi(t)\, dt}{\varphi(t) - z_\lambda}</m> und die <m>x_\lambda</m> eindeutig sein und für <m>t = t_0</m> die Integrale verschwinden und die <m>x_\lambda</m> den <m>c_\lambda</m> proportional sein sollen. Der Gültigkeitsbereich <m>B'</m> der Punkte einer jeden durch <xref ref="berliner-1918-eq-25"/> dargestellten Kurve, der, wie wir sahen (<xref ref="berliner-1918-sec-3"/>), keine Stellen außerhalb des Bereiches <m>B</m>, in dem <m>\varphi(t)</m> und <m>\psi(t)</m> bis auf Pole regulär sind, enthalten kann, besteht nun, wie man einsehen kann, aus <m>B</m> mit Ausschluß nur derjenigen im Endlichen gelegenen (höchstens in endlicher Anzahl vorhandener) Stellen <m>t</m>, für die <m>\varrho - (\pi_{\lambda+1} + \pi_{\lambda+2}) \lt -1</m> oder <m>\pi_\lambda \gt 0</m>, <m>\varrho - \pi_\lambda = -1</m> und <m>r_\lambda = 1</m> (<m>\lambda = 1, 2</m> oder <m>3</m>) oder <m>\pi_1 = \pi_2 = \pi_3 = \pi \leqq 0</m>, <m>\varrho - 2\pi = -1</m> und <m>r_1 = r_2 = r_3</m> ist, und, falls die Stelle <m>t = \infty</m> <m>B</m> angehört und für sie <m>\varrho - (\pi_{\lambda+1} + \pi_{\lambda+2}) \lt 1</m> oder <m>\pi_\lambda \gt 0</m>, <m>\varrho - \pi_\lambda = 1</m> und <m>r_\lambda = 0</m> (<m>\lambda = 1, 2</m> oder <m>3</m>) oder <m>\pi_1 = \pi_2 = \pi_3 = \pi \leqq 0</m> <m>\varrho - 2\pi = 1</m> und <m>r_1 = r_2 = r_3</m> ist, auch mit Ausschluß der Stelle <m>t = \infty</m>;
+            <!-- page 24 (PDF 28) -->
+            hierbei bedeuten <m>\pi_\lambda</m> und <m>\varrho</m> die Ordnungszahlen von <m>\varphi(t) - z_\lambda</m> <m>(\lambda = 1, 2, 3)</m> und <m>\psi(t)</m> an der Stelle <m>t</m> und <m>r_\lambda</m> die reelle Komponente des Residuums der Funktion <m>\frac{\psi(t)}{\varphi(t) - z_\lambda}</m> in einem Pol dieser Funktion.
+        </p>
+
+        <p>
+            <!-- "Fußnote auf S. 10" (twice on this page): the page prints "S. 10", though the footnote meant, on "Gestalt", is on page 22 (PDF 26); kept as printed. -->
+            Die unendlich vielen durch <xref ref="berliner-1918-eq-25"/> dargestellten Kurven, die den unendlich vielen Werten der <m>c_\lambda</m> entsprechen, sind sämtlich untereinander <q>kongruent</q> (<xref ref="berliner-1918-sec-2"/>), da je zwei derselben durch eine <q>Bewegung</q>, nämlich durch eine Transformation von der Form <m>\varrho \overline{x}_\lambda = k_\lambda x_\lambda</m> <m>(\lambda = 1, 2, 3)</m> ineinander übergeführt werden können. Es müssen also alle Kurven, die dieselben zwei der drei natürlichen Gleichungen, von welchen zwei eine <m>\tau = \varphi(t)</m> ist, und welche Kurven also nach <xref ref="berliner-1918-eq-20"/> auch dieselbe dritte natürliche Gleichung haben, untereinander <q>kongruent</q> und folglich (<xref ref="berliner-1918-fn-gestalt" text="custom">Fußnote auf S. 10</xref>) sicher von derselben <q>Gestalt</q> sein; und unter diesen Kurven gibt es stets <em>nur</em> eine, der ein außerhalb <m>a_1</m>, <m>a_2</m>, <m>a_3</m> gelegener Punkt <m>(c_\lambda)</m> als der einem endlichen Parameterwert <m>t_0</m>, für den alle drei Funktionen <m>\frac{\psi(t)}{\varphi(t) - z_\lambda}</m> regulär sind, entsprechende angehört; und diese Kurve kann mittels <xref ref="berliner-1918-eq-25"/> konstruiert werden. Umgekehrt müssen <q>kongruente</q> Kurven stets dieselben drei natürlichen Gleichungen haben können. Denn zwei <q>kongruente</q> Kurven können stets durch eine Transformation von der Form <m>\varrho \overline{x}_\lambda = k_\lambda x_\lambda</m> ineinander übergeführt werden. Wenn also <m>\mu x_\lambda = f_\lambda(t)</m> eine Parameterdarstellung der einen Kurve ist, so ist <m>\mu \overline{x}_\lambda = k_\lambda f_\lambda(t)</m> eine solche der zweiten Kurve; und mithin haben beide Kurven bei diesen Darstellungen nach <xref ref="berliner-1918-eq-12"/>, <xref ref="berliner-1918-eq-14"/> und <xref ref="berliner-1918-eq-20"/> dieselben drei natürlichen Gleichungen. Zwei Kurven aber, die dieselben zwei natürlichen Gleichungen <m>\frac{ds}{dt} = \psi(t)</m>, <m>\frac{d\omega}{dt} = \chi(t)</m> haben, müssen nur dieselbe <q>Gestalt</q> haben, brauchen aber nicht <q>kongruent</q> zu sein. Denn nach <xref ref="berliner-1918-eq-20"/> ist
+            <md>
+                <mrow xml:id="berliner-1918-eq-26" number="yes">\tau = \varphi(t) = \int\limits_{t_0}^{t} \varphi'(t)\, dt + \tau_0 = \int\limits_{t_0}^{t} [\psi(t) + \chi(t)]\, dt + \tau_0,</mrow>
+            </md>
+            wo der Bereich von <m>\varphi'(t) = \psi(t) + \chi(t)</m>, wenn nötig, zu einem einfach zusammenhängenden gemacht werden soll, damit das Integral eindeutig wird, und wo <m>t_0</m> irgendeine reguläre Stelle dieses Bereiches ist und <m>\tau_0</m> eine Konstante bedeutet. Für zwei Kurven, die dieselben zwei natürlichen Gleichungen <m>\frac{ds}{dt} = \psi(t)</m>, <m>\frac{d\omega}{dt} = \chi(t)</m> haben, können sich also die Funktionen <m>\tau = \varphi(t)</m> nur um additive Konstanten voneinander unterscheiden; und die beiden Kurven lassen daher zwei solche Parameterdarstellungen von der Form <xref ref="berliner-1918-eq-25"/> zu, deren Gültigkeitsbereiche bis auf eine endliche Anzahl von Stellen identisch sind, und für die überall im gemeinsamen Gültigkeitsbereiche <m>\frac{ds_1}{dt} = \frac{ds_2}{dt} = \psi(t)</m>, <m>\frac{d\omega_1}{dt} = \frac{d\omega_2}{dt} = \chi(t)</m> ist. Folglich (<xref ref="berliner-1918-fn-gestalt" text="custom">Fußnote auf S. 10</xref>)
+            <!-- page 25 (PDF 29) -->
+            müssen beide Kurven dieselbe <q>Gestalt</q> haben, brauchen aber nicht <q>kongruent</q> zu sein. Zugleich erkennt man, daß es unter allen Kurven, die dieselben zwei natürlichen Gleichungen <m>\frac{ds}{dt} = \psi(t)</m>, <m>\frac{d\omega}{dt} = \chi(t)</m> haben, stets <em>nur</em> eine gibt, der ein außerhalb <m>a_1</m>, <m>a_2</m>, <m>a_3</m> gelegener Punkt <m>P_0(c_\lambda)</m> als der einem endlichen Parameterwert <m>t_0</m>, für den <m>\psi(t)</m> regulär ist, entsprechende angehört, und die eine durch <m>P_0</m>, aber durch keine Ecke von <m>A_1 A_2 A_3</m> gehende Gerade <m>g</m> zu der <m>t_0</m> entsprechenden Tangente in <m>P_0</m> hat; und diese Kurve kann mittels <xref ref="berliner-1918-eq-25"/> konstruiert werden. Denn die Abszisse <m>\tau_0</m> von <m>P_0</m> auf der Kurve, die die von <m>P_0</m> im Systeme von <m>g</m> ist, ist bekannt und von den <m>z_\lambda</m> verschieden, und mithin ist nach <xref ref="berliner-1918-eq-26"/> auch die dritte natürliche Gleichung <m>\tau = \varphi(t)</m> dieser Kurve vollständig bestimmt. Somit sind alle Behauptungen über die natürlichen Gleichungen bewiesen.
+        </p>
+
+        <p>
+            <!-- The not-equal sign of this page is printed as an equals sign with a vertical stroke; written \neq. -->
+            Wir können auch eine Parameterdarstellung einer Kurve mittels der Linienkoordinaten <m>\xi_\lambda</m> ihrer Tangenten angeben, wenn die drei natürlichen Gleichungen der Kurve und ein außerhalb der Seiten von <m>A_1 A_2 A_3</m> gelegener Punkt <m>P_0(c_\lambda)</m> als der einem Parameterwert <m>t_0</m> entsprechende Punkt der Kurve gegeben sind, wo <m>t_0</m> eine im Endlichen gelegene Stelle des Bereiches <m>B</m> (in dem <m>\varphi(t)</m>, <m>\psi(t)</m>, <m>\chi(t)</m> bis auf Pole regulär sind) ist, für die <m>\psi(t)</m> regulär und <m>\varphi(t) - z_\lambda \neq 0</m> <m>(\lambda = 1, 2, 3)</m> ist. In der Tat ist <m>\varrho\, \xi_\lambda = x_{\lambda+1} x_{\lambda+2}' - x_{\lambda+2} x_{\lambda+1}'</m>. Nun ist aber nach <xref ref="berliner-1918-eq-25"/>
+            <md>
+                <mrow xml:id="berliner-1918-eq-27" number="yes">\mu x_\lambda' = \mu \frac{dx_\lambda}{dt} = x_\lambda \frac{\psi(t)}{\varphi(t) - z_\lambda}, \qquad (\lambda = 1, 2, 3),</mrow>
+            </md>
+            mithin, wie leicht einzusehen:
+            <!-- In the first line of (28) the z in the exponent's denominator has no subscript on the page; kept as printed. -->
+            <md>
+                <mrow xml:id="berliner-1918-eq-28" number="yes">\nu\, \xi_\lambda \amp = \frac{(z_{\lambda+1} - z_{\lambda+2})[\varphi(t) - z_\lambda]}{c_\lambda}\, e^{\int\limits_{t_0}^{t} \frac{\psi(t)\, dt}{\varphi(t) - z}}</mrow>
+                <mrow>\amp = \frac{(z_{\lambda+1} - z_{\lambda+2})[\varphi(t_0) - z_\lambda]}{c_\lambda}\, e^{\int\limits_{t_0}^{t} \frac{\chi(t)\, dt}{\varphi(t) - z_\lambda}} = F_\lambda(t), \qquad (\lambda = 1, 2, 3).</mrow>
+            </md>
+            <!-- "pi_1 = pi_3 = pi_3 = pi" (first of the two such chains below): the first two subscripts after pi_1 look alike at 600 dpi, both read as 3; kept as printed, for the reviewer. "óder" in the last condition: a speck over the o, read "oder". -->
+            Der Gültigkeitsbereich <m>\overline{B}</m> der Parameterdarstellung <xref ref="berliner-1918-eq-28"/>, in dem für jeden Wert von <m>t</m> die Kurve eine bestimmte Tangente besitzt, also <em>der Gültigkeitsbereich der Tangenten der Kurve</em> besteht nun aus <m>B</m>, in dem <m>\varphi(t)</m>, <m>\psi(t)</m>, <m>\chi(t)</m> bis auf Pole regulär sind, mit Ausschluß nur derjenigen im Endlichen gelegenen Stellen <m>t</m>, für <m>\varrho - (\pi_{\lambda+1} + \pi_{\lambda+2}) \lt -1</m> oder <m>\pi_\lambda \gt 0</m>, <m>\varrho - \pi_\lambda = -1</m>, <m>r_\lambda = \pi_\lambda</m> und <m>i_\lambda \neq 0</m> (<m>\lambda = 1, 2</m> oder <m>3</m>) oder <m>\pi_1 = \pi_3 = \pi_3 = \pi \leqq 0</m>, <m>\varrho - 2\pi = -1</m> und <m>r_1 = r_2 = r_3</m> ist, wo <m>i_\lambda</m> die imaginäre Komponente des Residuums von <m>\frac{\psi(t)}{\varphi(t) - z_\lambda}</m> in einem Pol dieser Funktion bedeutet, und, falls die Stelle <m>t = \infty</m> <m>B</m> angehört und für sie <m>\varrho - (\pi_{\lambda+1} + \pi_{\lambda+2}) \lt 1</m> oder <m>\pi_\lambda \gt 0</m>, <m>\varrho - \pi_\lambda = 1</m>, <m>r_\lambda = \pi_\lambda</m> und <m>i_\lambda \neq 0</m> oder <m>\pi_1 = \pi_2 = \pi_3 = \pi \leqq 0</m>, <m>\varrho - 2\pi = 1</m> und <m>r_1 = r_2 = r_3</m> ist, auch mit Ausschluß der Stelle <m>t = \infty</m>.
+        </p>
+
+        <!-- page 26 (PDF 30) -->
+        <p>
+            <!-- "genommen": the second m is broken on the page. "chi(t)" after d omega / d tau: so printed (not chi(tau)); kept. -->
+            Zum Schluß bemerken wir noch, daß, wenn <m>\tau</m> oder <m>s</m> oder <m>\omega</m> selbst als Parameter genommen wird, durch die einzige natürliche Gleichung <m>\frac{ds}{d\tau} = \psi(\tau)</m> oder <m>\frac{d\omega}{d\tau} = \chi(t)</m> bzw. <m>\tau = \varphi(s)</m> bzw. <m>\tau = \varphi(\omega)</m> die Kurve bis auf ihre Lage in der Ebene bestimmt ist und alle Kurven mit <em>einer</em> solchen natürlichen Gleichung untereinander <q>kongruent</q> sind. Hingegen ist durch <m>\frac{d\omega}{ds} = \kappa = \chi(s)</m> oder <m>\frac{ds}{d\omega} = \psi(\omega)</m> nur die <q>Gestalt</q> der Kurve bestimmt und Kurven, die dieselbe natürliche Gleichung <m>\frac{d\omega}{ds} = \kappa = \chi(s)</m> oder <m>\frac{ds}{d\omega} = \psi(\omega)</m> haben, sind von derselben <q>Gestalt</q>, brauchen aber nicht <q>kongruent</q> zu sein. Die natürliche Gleichung <m>\frac{ds}{d\tau} = \psi(\tau)</m> oder <m>\frac{d\omega}{d\tau} = \chi(\tau)</m> besitzt den Vorzug gegenüber allen anderen Formen von natürlichen Gleichungen, daß sie im Gegensatz zu diesen <em>durch die Kurve allein bedingt ist</em> und <em>von nichts Willkürlichem, sogar nicht von der Wahl des Anfangspunktes</em> für die Messung der Bogenlänge <m>s</m> bzw. der ganzen Krümmung <m>\omega</m> <em>abhängt</em>.
+        </p>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="berliner-1918-sec-5">
+        <title>Kriterien</title>
+
+        <p>
+            Sind die natürlichen Gleichungen <m>\tau = \varphi(t)</m>, <m>\frac{ds}{dt} = \psi(t)</m>, <m>\frac{d\omega}{dt} = \chi(t)</m> einer Kurve gegeben, und wird in jeder der unendlich vielen dadurch definierten untereinander <q>kongruenten</q> Kurven der einem Parameterwert <m>t_\nu</m> des gemeinsamen Gültigkeitsbereiches der Punkte und Tangenten der Kurve entsprechende Punkt mit <m>P_\nu</m> und seine gleichfalls <m>t_\nu</m> entsprechende Tangente mit <m>\overline{t}_\nu</m> bezeichnet, so inzidiert, wie nach <xref ref="berliner-1918-eq-25"/> und <xref ref="berliner-1918-eq-28"/> einzusehen ist, 1) <m>P_\nu</m> mit keiner Seite und <m>\overline{t}_\nu</m> mit keiner Ecke von <m>A_1 A_2 A_3 \equiv a_1 a_2 a_3</m>, oder 2) <m>P_\nu</m> mit keiner Seite, <m>\overline{t}_\nu</m> aber mit der Ecke <m>A_\lambda</m> <m>(\lambda = 1, 2, 3)</m>, oder 3) <m>P_\nu</m> mit der Seite <m>a_\lambda</m>, <m>\overline{t}_\nu</m> aber mit keiner Ecke, oder 4) <m>P_\nu</m> mit <m>a_\lambda</m> und zugleich <m>\overline{t}_\nu</m> mit <m>A_\lambda</m>, oder 5) <m>P_\nu</m> mit <m>a_\lambda</m> und <m>\overline{t}_\nu</m> mit <m>A_{\lambda+1}</m> und <m>A_{\lambda+2}</m>, oder 6) <m>P_\nu</m> mit <m>a_{\lambda+1}</m> und <m>a_{\lambda+2}</m>, <m>\overline{t}_\nu</m> aber nur mit <m>A_\lambda</m>, oder 7) <m>P_\nu</m> mit zwei Seiten und zugleich <m>\overline{t}_\nu</m> mit zwei Ecken, je nachdem 1) <m>\pi_1 = \pi_2 = \pi_3 = \pi \leqq 0</m> und <m>\varrho \gt 2\pi - 1</m>, oder 2) <m>\pi_\lambda \gt 0</m> und <m>\varrho - \pi_\lambda \gt -1</m>, oder 3) <m>\pi_\lambda \gt 0</m>, <m>\varrho - \pi_\lambda = -1</m>, <m>r_\lambda = \pi_\lambda</m> und <m>i_\lambda = 0</m>, oder 4) <m>\pi_\lambda \gt 0</m>, <m>\varrho - \pi_\lambda = -1</m> und <m>0 \lt r_\lambda \lt \pi_\lambda</m>, oder 5) <m>\pi_\lambda \gt 0</m>, <m>\varrho - \pi_\lambda = -1</m> und <m>r_\lambda \gt \pi_\lambda</m>, oder 6) <m>\pi_\lambda \gt 0</m>, <m>\varrho - \pi_\lambda = -1</m> und <m>r_\lambda \lt 0</m>, oder 7) <m>\pi_1 = \pi_2 = \pi_3 = \pi \leqq 0</m> und <m>\varrho - 2\pi = -1</m>, aber <em>nicht</em> <m>r_1 = r_2 = r_3</m> ist, wo <m>\pi_\lambda</m>, <m>\varrho</m>, <m>r_\lambda</m>, <m>i_\lambda</m> dieselbe Bedeutung wie in <xref ref="berliner-1918-sec-4"/> für die Stelle <m>t_\nu</m> haben. Ist aber im Falle 3) <m>i_\lambda \neq 0</m> oder in 4) <m>r_\lambda = 0</m>, so ist <m>P_\nu</m> ein auf <m>a_\lambda</m> gelegener Punkt ohne bestimmte Tangente bzw. <m>\overline{t}_\nu</m> eine durch <m>A_\lambda</m> gehende Tangente ohne bestimmten Berührungspunkt. Hierbei wurde stillschweigend vorausgesetzt, daß alle Grundzahlen <m>z_\lambda</m> und <m>t_\nu</m> endlich sind, andernfalls ist das Kriterium zu modifizieren.
+        </p>
+
+        <!-- page 27 (PDF 31) -->
+        <p>
+            Ferner haben wir: Ist <m>t_\nu</m> eine solche Stelle des genannten Gültigkeitsbereiches, an der <m>R_1</m>, <m>R_2</m>, <m>R_3</m> sich höchstens nur um ganze Zahlen voneinander unterscheiden, wo <m>R_\kappa = r_\kappa + i i_\kappa</m> <m>(\kappa = 1, 2, 3)</m> das Residuum von <m>\frac{\psi(t)}{\varphi(t) - z_\kappa}</m> in <m>t_\nu</m> bedeutet und werden <m>\lambda</m>, <m>\mu</m> unter den Zahlen 1, 2, 3 so gewählt, daß <m>r_\lambda \leqq r_{\lambda+1}</m>, <m>r_\lambda \leqq r_{\lambda+2}</m> und <m>\pi_\mu - r_\mu \leqq \pi_{\mu+1} - r_{\mu+1}</m>, <m>\pi_\mu - r_\mu \leqq \pi_{\mu+2} - r_{\mu+2}</m> ist, so ist <m>P_\nu</m> <em>nur</em> dann singulär im engern Sinne (d. h. daß er den singulären Charakter beibehält, auch wenn die Kurve auf die Umgebung von <m>t_\nu</m> beschränkt wird), wenn
+            <md>
+                <mrow xml:id="berliner-1918-eq-29" number="yes">\varrho - (\pi_{\lambda+1} + \pi_\lambda) + r_{\lambda+1} - r_\lambda \geqq k \quad\text{und}\quad \varrho - (\pi_{\lambda+1} + \pi_\lambda) + r_{\lambda+2} - r_\lambda \geqq k</mrow>
+            </md>
+            ist, und <m>\overline{t}_\nu</m> ist <em>nur</em> dann singulär im engern Sinn, wenn
+            <md>
+                <mrow xml:id="berliner-1918-eq-30" number="yes">\sigma - 2\pi_\mu + r_\mu - r_{\mu+1} \geqq l \quad\text{und}\quad \sigma - 2\pi_\mu + r_\mu - r_{\mu+2} \geqq l</mrow>
+            </md>
+            ist, wo <m>\sigma</m> die Ordnungszahl von <m>\chi(t)</m> in <m>t_\nu</m>, <m>k</m> und <m>l</m> ganze Zahlen größer als Null bedeuten; und zwar sind <m>P_\nu</m> und <m>\overline{t}_\nu</m>, wenn mindestens einer der beiden Ausdrücke in <xref ref="berliner-1918-eq-29"/> gleich <m>k</m> bzw. in <xref ref="berliner-1918-eq-30"/> gleich <m>l</m> ist, ein <m>(k + 1)</m>-facher Punkt bzw. eine <m>(l + 1)</m>-fache Tangente.
+        </p>
+
+        <p>
+            Von reellen Kurven soll nur dann die Rede sein, wenn das Grunddreieck und die Grundzahlen so beschaffen sind, daß in reellen Grundgebilden, die keine Seite bzw. Ecke des Grunddreiecks enthalten, konjugiert imaginären Elementen stets ebensolche Abszissen zukommen (<xref ref="berliner-1918-sec-1"/>), und wenn außerdem die rechten Seiten der natürlichen Gleichungen <m>\tau = \varphi(t)</m>, <m>\frac{ds}{dt} = \psi(t)</m>, <m>\frac{d\omega}{dt} = \chi(t)</m> der Kurve <em>reellwertige</em> eindeutige analytische Funktionen eines <em>reellen</em> Parameters <m>t</m> in einem gewissen Intervall <m>J</m> sind. Für reelle Kurven gilt nun folgendes Kriterium. Ist <m>t_\nu</m> eine der beiden Grenzen von <m>J</m> oder eine solche Stelle im Innern von <m>J</m>, an der mindestens eine der drei Differenzen <m>R_{\lambda+1} - R_{\lambda+2}</m> <m>(\lambda = 1, 2, 3)</m> keine ganze Zahl ist, so ist dann und nur dann der reelle Punkt <m>P_\nu</m> ein Endpunkt. Ist aber <m>t_\nu</m> eine solche Stelle im Innern von <m>J</m>, an der <m>R_1</m>, <m>R_2</m>, <m>R_3</m> sich höchstens nur um ganze Zahlen voneinander unterscheiden, und werden <m>\lambda</m>, <m>\mu</m> wie vorher gewählt, so ist der reelle Punkt <m>P_\nu</m> 1) <em>nur</em> ein Wendepunkt, oder 2) eine Spitze erster Art, oder 3) eine solche zweiter Art, oder 4) weder Wendepunkt noch Spitze (auch wenn <m>P_\nu</m> oder seine Tangente oder beide zugleich singulär im engeren Sinne sind), je nachdem von den beiden ganzen Zahlen <m>[\sigma + r_{\lambda+1} - r_{\lambda+2}]</m> und <m>[\varrho + (\pi_{\mu+1} - r_{\mu+1}) - (\pi_{\mu+2} - r_{\mu+2})]</m> 1) die erste ungerade und die zweite gerade, oder 2) die erste gerade und die zweite ungerade, oder 3) beide ungerade, oder 4) beide gerade sind.
+        </p>
+
+        <p>
+            Alle diese Kriterien ergeben sich aus den Parameterdarstellungen <xref ref="berliner-1918-eq-25"/> und <xref ref="berliner-1918-eq-28"/> mit Hilfe von <xref ref="berliner-1918-sec-1"/> (Ende). Ferner erkennt man leicht folgendes: Haben zwei mittels zweier Parameter <m>t</m> und <m>\overline{t}</m> dargestellten Kurven <m>C</m> und
+            <!-- page 28 (PDF 32) -->
+            <m>\overline{C}</m> einen <m>t_\nu</m> und <m>\overline{t}_\nu</m> entsprechenden Punkt <m>P_\nu</m> gemein, der für <m>C</m> in <m>t_\nu</m> und <m>\overline{C}</m> in <m>\overline{t}_\nu</m> weder singulär im engern Sinne ist, noch eine durch <m>A_1</m>, <m>A_2</m> oder <m>A_3</m> gehende Tangente noch eine unendlich große Abszisse auf der Kurve besitzt, so berühren sich <m>C</m> und <m>\overline{C}</m> in <m>P_\nu</m> in gerader <m>n^{\text{ter}}</m> Ordnung, wenn
+            <!-- In (31) the denominator of the second fraction is printed "d s-bar" without the exponent nu; kept as printed. -->
+            <md>
+                <mrow xml:id="berliner-1918-eq-31" number="yes">\tau = \overline{\tau}, \quad \frac{d^\nu \tau}{ds^\nu} = \frac{d^\nu \overline{\tau}}{d\overline{s}} \quad (\nu = 1, 2, \cdots, n-1), \quad \frac{d^n \tau}{ds^n} \neq \frac{d^n \overline{\tau}}{d\overline{s}^n}</mrow>
+            </md>
+            in <m>P_\nu</m> ist, wo <m>\overline{\tau}</m> und <m>d\overline{s}</m> für <m>\overline{C}</m> dieselbe Bedeutung haben, wie <m>\tau</m> und <m>ds</m> für <m>C</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 6. -->
+    <section xml:id="berliner-1918-sec-6">
+        <title>Kurven konstanter Krümmung</title>
+
+        <p>
+            Ist die Krümmung <m>\kappa = \frac{d\omega}{ds}</m> längs der ganzen Kurve konstant, etwa <m>\frac{d\omega}{ds} = k</m>, so ist nach <xref ref="berliner-1918-eq-20"/> <m>\frac{d\tau}{ds} = k + 1</m> und mithin
+            <md>
+                <mrow xml:id="berliner-1918-eq-32" number="yes">\tau = \varphi(s) = (k + 1)s + \tau_0,</mrow>
+            </md>
+            wo die Konstante <m>\tau_0</m> die Abszisse desjenigen Punktes auf der Kurve ist, dem die Bogenlänge <m>s = 0</m> entspricht, und nach <xref ref="berliner-1918-eq-25"/> und <xref ref="berliner-1918-eq-28"/>
+            <!-- The page joins (33) and (34) with a right brace to the shared "(lambda = 1, 2, 3)"; here it stands at the end of (34). -->
+            <md>
+                <mrow xml:id="berliner-1918-eq-33" number="yes">\mu x_\lambda \amp = c_\lambda e^{\int\limits_0^s \frac{ds}{(k+1)s + \tau_0 - z_\lambda}},</mrow>
+                <mrow xml:id="berliner-1918-eq-34" number="yes">\nu\, \xi_\lambda \amp = \frac{(\tau_0 - z_\lambda)(z_{\lambda+1} - z_{\lambda+2})}{c_\lambda}\, e^{\int\limits_0^s \frac{k\, ds}{(k+1)s + \tau_0 - z_\lambda}}, \qquad (\lambda = 1, 2, 3),</mrow>
+            </md>
+            <!-- "nach (86)": so printed; the article has no (86) (probably (32) is meant); kept as printed, unlinked. -->
+            wobei nach <xref ref="berliner-1918-sec-4"/> die <m>s</m>-Ebene, wenn <m>k \neq -1</m> ist, zu einem einfach zusammenhängenden Bereich zu machen ist, damit die <m>x_\lambda</m> und <m>\xi_\lambda</m> eindeutig sein sollen, und wo die <m>c_\lambda</m> endliche und von Null verschiedene Konstanten bedeuten. Hierbei ist stillschweigend vorausgesetzt worden, daß <m>\tau_0 \neq z_\lambda</m> ist, was stets durch Verlegung des Anfangspunktes der Bogenlänge erzielt werden kann. Ist nun <m>k \neq -1</m>, so liefern <xref ref="berliner-1918-eq-33"/> und <xref ref="berliner-1918-eq-34"/> nach (86):
+            <md>
+                <mrow xml:id="berliner-1918-eq-35" number="yes">\mu x_\lambda \amp = c_\lambda \left|\frac{\tau - z_\lambda}{\tau_0 - z_\lambda}\right|^{\frac{1}{k+1}} \cdot e^{i \frac{\alpha_\lambda - \alpha_{0,\lambda}}{k+1}},</mrow>
+                <mrow xml:id="berliner-1918-eq-36" number="yes">\nu\, \xi_\lambda \amp = \frac{(\tau_0 - z_\lambda)(z_{\lambda+1} - z_{\lambda+2})}{c_\lambda} \left|\frac{\tau - z_\lambda}{\tau_0 - z_\lambda}\right|^{\frac{k}{k+1}} \cdot e^{ik \frac{\alpha_\lambda - \alpha_{0,\lambda}}{k+1}}, \qquad (\lambda = 1, 2, 3),</mrow>
+            </md>
+            wobei die Amplituden <m>\alpha_\lambda</m> und <m>\alpha_{0,\lambda}</m> von <m>\tau - z_\lambda</m> und <m>\tau_0 - z_\lambda</m> wegen der Festsetzung über die Integrale in <xref ref="berliner-1918-eq-33"/>, <xref ref="berliner-1918-eq-34"/> in einem Intervall von der Länge <m>2\pi</m> zu nehmen sind und zwar, wie wir ein für allemal annehmen wollen,
+            <!-- page 29 (PDF 33) -->
+            im Intervall zwischen <m>-\pi</m> (exkl.) und <m>\pi</m> (inkl.). Ist aber <m>k = -1</m>, so liefern <xref ref="berliner-1918-eq-33"/> und <xref ref="berliner-1918-eq-34"/>:
+            <!-- The page sets (37) and (38) side by side on one line; here they are two displays. -->
+            <md>
+                <mrow xml:id="berliner-1918-eq-37" number="yes">\mu x_\lambda = c_\lambda e^{\frac{s}{\tau_0 - z_\lambda}},</mrow>
+            </md>
+            <md>
+                <mrow xml:id="berliner-1918-eq-38" number="yes">\nu\, \xi_\lambda = \frac{(\tau_0 - z_\lambda)(z_{\lambda+1} - z_{\lambda+2})}{c_\lambda} e^{-\frac{s}{\tau_0 - z_\lambda}}, \quad (\lambda = 1, 2, 3).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Eine Kurve von der konstanten Krümmung <m>k</m> ist also, wie leicht einzusehen, wenn <m>k \neq -1</m> ist, nichts anderes als ein bestimmter vollständiger Zweig<!-- Original: footnote *), page 29 --><fn xml:id="berliner-1918-fn-zweig">Nur wenn <m>\frac{1}{k+1}</m> eine ganze Zahl ist, ist die Kurve von der konstanten Krümmung <m>k</m> eine vollständige symmetrische Dreieckskurve.</fn> einer symmetrischen Dreieckskurve (hier Kurve = analytische Linie) und, wenn <m>k = -1</m> ist, eine <m>W</m>-Kurve erster Art. Wir werden daher die Kurven konstanter Krümmung kurz <em><m>D</m>-Kurven</em> nennen. Die <m>W</m>-Kurven sind nach <xref ref="berliner-1918-eq-32"/> die einzigen Kurven, für die die Abszisse <m>\tau</m> eines Punktes längs der ganzen Kurve konstant ist.
+        </p>
+
+        <p>
+            Eine <m>D</m>-Kurve ist ihrer <q>Gestalt</q> nach durch die konstante Krümmung <m>k</m> allein bestimmt (<xref ref="berliner-1918-sec-4"/>, Ende), ihrer Lage nach aber erst dann, wenn außer <m>k</m> noch ein außerhalb der Seiten von <m>A_1 A_2 A_3</m> gelegener Punkt <m>(c_\lambda)</m> und eine durch ihn, aber durch keine Ecke von <m>A_1 A_2 A_3</m> gehende Gerade als ein Punkt der <m>D</m>-Kurve und seine Tangente gegeben sind, da erst dann in <xref ref="berliner-1918-eq-35"/> oder <xref ref="berliner-1918-eq-37"/> die <m>c_\lambda</m> und die Abszisse <m>\tau_0</m> des Punktes <m>(c_\lambda)</m> auf der Kurve bekannt sind.
+        </p>
+
+        <p>
+            <!-- "besitzt": the final t is broken on the page. -->
+            Eine <m>D</m>-Kurve, für die <m>k \neq -1</m>, <m>\alpha \neq 0</m> und nicht zugleich <m>\alpha = 1</m> und <m>\beta \neq 0</m> ist, wo <m>k</m> ihre Krümmung, <m>\alpha</m> die reelle und <m>\beta</m> die imaginäre Komponente von <m>\frac{1}{k+1}</m> bedeuten, hat mit dem Grunddreieck <m>A_1 A_2 A_3</m> <em>nur</em> drei voneinander verschiedene Punkte gemein, in deren jeder sie nur eine einzige Tangente besitzt; und zwar ist sie <m>A_1 A_2 A_3</m> um- oder eingeschrieben oder hat mit jeder Seite von <m>A_1 A_2 A_3</m> einen Punkt gemein, dessen Tangente durch die Gegenecke geht, je nachdem <m>\alpha \lt 0</m> oder <m>\alpha \gt 1</m> oder <m>0 \lt \alpha \lt 1</m> ist. Bedeuten nun <m>x_{\lambda,1}</m>, <m>x_{\lambda,2}</m>, <m>x_{\lambda,3}</m> die Koordinaten des auf der Seite <m>a_\lambda</m> gelegenen Punktes der <m>D</m>-Kurve oder, wenn <m>\alpha \lt 0</m> ist, des Schnittpunktes von <m>a_\lambda</m> mit der Tangente der <m>D</m>-Kurve in <m>A_\lambda</m> <m>(\lambda = 1, 2, 3)</m>, wo also <m>x_{\lambda,\lambda} = 0</m> ist, so ist stets
+            <md>
+                <mrow xml:id="berliner-1918-eq-39" number="yes">\frac{x_{1,2}}{x_{1,3}} \cdot \frac{x_{2,3}}{x_{2,1}} \cdot \frac{x_{3,1}}{x_{3,2}} = e^{\pm i \frac{\pi}{k+1}},</mrow>
+            </md>
+            wo das obere oder untere Vorzeichen zu nehmen ist, je nachdem von den drei zwischen <m>-\pi</m> (exkl.) und <m>\pi</m> (inkl.) gelegenen Amplituden von <m>z_{\lambda+1} - z_{\lambda+2}</m> <m>(\lambda = 1, 2, 3)</m>, welche Amplituden nicht sämtlich <m>\gt 0</m> oder sämtlich <m>\lt 0</m> sein können <m>\left[\text{da } \sum\limits_{\lambda=1}^{3} (z_{\lambda+1} - z_{\lambda+2}) \equiv 0 \text{ ist}\right]</m>, zwei <m>\gt 0</m> oder zwei
+            <!-- page 30 (PDF 34) -->
+            <m>\leqq 0</m> sind. Ist also <m>\frac{1}{k+1}</m> eine ganze Zahl, so liegen die drei Punkte <m>(x_{\lambda,\mu})</m> <m>(\lambda, \mu = 1, 2, 3)</m> in einer Geraden oder sind die Projektionen eines und desselben Punktes aus den Gegenecken, je nachdem <m>\frac{1}{k+1}</m> eine ungerade oder gerade Zahl ist. Dies alles folgt aus <xref ref="berliner-1918-eq-35"/> und <xref ref="berliner-1918-eq-36"/>.
+        </p>
+
+        <p>
+            <!-- The axis coordinates written delta here have, in this typeface, a loop with a tail to the right (like a theta); read as Greek delta, the name the text gives them beside d for the pole. The absolute-value bars of (41) are faint; read as in (40). -->
+            Ist eine <m>D</m>-Kurve, deren Krümmung <m>k \neq -1</m><!-- Original: footnote *), page 30 --><fn xml:id="berliner-1918-fn-wkurve">Ist <m>k = -1</m>, ist also die <m>D</m>-Kurve eine <m>W</m>-Kurve, so fallen ihre mittels <xref ref="berliner-1918-eq-40"/> und <xref ref="berliner-1918-eq-41"/> definierten Pol und Achse mit einer Ecke bzw. Seite von <m>A_1 A_2 A_3</m> zusammen.</fn> ist, durch die Parameterdarstellung <xref ref="berliner-1918-eq-35"/> oder <xref ref="berliner-1918-eq-36"/> gegeben, so wollen wir den Punkt und die Gerade, die außerhalb der Seiten und Ecken von <m>A_1 A_2 A_3</m> liegen, Pol und Polare in bezug auf <m>A_1 A_2 A_3</m> und deren Punkt- bzw. Linienkoordinaten
+            <!-- The page joins (40) and (41) with a right brace to the shared "(lambda = 1, 2, 3)"; here it stands at the end of (41). -->
+            <md>
+                <mrow xml:id="berliner-1918-eq-40" number="yes">\overline{\mu}\, d_\lambda \amp = c_\lambda \left|(\tau_0 - z_\lambda)(z_{\lambda+1} - z_{\lambda+2})\right|^{-\frac{1}{k+1}} \cdot e^{-i \frac{\alpha_{0,\lambda} + \kappa_\lambda}{k+1}},</mrow>
+                <mrow xml:id="berliner-1918-eq-41" number="yes">\overline{\nu}\, \delta_\lambda \amp = c_\lambda^{-1} \left|(\tau_0 - z_\lambda)(z_{\lambda+1} - z_{\lambda+2})\right|^{\frac{1}{k+1}} \cdot e^{i \frac{\alpha_{0,\lambda} + \kappa_\lambda}{k+1}} \qquad (\lambda = 1, 2, 3)</mrow>
+            </md>
+            sind, wo die Amplituden <m>\alpha_{0,\lambda}</m> und <m>\kappa_\lambda</m> von <m>\tau_0 - z_\lambda</m> und <m>z_{\lambda+1} - z_{\lambda+2}</m> zwischen <m>-\pi</m> (exkl.) und <m>\pi</m> (inkl.) zu nehmen sind, <em>den Pol und die Achse der <m>D</m>-Kurve</em> nennen. Ist <m>\frac{1}{k+1}</m> eine ganze Zahl, so ist der Pol der <m>D</m>-Kurve der vorher erwähnte Punkt, dessen Projektionen auf den Seiten von <m>A_1 A_2 A_3</m> die Punkte <m>(x_{\lambda,\mu})</m> sind <m>(\lambda, \mu = 1, 2, 3)</m>, oder die Achse die Gerade, die die drei Punkte <m>(x_{\lambda,\mu})</m> verbindet, je nachdem <m>\frac{1}{k+1}</m> gerade oder ungerade ist. Insbesondere ist die Achse, wenn <m>k = 0</m>, also die <m>D</m>-Kurve eine Gerade ist, mit dieser Geraden identisch, und der Pol der <m>D</m>-Kurve ist dann der Pol der Geraden in bezug auf <m>A_1 A_2 A_3</m>. Aus <xref ref="berliner-1918-eq-35"/>, <xref ref="berliner-1918-eq-36"/>, <xref ref="berliner-1918-eq-40"/> und <xref ref="berliner-1918-eq-41"/> folgt nun:
+            <md>
+                <mrow xml:id="berliner-1918-eq-42" number="yes">\varrho\, x_\lambda \amp = d_\lambda \left|(\tau - z_\lambda)(z_{\lambda+1} - z_{\lambda+2})\right|^{\frac{1}{k+1}} \cdot e^{i \frac{\alpha_\lambda + \kappa_\lambda}{k+1}},</mrow>
+                <mrow xml:id="berliner-1918-eq-43" number="yes">\overline{\varrho}\, \xi_\lambda \amp = \delta_\lambda \left|(\tau - z_\lambda)(z_{\lambda+1} - z_{\lambda+2})\right|^{\frac{k}{k+1}} \cdot e^{ik \frac{\alpha_\lambda + \kappa_\lambda}{k+1}}, \qquad (\lambda = 1, 2, 3),</mrow>
+            </md>
+            wo <m>\alpha_\lambda</m> und <m>\kappa_\lambda</m> zwischen <m>-\pi</m> und <m>\pi</m> zu nehmen sind. Eine <m>D</m>-Kurve, deren Krümmung <m>k \neq -1</m> ist, ist also, wenn außer <m>k</m> ihr Pol <m>(d_\lambda)</m> oder ihre Achse <m>(\delta_\lambda)</m> gegeben ist, vollständig auch ihrer Lage in der Ebene nach bestimmt.
+        </p>
+
+        <p>
+            Von den <m>D</m>-Kurven gelten nun u. a. folgende Sätze: Zieht man durch jeden Punkt <m>P</m> einer <m>D</m>-Kurve, deren Krümmung <m>k \neq -1</m>, die <m>W</m>-Kurve, für die die konstante Abszisse <m>\overline{\tau}</m> ihrer Punkte gegeben ist durch
+            <!-- page 31 (PDF 35) -->
+            <md>
+                <mrow xml:id="berliner-1918-eq-44" number="yes">\overline{\tau} = \frac{\sum\limits_{\lambda=1}^{3} z_\lambda (z_{\lambda+1} - z_{\lambda+2}) [\ln(\tau - z_\lambda) + \ln(z_{\lambda+1} - z_{\lambda+2})]}{\sum\limits_{\lambda=1}^{3} (z_{\lambda+1} - z_{\lambda+2}) [\ln(\tau - z_\lambda) + \ln(z_{\lambda+1} - z_{\lambda+2})]},</mrow>
+            </md>
+            wo <m>\tau</m> die Abszisse von <m>P</m> auf der <m>D</m>-Kurve bedeutet und überall der Hauptwert des natürlichen Logarithmus gemeint ist, so gehen alle diese <m>W</m>-Kurven durch den Pol <m>(d_\lambda)</m> der <m>D</m>-Kurve. Die Länge <m>\overline{\sigma}</m> des vom Pol und <m>P</m> begrenzten Bogens der <m>W</m>-Kurve ist gegeben durch
+            <!-- The index of the first product in (45) is the x-shaped kappa at 600 dpi (z_{kappa+1}), where the same product on pages 16, 20, 21 has n; each kept as printed. -->
+            <md>
+                <mrow xml:id="berliner-1918-eq-45" number="yes">\overline{\sigma} = \frac{\prod\limits_{\kappa=1}^{3} (z_{\kappa+1} - z_{\kappa+2}) \cdot \prod\limits_{\lambda=1}^{3} [\ln(\tau - z_{\lambda+1}) + \ln(z_{\lambda+2} - z_\lambda) - \ln(\tau - z_{\lambda+2}) - \ln(z_\lambda - z_{\lambda+1})]}{(k+1) \left\{\sum\limits_{\lambda=1}^{3} (z_{\lambda+1} - z_{\lambda+2}) [\ln(\tau - z_\lambda) + \ln(z_{\lambda+1} - z_{\lambda+2})]\right\}^2},</mrow>
+            </md>
+            wo wieder überall der Hauptwert des Logarithmus gemeint ist. Das dazu Dualistische gilt von der Achse der <m>D</m>-Kurve.
+        </p>
+
+        <p>
+            <!-- In the exponent of mu y_lambda the numerator is s-bar (its own short bar above the s); the denominator's first letter is read tau, with no bar of its own visible apart from the fraction bar. "für s-bar = -sigma-bar mu y_lambda = nu d_lambda": no comma between the two equations on the page; kept. -->
+            In der Tat ist nach <xref ref="berliner-1918-eq-37"/> <m>\mu y_\lambda = x_\lambda \cdot e^{\frac{\overline{s}}{\tau - z_\lambda}}</m> <m>(\lambda = 1, 2, 3)</m> die Parameterdarstellung der durch <m>P(x_\lambda)</m> gehenden <m>W</m>-Kurve, mithin ist nach <xref ref="berliner-1918-eq-42"/>, <xref ref="berliner-1918-eq-44"/>, <xref ref="berliner-1918-eq-45"/> für <m>\overline{s} = -\overline{\sigma}</m> <m>\mu y_\lambda = \nu d_\lambda</m> <m>(\lambda = 1, 2, 3)</m> und die <m>W</m>-Kurve geht also durch den Pol <m>(d_\lambda)</m>.
+        </p>
+
+        <p>
+            Zwei <m>D</m>-Kurven haben nach <xref ref="berliner-1918-eq-40"/> <em>nur</em> dann denselben Pol und also auch dieselbe Achse (wo sie dann sicher nicht dieselbe Krümmung haben können), wenn für irgend zwei und mithin nach <xref ref="berliner-1918-eq-35"/> für je zwei Punkte <m>(x_\lambda)</m> und <m>(x_\lambda')</m>, von denen der eine auf der einen und der andere auf der anderen <m>D</m>-Kurve dieselbe Abszisse <m>\tau</m> haben,
+            <md>
+                <mrow xml:id="berliner-1918-eq-46" number="yes">\varrho\, x_\lambda = x_\lambda' \left|(\tau - z_\lambda)(z_{\lambda+1} - z_{\lambda+2})\right|^m \cdot e^{im(\alpha_\lambda + \kappa_\lambda)} \qquad (\lambda = 1, 2, 3)</mrow>
+            </md>
+            ist, wo <m>m</m> irgendeine Zahl bedeutet und <m>\alpha_\lambda</m>, <m>\kappa_\lambda</m> die zwischen <m>-\pi</m> und <m>\pi</m> liegenden Amplituden von <m>\tau - z_\lambda</m>, <m>z_{\lambda+1} - z_{\lambda+2}</m> sind.
+        </p>
+
+        <p>
+            In einer Schar <em>kompolarer</em> <m>D</m>-Kurven (d. h. solcher, die denselben Pol und dieselbe Achse haben) liegen alle Punkte, von denen jeder auf einer durch ihn gehenden <m>D</m>-Kurve der Schar eine Zahl <m>\tau</m> zur Abszisse hat, auf der durch den gemeinsamen Pol der kompolaren <m>D</m>-Kurven gehenden <m>W</m>-Kurve, deren Punkte auf ihr die konstante, durch <xref ref="berliner-1918-eq-44"/> gegebene Abszisse <m>\overline{\tau}</m> besitzen. Für jeden Punkt <m>P</m> dieser <m>W</m>-Kurve ist nach <xref ref="berliner-1918-eq-45"/> das Produkt <m>\overline{\sigma}(k + 1)</m> konstant, wobei <m>\overline{\sigma}</m> die Bogenlänge der <m>W</m>-Kurve zwischen dem Pol und <m>P</m> und <m>k</m> die Krümmung derjenigen <m>D</m>-Kurve der Schar bedeuten, auf der <m>P</m> <m>\tau</m> zur Abszisse hat. Das dazu Dualistische gilt von der Achse der kompolaren <m>D</m>-Kurven.
+        </p>
+
+        <!-- page 32 (PDF 36) -->
+        <!-- The page sets the two dual statements that follow in two columns (left: the family through a point P; right: the family touching a line g), with the lines "die dieselbe Krümmung ... sämtlich" and "einer D-Kurve der Schar ... an" running across both; here the columns are side-by-side paragraphs. -->
+        <p>
+            Endlich ergibt sich aus <xref ref="berliner-1918-eq-42"/> und <xref ref="berliner-1918-eq-43"/>: In einer Schar von <m>D</m>-Kurven, die dieselbe Krümmung <m>k</m> <m>(k \neq -1)</m> haben und sämtlich
+        </p>
+        <sidebyside widths="48% 48%" margins="0%">
+            <p>
+                durch einen außerhalb der Seiten von <m>A_1 A_2 A_3</m> gelegenen Punkt <m>P</m> gehen, bilden die Pole eine neue <m>D</m>-Kurve <m>D_1</m>, deren Pol <m>P</m> und deren Krümmung <m>-(k+2)</m> ist, und die Achsen umhüllen eine zweite <m>D</m>-Kurve <m>D_2</m>, deren Pol ebenfalls <m>P</m>, deren Krümmung aber <m>\frac{1}{k}</m> ist. Der Abszisse <m>\tau</m> von <m>P</m> auf
+            </p>
+            <p>
+                eine keine Ecke von <m>A_1 A_2 A_3</m> enthaltende Gerade <m>g</m> berühren; umhüllen die Achsen eine neue <m>D</m>-Kurve <m>\overline{D}_1</m>, deren Achse <m>g</m> und deren Krümmung <m>\frac{-k}{2k+1}</m> ist, und die Pole bilden eine zweite <m>D</m>-Kurve <m>\overline{D}_2</m>, deren Achse ebenfalls <m>g</m>, deren Krümmung aber <m>\frac{1}{k}</m> ist. Der Abszisse <m>\tau</m> von <m>g</m> an
+            </p>
+        </sidebyside>
+        <p>
+            einer <m>D</m>-Kurve der Schar sind die Abszissen des Pols und der Achse derselben <m>D</m>-Kurve an
+        </p>
+        <sidebyside widths="48% 48%" margins="0%">
+            <p>
+                <m>D_1</m> bzw. <m>D_2</m> gleich.
+            </p>
+            <p>
+                <m>\overline{D}_2</m> bzw. <m>\overline{D}_1</m> gleich.
+            </p>
+        </sidebyside>
+        <p>
+            Sind <m>P</m> (links) und <m>g</m> (rechts) Pol und Polare in bezug auf <m>A_1 A_2 A_3</m>, so sind <m>D_2</m> und <m>\overline{D}_2</m> identisch; und zwar ist dann der Pol einer <m>D</m>-Kurve der Schar rechts, an der <m>g</m> die Abszisse <m>\tau</m> hat, der Berührungspunkt derjenigen Tangente an <m>D_2 \equiv \overline{D}_2</m>, die die Achse derjenigen <m>D</m>-Kurve der Schar links ist, auf der <m>P</m> die nämliche Abszisse <m>\tau</m> hat.
+        </p>
+    </section>
+
+    <!-- Original: § 7. -->
+    <section xml:id="berliner-1918-sec-7">
+        <title>Krümmungs-<m>D</m>-Kurven, -Pole und -Achsen. Pol- und Achsenevolute</title>
+
+        <p>
+            Ist eine Kurve <m>C</m> gegeben, deren natürliche Gleichungen und Parameterdarstellung
+            <md>
+                <mrow xml:id="berliner-1918-eq-47" number="yes">\tau = \varphi(t), \quad \frac{ds}{dt} = \psi(t), \quad \frac{d\omega}{dt} = \chi(t) \quad\text{und}\quad \varrho\, x_\lambda = c_\lambda \cdot e^{\int\limits_{t_0}^{t} \frac{\psi(t)\, dt}{\varphi(t) - z_\lambda}} \qquad (\lambda = 1, 2, 3)</mrow>
+            </md>
+            sind, und ist <m>P(x_\lambda)</m> der dem Parameterwert <m>t</m> entsprechende Punkt von <m>C</m>, so nennen wir die <m>C</m> in <m>P</m> berührende <m>D</m>-Kurve, deren konstante Krümmung gleich der Krümmung <m>\frac{d\omega}{ds}</m> von <m>C</m> in <m>P</m>, also gleich <m>\chi(t) : \psi(t) = \frac{\varphi'(t)}{\psi(t)} - 1</m> ist, <em>die Krümmungs-<m>D</m>-Kurve von <m>P</m></em> und den Pol und die Achse dieser <m>D</m>-Kurve <em>den Krümmungspol und die <mdash/> Achse von <m>P</m></em>. Die Punkt- und Linienkoordinaten des Krümmungspols und der <mdash/> Achse von <m>P(x_\lambda)</m> sind nach <xref ref="berliner-1918-eq-40"/>, <xref ref="berliner-1918-eq-41"/> und <xref ref="berliner-1918-eq-47"/>:
+            <!-- The page joins (48) and (49) with a right brace to the shared "(lambda = 1, 2, 3)"; here it stands at the end of (49). The left side of (49) is printed "nu y_lambda", with the same letter y as (48); kept as printed. -->
+            <md>
+                <mrow xml:id="berliner-1918-eq-48" number="yes">\mu y_\lambda \amp = c_\lambda \left|[\varphi(t) - z_\lambda](z_{\lambda+1} - z_{\lambda+2})\right|^{-\frac{\psi(t)}{\varphi'(t)}} \cdot e^{\int\limits_{t_0}^{t} \frac{\psi(t)\, dt}{\varphi(t) - z_\lambda} - i \frac{\psi(t)}{\varphi'(t)} (\alpha_\lambda + \kappa_\lambda)},</mrow>
+                <mrow xml:id="berliner-1918-eq-49" number="yes">\nu y_\lambda \amp = c_\lambda^{-1} \left|[\varphi(t) - z_\lambda](z_{\lambda+1} - z_{\lambda+2})\right|^{\frac{\psi(t)}{\varphi'(t)}} \cdot e^{-\int\limits_{t_0}^{t} \frac{\psi(t)\, dt}{\varphi(t) - z_\lambda} + i \frac{\psi(t)}{\varphi'(t)} (\alpha_\lambda + \kappa_\lambda)} \qquad (\lambda = 1, 2, 3),</mrow>
+            </md>
+            <!-- page 33 (PDF 37) -->
+            wobei die Amplituden <m>\alpha_\lambda</m> und <m>\kappa_\lambda</m> von <m>\varphi(t) - z_\lambda</m> und <m>z_{\lambda+1} - z_{\lambda+2}</m> zwischen <m>-\pi</m> (exkl.) und <m>\pi</m> (inkl.) zu nehmen sind. Die Krümmungs-<m>D</m>-Kurve von <m>P</m> ist die Oskulations-<m>D</m>-Kurve von <m>C</m> in <m>P</m>; sie berührt <m>C</m> im allgemeinen nur in der zweiten Ordnung.
+        </p>
+
+        <p>
+            Den Ort der Krümmungspole und die Enveloppe der Krümmungsachsen aller Punkte von <m>C</m> nennen wir <em>die Pol- und Achsenevolute von <m>C</m></em>. Die Achsenevolute ist die Polarkurve der Polevolute in bezug auf <m>A_1 A_2 A_3</m>. Die Parameterdarstellungen der Pol- und Achsenevolute sind in Punkt- bzw. Linienkoordinaten durch <xref ref="berliner-1918-eq-48"/> und <xref ref="berliner-1918-eq-49"/> gegeben. Haben nun <m>T</m>, <m>S</m> und <m>\Omega</m> für die Pol- und <m>\overline{T}</m>, <m>\overline{S}</m> und <m>\overline{\Omega}</m> für die Achsenevolute dieselbe Bedeutung wie <m>\tau</m>, <m>s</m> und <m>\omega</m> für <m>C</m>, so lauten die natürlichen Gleichungen der Pol- und Achsenevolute, wie nach <xref ref="berliner-1918-eq-48"/>, <xref ref="berliner-1918-eq-49"/>, <xref ref="berliner-1918-eq-9"/>, <xref ref="berliner-1918-eq-13"/>, <xref ref="berliner-1918-eq-20"/> und den zu diesen dualen Formeln einzusehen ist:
+            <md>
+                <mrow xml:id="berliner-1918-eq-50" number="yes">T = \frac{\sum\limits_{\lambda=1}^{3} z_\lambda (z_{\lambda+1} - z_{\lambda+2}) \bigl[\ln[\varphi(t) - z_\lambda] + \ln(z_{\lambda+1} - z_{\lambda+2})\bigr]}{\sum\limits_{\lambda=1}^{3} (z_{\lambda+1} - z_{\lambda+2}) \bigl[\ln[\varphi(t) - z_\lambda] + \ln(z_{\lambda+1} - z_{\lambda+2})\bigr]} = \Phi(t),</mrow>
+            </md>
+            <!-- The exponent of [phi'(t)] in the second line of (51) is blurred, 2 and 3 alike in this type; read 2. -->
+            <md>
+                <mrow xml:id="berliner-1918-eq-51" number="yes">\frac{dS}{dt} \amp = \frac{\prod\limits_{n=1}^{3} (z_{n+1} - z_{n+2}) \cdot \prod\limits_{\lambda=1}^{3} \bigl[\ln[\varphi(t) - z_{\lambda+1}] + \ln(z_{\lambda+2} - z_\lambda) - \ln[\varphi(t) - z_{\lambda+2}] - \ln(z_\lambda - z_{\lambda+1})\bigr]}{\left\{\sum\limits_{\lambda=1}^{3} (z_{\lambda+1} - z_{\lambda+2}) \bigl[\ln[\varphi(t) - z_\lambda] + \ln(z_{\lambda+1} - z_{\lambda+2})\bigr]\right\}^2}</mrow>
+                <mrow>\amp \qquad \cdot \frac{\psi(t) \varphi''(t) - \psi'(t) \varphi'(t)}{[\varphi'(t)]^2} = \Psi(t),</mrow>
+            </md>
+            <md>
+                <mrow xml:id="berliner-1918-eq-52" number="yes">\frac{d\Omega}{dt} = \Phi'(t) - \Psi(t) = \mathrm{X}(t);</mrow>
+            </md>
+            <md>
+                <mrow xml:id="berliner-1918-eq-53" number="yes">\overline{T} = T = \Phi(t), \quad \frac{d\overline{S}}{dt} = \Phi'(t) + \Psi(t) = \overline{\Psi}(t), \quad \frac{d\overline{\Omega}}{dt} = -\Psi(t) = \overline{\mathrm{X}}(t),</mrow>
+            </md>
+            wobei überall der Hauptwert des natürlichen Logarithmus gemeint ist.
+        </p>
+
+        <p>
+            Die Polevolute von <m>C</m> ist nach <xref ref="berliner-1918-eq-44"/> und <xref ref="berliner-1918-eq-50"/> die Enveloppe aller derjenigen <m>W</m>-Kurven, von denen jede durch je einen Punkt <m>P(t)</m> von <m>C</m> geht und <m>T</m> zu der konstanten Abszisse ihrer Punkte hat. In einem Krümmungspol schneiden sich also zwei unendlich benachbarte dieser <m>W</m>-Kurven. Die Länge <m>\sigma</m> des von einem Punkt <m>P(t)</m> von <m>C</m> und seinem Krümmungspol begrenzten Bogens einer solchen <m>D</m>-Kurve ist nach <xref ref="berliner-1918-eq-45"/> gegeben durch
+            <!-- page 34 (PDF 38) -->
+            <md>
+                <mrow xml:id="berliner-1918-eq-54" number="yes">\sigma \amp = -\frac{\prod\limits_{n=1}^{3} (z_{n+1} - z_{n+2}) \cdot \prod\limits_{\lambda=1}^{3} \bigl[\ln[\varphi(t) - z_{\lambda+1}] + \ln(z_{\lambda+2} - z_\lambda) - \ln[\varphi(t) - z_{\lambda+2}] - \ln(z_\lambda - z_{\lambda+1})\bigr]}{\left\{\sum\limits_{\lambda=1}^{3} (z_{\lambda+1} - z_{\lambda+2}) \bigl[\ln[\varphi(t) - z_\lambda] + \ln(z_{\lambda+1} - z_{\lambda+2})\bigr]\right\}^2}</mrow>
+                <mrow>\amp \qquad \cdot \frac{\psi(t)}{\varphi'(t)} = \Psi(t) : \frac{d}{dt} \ln \frac{\psi(t)}{\varphi'(t)},</mrow>
+            </md>
+            wo überall der Hauptwert des Logarithmus gemeint ist. Das dazu Dualistische gilt von der Achsenevolute.
+        </p>
+
+        <p>
+            Während aber die Kurve <m>C</m> nur <em>eine</em> Pol- und <em>eine</em> Achsenevolute besitzt, gibt es unendlich viele Kurven, die dieselbe Pol- und also auch dieselbe Achsenevolute wie <m>C</m> besitzen. Dieselbe Pol- und Achsenevolute wie <m>C</m> besitzt nämlich jede solche und nur eine solche Kurve <m>\overline{C}</m>, die durch drei Gleichungen von der Form
+            <md>
+                <mrow xml:id="berliner-1918-eq-55" number="yes">\overline{\varrho}\, \overline{x}_\lambda \amp = c_\lambda [\varphi(t) - z_\lambda]^m \cdot (z_{\lambda+1} - z_{\lambda+2})^m \cdot e^{\int\limits_{t_0}^{t} \frac{\psi(t)\, dt}{\varphi(t) - z_\lambda}}</mrow>
+                <mrow>\amp = c_\lambda \left|[\varphi(t) - z_\lambda](z_{\lambda+1} - z_{\lambda+2})\right|^m \cdot e^{\int\limits_{t_0}^{t} \frac{\psi(t)\, dt}{\varphi(t) - z_\lambda} + im(\alpha_\lambda + \kappa_\lambda)} \qquad (\lambda = 1, 2, 3)</mrow>
+            </md>
+            dargestellt werden kann und für die also, wenn <m>\overline{\tau}</m>, <m>\overline{s}</m>, <m>\overline{\omega}</m> für <m>\overline{C}</m> dieselbe Bedeutung haben wie <m>\tau</m>, <m>s</m>, <m>\omega</m> für <m>C</m>:
+            <md>
+                <mrow xml:id="berliner-1918-eq-56" number="yes">\overline{\tau} = \overline{\varphi}(t) \equiv \varphi(t), \quad \frac{d\overline{s}}{dt} = \overline{\psi}(t) \equiv \psi(t) + m\varphi'(t), \quad \frac{d\overline{\omega}}{dt} = \overline{\chi}(t) \equiv \chi(t) - m\varphi'(t)</mrow>
+            </md>
+            ist, wo <m>m</m> irgendeine Zahl bedeutet und in <xref ref="berliner-1918-eq-55"/> die Hauptwerte der <m>m^{\text{ten}}</m> Potenzen gemeint und <m>\alpha_\lambda</m>, <m>\kappa_\lambda</m> also die zwischen <m>-\pi</m> und <m>\pi</m> gelegenen Amplituden von <m>\varphi(t) - z_\lambda</m> und <m>z_{\lambda+1} - z_{\lambda+2}</m> sind; und zwar haben je zwei Punkte <m>(x_\lambda)</m> und <m>(\overline{x}_\lambda)</m> von <m>C</m> und <m>\overline{C}</m>, die einem und demselben Wert <m>t</m> entsprechen, denselben Krümmungspol und dieselbe <mdash/> Achse. Denn aus <xref ref="berliner-1918-eq-55"/>, <xref ref="berliner-1918-eq-56"/>, <xref ref="berliner-1918-eq-47"/> folgt:
+            <!-- In the first line of (57) the exponents are read with bars over psi and phi' (faint on the page, but visible over the first exponent); for the reviewer. -->
+            <md>
+                <mrow xml:id="berliner-1918-eq-57" number="yes">\amp \mu \overline{x}_\lambda [\overline{\varphi}(t) - z_\lambda]^{-\frac{\overline{\psi}(t)}{\overline{\varphi}'(t)}} \cdot (z_{\lambda+1} - z_{\lambda+2})^{-\frac{\overline{\psi}(t)}{\overline{\varphi}'(t)}}</mrow>
+                <mrow>\amp \quad = x_\lambda [\varphi(t) - z_\lambda]^{-\frac{\psi(t)}{\varphi'(t)}} \cdot (z_{\lambda+1} - z_{\lambda+2})^{-\frac{\psi(t)}{\varphi'(t)}} \qquad (\lambda = 1, 2, 3)</mrow>
+            </md>
+            wo die Hauptwerte der Potenzen gemeint sind; mithin müssen nach <xref ref="berliner-1918-eq-46"/> je zwei einem und demselben Parameterwert <m>t</m> entsprechende Punkte <m>(x_\lambda)</m> und <m>(\overline{x}_\lambda)</m> von <m>C</m> und <m>\overline{C}</m> denselben Krümmungspol haben, da <m>\overline{\varphi}(t) \equiv \varphi(t)</m> ist. Umgekehrt kann <m>\overline{C}</m>, wenn <m>\overline{C}</m> dieselbe Polevolute hat wie <m>C</m>, mittels desselben Parameters <m>t</m>, wie <m>C</m>, dargestellt werden, indem man jedem Parameterwert <m>t</m> zwei solche Punkte von <m>C</m> und <m>\overline{C}</m> entsprechen läßt, die denselben Krümmungspol haben; und es muß also dann nach <xref ref="berliner-1918-eq-48"/>, wenn <m>x_\lambda</m>
+            <!-- page 35 (PDF 39) -->
+            und <m>\overline{x}_\lambda</m> die Koordinaten zweier solcher Punkte von <m>C</m> und <m>\overline{C}</m> und <m>\overline{\tau} = \overline{\varphi}(t)</m>, <m>\frac{d\overline{s}}{dt} = \overline{\psi}(t)</m> die natürlichen Gleichungen von <m>\overline{C}</m> sind, <xref ref="berliner-1918-eq-57"/> bestehen. Aus <xref ref="berliner-1918-eq-57"/> folgt aber, wenn von ihren beiden Seiten die logarithmische Ableitung genommen wird:
+            <md>
+                <mrow xml:id="berliner-1918-eq-58" number="yes">\amp \bigl[\ln[\varphi(t) - z_\lambda] + \ln(z_{\lambda+1} - z_{\lambda+2})\bigr] \frac{d}{dt} \left[\frac{\overline{\psi}(t)}{\overline{\varphi}'(t)}\right]</mrow>
+                <mrow>\amp \quad = \bigl[\ln[\varphi(t) - z_\lambda] + \ln(z_{\lambda+1} - z_{\lambda+2})\bigr] \frac{d}{dt} \left[\frac{\psi(t)}{\varphi'(t)}\right], \qquad (\lambda = 1, 2, 3),</mrow>
+            </md>
+            wo die Hauptwerte der Logarithmen gemeint sind, da nach <xref ref="berliner-1918-eq-27"/>
+            <!-- In the second fraction the denominator is printed phi(t) - z_lambda with no bar over phi (same as in the first fraction); kept as printed, harmless since phi-bar(t) is identically phi(t) by (56). -->
+            <md>
+                <mrow>\frac{dx_\lambda}{dt} : x_\lambda = \frac{\psi(t)}{\varphi(t) - z_\lambda} \quad\text{und}\quad \frac{d\overline{x}_\lambda}{dt} : \overline{x}_\lambda = \frac{\overline{\psi}(t)}{\varphi(t) - z_\lambda} \qquad \text{ist, also:}</mrow>
+            </md>
+            <md>
+                <mrow>\ln[\overline{\varphi}(t) - z_\lambda] = \varrho(t) \ln[\varphi(t) - z_\lambda] + [\varrho(t) - 1] \ln(z_{\lambda+1} - z_{\lambda+2}), \qquad \text{wo}</mrow>
+            </md>
+            <md>
+                <mrow xml:id="berliner-1918-eq-59" number="yes">\varrho(t) = \frac{d}{dt} \left[\frac{\psi(t)}{\varphi'(t)}\right] : \frac{d}{dt} \left[\frac{\overline{\psi}(t)}{\overline{\varphi}'(t)}\right]</mrow>
+            </md>
+            ist, und mithin
+            <md>
+                <mrow>\overline{\varphi}(t) - z_\lambda = [\varphi(t) - z_\lambda]^{\varrho(t)} \cdot (z_{\lambda+1} - z_{\lambda+2})^{\varrho(t) - 1} \qquad (\lambda = 1, 2, 3), \qquad \text{oder}</mrow>
+            </md>
+            <md>
+                <mrow xml:id="berliner-1918-eq-60" number="yes">\overline{\varphi}(t) \amp = [\varphi(t) - z_1]^{\varrho(t)} \cdot (z_2 - z_3)^{\varrho(t) - 1} + z_1 = [\varphi(t) - z_2]^{\varrho(t)} \cdot (z_3 - z_1)^{\varrho(t) - 1} + z_2</mrow>
+                <mrow>\amp = [\varphi(t) - z_3]^{\varrho(t)} \cdot (z_1 - z_2)^{\varrho(t) - 1} + z_3,</mrow>
+            </md>
+            <!-- "phi(t) = phi(t)" (no bar on either side) and "psi-bar(t) = psi(t) + m" (ending in m, at the line end): so printed; kept. -->
+            wo überall die Hauptwerte der Potenzen gemeint sind. Die drei Gleichungen <xref ref="berliner-1918-eq-60"/> bestehen aber <em>nur</em> dann gleichzeitig für <em>jeden</em> Wert von <m>t</m>, wenn <m>\varrho(t) \equiv 1</m> und <m>\varphi(t) \equiv \varphi(t)</m> ist, wo also nach <xref ref="berliner-1918-eq-59"/> <m>\overline{\psi}(t) \equiv \psi(t) + m</m> sein muß, also <em>nur</em> dann, wenn <xref ref="berliner-1918-eq-56"/> erfüllt ist. Aus <xref ref="berliner-1918-eq-56"/>, <xref ref="berliner-1918-eq-57"/> und <xref ref="berliner-1918-eq-47"/> folgt aber <xref ref="berliner-1918-eq-55"/>, <m>\overline{C}</m> wird also durch <xref ref="berliner-1918-eq-55"/> dargestellt.
+        </p>
+
+        <p>
+            In einer Schar von Kurven, die dieselben Pol- und Achsenevolute haben, liegen nun nach <xref ref="berliner-1918-sec-6"/> die sämtlichen Punkte <m>(t)</m>, die denselben Krümmungspol und also nach <xref ref="berliner-1918-eq-56"/> dieselbe Abszisse <m>\tau</m> auf den durch sie gehenden Kurven der Schar besitzen, auf der die Polevolute in ihrem Krümmungspol berührenden <m>W</m>-Kurve, für die also die konstante Abszisse ihrer Punkte gleich der durch <xref ref="berliner-1918-eq-53"/> gegebenen Abszisse <m>T</m> desselben Krümmungspols auf der Polevolute ist; und zwar ist nach <xref ref="berliner-1918-eq-54"/> für jeden Punkt dieser <m>W</m>-Kurve das Produkt <m>\sigma \frac{\varphi'(t)}{\psi(t)}</m> oder, da nach <xref ref="berliner-1918-eq-56"/> die Funktion <m>\varphi(t)</m> für alle Kurven der Schar dieselbe ist, der Quotient <m>\frac{\sigma}{\psi(t)}</m> konstant, wo <m>\sigma</m> die Länge des von dem Punkt und dem Krümmungspol begrenzten Bogens der <m>W</m>-Kurve und <m>\psi(t) = \frac{ds}{dt}</m> die natürliche Gleichung der durch den Punkt gehenden Kurve der Schar bedeuten. Das dazu Dualistische gilt von der Achsenevolute und den Tangenten der Kurven derselben Schar.
+        </p>
+
+        <!-- page 36 (PDF 40) -->
+        <p>
+            Die so definierten Pol- und Achsenevolute einer Kurve sind stets imaginär, wenn die Kurve reell ist, da nach <xref ref="berliner-1918-eq-40"/> der Pol und die Achse einer reellen <m>D</m>-Kurve <em>nur</em> dann reell ist, wenn <m>\frac{1}{k+1}</m> eine ganze Zahl ist. Um aber zu reellen Evoluten reeller Kurven zu gelangen, wenn wir uns nur auf die Betrachtung von reellen Kurven beschränken, wo dann die beiden in <xref ref="berliner-1918-sec-5"/> erwähnten Bedingungen erfüllt sein müssen, wollen wir, wenn eine reelle <m>D</m>-Kurve, deren Krümmung <m>k \neq -1</m> ist, durch <xref ref="berliner-1918-eq-35"/> dargestellt ist, wo der Parameter <m>\tau</m> keine imaginäre Werte anzunehmen hat und die <m>c_\lambda</m> die Koordinaten eines reellen Punktes sind, diejenigen <em>reellen</em> Punkte und Gerade, deren Punkt- bzw. Linienkoordinaten, wenn alle <m>z_\lambda</m> reell sind:
+            <!-- The page joins (61) and (62) with a right brace to the shared "(lambda = 1, 2, 3)"; here it stands at the end of (62). The exponent of e in (62) is printed i(alpha_{0,lambda} + kappa_lambda), without a division by k + 1; kept as printed. -->
+            <md>
+                <mrow xml:id="berliner-1918-eq-61" number="yes">\overline{\mu}\, d_\lambda' \amp = c_\lambda \left|(\tau_0 - z_\lambda)(z_{\lambda+1} - z_{\lambda+2})\right|^{-\frac{1}{k+1}}</mrow>
+                <mrow xml:id="berliner-1918-eq-62" number="yes">\overline{\nu}\, \delta_\lambda' \amp = c_\lambda^{-1} \left|(\tau_0 - z_\lambda)(z_{\lambda+1} - z_{\lambda+2})\right|^{\frac{1}{k+1}} \cdot e^{i(\alpha_{0,\lambda} + \kappa_\lambda)} \qquad (\lambda = 1, 2, 3)</mrow>
+            </md>
+            oder, wenn <m>z_\nu</m> reell, <m>z_{\nu+1}</m> und <m>z_{\nu+2}</m> konjugiert imaginär sind:
+            <md>
+                <mrow xml:id="berliner-1918-eq-63" number="yes">\left\{\begin{aligned} \overline{\mu}\, d_\nu' \amp = c_\nu \left|(\tau_0 - z_\nu)(z_{\nu+1} - z_{\nu+2})\right|^{-\frac{1}{k+1}}, \\ \overline{\mu}\, d_{\nu+1}' \amp = c_{\nu+1} \left|(\tau_0 - z_{\nu+1})(z_{\nu+2} - z_\nu)\right|^{-\frac{1}{k+1}} \cdot e^{-i \frac{\alpha_{0,\nu+1}}{k+1}}, \\ \overline{\mu}\, d_{\nu+2}' \amp = c_{\nu+2} \left|(\tau_0 - z_{\nu+2})(z_\nu - z_{\nu+1})\right|^{-\frac{1}{k+1}} \cdot e^{-i \frac{\alpha_{0,\nu+2}}{k+1}}, \end{aligned}\right.</mrow>
+            </md>
+            <md>
+                <mrow xml:id="berliner-1918-eq-64" number="yes">\left\{\begin{aligned} \overline{\nu}\, \delta_\nu' \amp = c_\nu^{-1} \left|(\tau_0 - z_\nu)(z_{\nu+1} - z_{\nu+2})\right|^{\frac{1}{k+1}} \cdot e^{i(\alpha_{0,\nu} + \kappa_\nu)} \\ \overline{\nu}\, \delta_{\nu+1}' \amp = c_{\nu+1}^{-1} \left|(\tau_0 - z_{\nu+1})(z_{\nu+2} - z_\nu)\right|^{\frac{1}{k+1}} \cdot e^{i\left(\frac{\alpha_{0,\nu+1}}{k+1} + \kappa_{\nu+1}\right)} \\ \overline{\nu}\, \delta_{\nu+2}' \amp = c_{\nu+2}^{-1} \left|(\tau_0 - z_{\nu+2})(z_\nu - z_{\nu+1})\right|^{\frac{1}{k+1}} \cdot e^{i\left(\frac{\alpha_{0,\nu+2}}{k+1} + \kappa_{\nu+2}\right)} \end{aligned}\right.</mrow>
+            </md>
+            sind, wo alle Amplituden zwischen <m>-\pi</m> (exkl.) und <m>\pi</m> (inkl.) zu nehmen sind, <em>den Nebenpol und die -Achse desjenigen reellen Teiles der <m>D</m>-Kurve</em> nennen, der mit dem Nebenpol in einem und demselben Dreiecksgebiet von <m>A_1 A_2 A_3</m> liegt. Hierbei ist unter einem Dreiecksgebiet, wenn alle <m>z_\lambda</m> und also (<xref ref="berliner-1918-sec-1"/>) auch alle Seiten von <m>A_1 A_2 A_3</m> reell sind, eines der vier durch diese Seiten voneinander begrenzten Gebiete der Ebene, oder, wenn nur eine der <m>z_\lambda</m> und also nur eine dieser Seiten reell ist, die ganze Ebene zu verstehen. Ebenso aber wie der Punkt <m>(c_\lambda)</m> mit der Abszisse <m>\tau_0</m> führt nach <xref ref="berliner-1918-eq-35"/> jeder andere reelle mit <m>(c_\lambda)</m> in demselben Dreiecksgebiet von <m>A_1 A_2 A_3</m> gelegene Punkt <m>(x_\lambda)</m> der <m>D</m>-Kurve mit der Abszisse <m>\tau</m>, aber kein in einem anderen Dreiecksgebiet von <m>A_1 A_2 A_3</m> gelegener Punkt zu den<!-- page 37 (PDF 41) -->selben Nebenpol und -Achse. Eine reelle <m>D</m>-Kurve besitzt also im allgemeinen nur einen Nebenpol und eine -Achse, nur wenn alle Ecken von <m>A_1 A_2 A_3</m> reell sind und <m>\frac{1}{k+1}</m> eine ganze Zahl ist, wo <m>k</m> die Krümmung der <m>D</m>-Kurve bedeutet, wo dann die reelle <m>D</m>-Kurve in drei Dreiecksgebieten von <m>A_1 A_2 A_3</m> verläuft, besitzt die reelle <m>D</m>-Kurve drei Nebenpole und drei -Achsen und alsdann sind auch ihr Pol und ihre Achse reell. Für den <em>reellen</em> Teil der <m>D</m>-Kurve, der mit dem Nebenpol <m>(d_\lambda')</m> in einem und demselben Dreiecksgebiet von <m>A_1 A_2 A_3</m> liegt, gehen <xref ref="berliner-1918-eq-42"/> und <xref ref="berliner-1918-eq-43"/> über in
+            <!-- The page joins (65) and (66) with a right brace to the shared "(lambda = 1, 2, 3)"; here it stands at the end of (66). -->
+            <md>
+                <mrow xml:id="berliner-1918-eq-65" number="yes">\varrho\, x_\lambda \amp = d_\lambda' \left|(\tau - z_\lambda)(z_{\lambda+1} - z_{\lambda+2})\right|^{\frac{1}{k+1}},</mrow>
+                <mrow xml:id="berliner-1918-eq-66" number="yes">\overline{\varrho}\, \xi_\lambda \amp = \delta_\lambda' \left|(\tau - z_\lambda)(z_{\lambda+1} - z_{\lambda+2})\right|^{\frac{k}{k+1}}, \qquad (\lambda = 1, 2, 3),</mrow>
+            </md>
+            bzw., wenn <m>z_\nu</m> reell, <m>z_{\nu+1}</m> und <m>z_{\nu+2}</m> konjugiert imaginär sind, in
+            <!-- In the second line of (67) the first subscript of z_{nu+2} is broken on the page; read nu. -->
+            <md>
+                <mrow xml:id="berliner-1918-eq-67" number="yes">\left\{\begin{aligned} \varrho\, x_\nu \amp = d_\nu' \left|(\tau - z_\nu)(z_{\nu+1} - z_{\nu+2})\right|^{\frac{1}{k+1}}; \\ \varrho\, x_{\nu+1} \amp = d_{\nu+1}' \left|(\tau - z_{\nu+1})(z_{\nu+2} - z_\nu)\right|^{\frac{1}{k+1}} \cdot e^{i \frac{\alpha_{\nu+1}}{k+1}}, \\ \varrho\, x_{\nu+2} \amp = d_{\nu+2}' \left|(\tau - z_{\nu+2})(z_\nu - z_{\nu+1})\right|^{\frac{1}{k+1}} \cdot e^{i \frac{\alpha_{\nu+2}}{k+1}}, \end{aligned}\right.</mrow>
+            </md>
+            <md>
+                <mrow xml:id="berliner-1918-eq-68" number="yes">\left\{\begin{aligned} \overline{\varrho}\, \xi_\nu \amp = \delta_\nu' \left|(\tau - z_\nu)(z_{\nu+1} - z_{\nu+2})\right|^{\frac{k}{k+1}}, \\ \overline{\varrho}\, \xi_{\nu+1} \amp = \delta_{\nu+1}' \left|(\tau - z_{\nu+1})(z_{\nu+2} - z_\nu)\right|^{\frac{k}{k+1}} \cdot e^{ik \frac{\alpha_{\nu+1}}{k+1}}, \\ \overline{\varrho}\, \xi_{\nu+2} \amp = \delta_{\nu+2}' \left|(\tau - z_{\nu+2})(z_\nu - z_{\nu+1})\right|^{\frac{k}{k+1}} \cdot e^{ik \frac{\alpha_{\nu+2}}{k+1}}. \end{aligned}\right.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Ist nun <m>P</m> ein Punkt einer <em>reellen</em> Kurve, so nennen wir den Nebenpol und die -Achse des mit <m>P</m> in demselben Dreiecksgebiet von <m>A_1 A_2 A_3</m> gelegenen reellen Teiles der Krümmungs-<m>D</m>-Kurve von <m>P</m> <em>den Krümmungsnebenpol und -Achse von <m>P</m></em>, und diese sind reell. Den Ort der reellen Krümmungsnebenpole und die Enveloppe der reellen Krümmungsnebenachsen aller Punkte einer <em>reellen</em> Kurve <m>C</m> nennen wir nun <em>die Nebenpol- und Nebenachsenevolute von <m>C</m></em>. Alle Formeln und Sätze, die für die Pole und Achsen von <m>D</m>-Kurven und für die Pol- und Achsenevoluten aufgestellt sind, gelten auch für die Nebenpole, -Achsen, Nebenpol- und Nebenachsenevoluten, nur müssen für diese überall die Amplituden <m>\alpha_\lambda</m>, <m>\alpha_{0,\lambda}</m>, <m>\kappa_\lambda</m> <m>(\lambda = 1, 2, 3)</m> bzw., wenn nur <m>z_\nu</m> reell ist, <m>\alpha_\nu</m>, <m>\alpha_{0,\nu}</m>, <m>\kappa_\nu</m> (nicht aber <m>\alpha_{\nu+1}</m>, <m>\alpha_{0,\nu+1}</m>, <m>\kappa_{\nu+1}</m>, <m>\alpha_{\nu+2}</m>, <m>\alpha_{0,\nu+2}</m>, <m>\kappa_{\nu+2}</m>) durch Null ersetzt werden.
+        </p>
+
+        <p>
+            Ist <m>A_1 A_2 A_3</m> ganz reell, so sind nach <xref ref="berliner-1918-eq-65"/>, <xref ref="berliner-1918-eq-66"/> Nebenpol und -Achse einer reellen <m>D</m>-Kurve und also auch Nebenpol- und Nebenachsenevolute einer reellen Kurve von den Grundzahlen <m>z_\lambda</m> ganz unabhängig, da nach <xref ref="berliner-1918-eq-6"/> <m>(\tau - z_\lambda)(z_{\lambda+1} - z_{\lambda+2}) = \varrho\, \xi_\lambda x_\lambda</m> ist.
+        </p>
+    </section>
+
+    <!-- page 38 (PDF 42) -->
+    <!-- Original: § 8. -->
+    <section xml:id="berliner-1918-sec-8">
+        <title>Die projektive natürliche Ordinatenwinkelgeometrie</title>
+
+        <p>
+            Diese Geometrie läßt sich leicht aus der natürlichen Abszissengeometrie ableiten, und wir werden daher nur die Änderungen hervorheben, die die Formeln der Abszissengeometrie in der natürlichen Ordinatenwinkelgeometrie erleiden.
+        </p>
+
+        <p>
+            Werden das Dreieck <m>A_1 A_2 A_3</m> und drei (mod. <m>\pi</m>) voneinander verschiedene komplexe Winkel <m>\omega_1</m>, <m>\omega_2</m>, <m>\omega_3</m> zugrundegelegt, wodurch den Grundgebilden der Ebene Ordinatenwinkelsysteme zugeordnet werden, so ist nach <xref ref="berliner-1918-sec-3"/> klar, was wir unter dem Ordinatenwinkel <m>\tau</m> eines Punktes oder einer Tangente an einer Kurve, unter dem Bogenelement <m>ds</m>, dem Kontingenzwinkel <m>d\omega</m> und der Krümmung <m>\kappa</m> zu verstehen haben. Für den Ordinatenwinkel <m>\tau</m> gelten nun alle Behauptungen und Formeln, die für die Abszisse <m>\tau</m> aufgestellt wurden, nur muß darin überall <m>\tau</m> durch <m>\operatorname{tg} \tau</m> und <m>z_\lambda</m> durch <m>\operatorname{tg} \omega_\lambda</m> <m>(\lambda = 1, 2, 3)</m> ersetzt werden. Anstelle von <xref ref="berliner-1918-eq-13"/> und <xref ref="berliner-1918-eq-14"/> aber erhält man jetzt nach <xref ref="berliner-1918-eq-8"/>:
+            <md>
+                <mrow xml:id="berliner-1918-eq-13p">ds = \operatorname{tg} ds = \frac{\prod\limits_{n=1}^{3} (z_{n+1} - z_{n+2}) \cdot \prod\limits_{\lambda=1}^{3} \left(\frac{dx_{\lambda+1}}{x_{\lambda+1}} - \frac{dx_{\lambda+2}}{x_{\lambda+2}}\right)}{\left[\sum\limits_{\lambda=1}^{3} z_\lambda (z_{\lambda+1} - z_{\lambda+2}) \frac{dx_\lambda}{x_\lambda}\right]^2 + \left[\sum\limits_{\lambda=1}^{3} (z_{\lambda+1} - z_{\lambda+2}) \frac{dx_\lambda}{x_\lambda}\right]^2} \tag{13'}</mrow>
+            </md>
+            <!-- The lower limit of the second product in the second line of (14') is faint; read lambda = 1, as in the first line. -->
+            <md>
+                <mrow xml:id="berliner-1918-eq-14p">\frac{ds}{dt} \amp = \frac{\operatorname{tg} ds}{dt} = \frac{\prod\limits_{n=1}^{3} (z_{n+1} - z_{n+2}) \cdot \prod\limits_{\lambda=1}^{3} \{[f_{\lambda+1}'(t) : f_{\lambda+1}(t)] - [f_{\lambda+2}'(t) : f_{\lambda+2}(t)]\}}{\left\{\sum\limits_{\lambda=1}^{3} z_\lambda (z_{\lambda+1} - z_{\lambda+2}) [f_\lambda'(t) : f_\lambda(t)]\right\}^2 + \left\{\sum\limits_{\lambda=1}^{3} (z_{\lambda+1} - z_{\lambda+2}) [f_\lambda'(t) : f_\lambda(t)]\right\}^2} \tag{14'}</mrow>
+                <mrow>\amp = \frac{\prod\limits_{n=1}^{3} (z_{n+1} - z_{n+2}) \cdot \prod\limits_{\lambda=1}^{3} \{[f_{\lambda+1}'(t) : f_{\lambda+1}(t)] - [f_{\lambda+2}'(t) : f_{\lambda+2}(t)]\}}{\left\{\sum\limits_{\lambda=1}^{3} (z_{\lambda+1} - z_{\lambda+2}) [f_\lambda'(t) : f_\lambda(t)]\right\}^2 \{1 + [\varphi(t)]^2\}} = \psi(t),</mrow>
+            </md>
+            wo überall <m>z_\lambda = \operatorname{tg} \omega_\lambda</m> ist. <xref ref="berliner-1918-eq-17"/> und <xref ref="berliner-1918-eq-21"/> bleiben auch jetzt bestehen, <xref ref="berliner-1918-eq-18"/> und <xref ref="berliner-1918-eq-19"/> erleiden dieselbe Änderung wie <xref ref="berliner-1918-eq-13"/>, <xref ref="berliner-1918-eq-20"/> und <xref ref="berliner-1918-eq-22"/> gehen über in
+            <md>
+                <mrow xml:id="berliner-1918-eq-20p">\frac{d\omega}{dt} = \frac{\operatorname{tg} d\omega}{dt} = \frac{\varphi'(t)}{1 + [\varphi(t)]^2} - \psi(t) = \chi(t), \tag{20'}</mrow>
+            </md>
+            <md>
+                <mrow xml:id="berliner-1918-eq-22p">\kappa = \chi(t) : \psi(t) = \frac{\varphi'(t) : \psi(t)}{1 + [\varphi(t)]^2} - 1. \tag{22'}</mrow>
+            </md>
+            Alle Behauptungen des <xref ref="berliner-1918-sec-3"/> über <m>\varphi(t)</m>, <m>\psi(t)</m>, <m>\chi(t)</m>, <m>\kappa</m>, <m>\frac{d\tau}{ds}</m> und <m>\frac{d\tau}{d\omega}</m> bleiben auch für die Ordinatenwinkelgeometrie richtig. Die Parameterdarstellung <xref ref="berliner-1918-eq-25"/> geht jetzt über in
+            <!-- page 39 (PDF 43) -->
+            <md>
+                <mrow xml:id="berliner-1918-eq-25p">\mu x_\lambda = c_\lambda \cdot e^{\int\limits_{t_0}^{t} \frac{[\varphi(t)]^2 + 1}{\varphi(t) - z_\lambda} \psi(t)\, dt} = f_\lambda(t) \qquad (\lambda = 1, 2, 3) \tag{25'}</mrow>
+            </md>
+            <!-- "0 over infinity": the page sets a small 0 above the infinity sign (read: 0 or infinity); written \overset{0}{\infty}. -->
+            und überhaupt behalten alle Resultate und Formeln der <xref ref="berliner-1918-sec-4" text="custom">§§ 4</xref> und <xref ref="berliner-1918-sec-5" text="custom">5</xref> ihre Gültigkeit auch für die Ordinatenwinkelgeometrie bei, wenn nur <m>\psi(t)</m> und <m>\chi(t)</m> durch <m>\psi(t)\{1 + [\varphi(t)]^2\}</m> und <m>\chi(t)\{1 + [\varphi(t)]^2\}</m> ersetzt werden. In der Ordinatenwinkelgeometrie ist also an einer kritischen Stelle einer Kurve entweder <m>\tau = \omega_\lambda</m> <m>(\lambda = 1, 2, 3)</m>, oder <m>\tau = \frac{\pi}{2}</m>, oder <m>\tau = \pm i \infty</m>, oder <m>\psi(t) = \overset{0}{\infty}</m> oder endlich <m>\chi(t) = \overset{0}{\infty}</m>.
+        </p>
+
+        <p>
+            Die Kurven konstanter Krümmung sind auch in der Ordinatenwinkelgeometrie nichts anderes als <m>D</m>-Kurven und alle Resultate und Formeln der <xref ref="berliner-1918-sec-6" text="custom">§§ 6</xref> und <xref ref="berliner-1918-sec-7" text="custom">7</xref> gelten mit leicht anzugebenden Modifikationen auch für die Ordinatenwinkelgeometrie.
+        </p>
+    </section>
 </chapter>
