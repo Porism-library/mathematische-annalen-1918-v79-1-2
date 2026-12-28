@@ -9,7 +9,7 @@
         Ein geometrisches Gebilde, z. B. eine Kurve oder Fläche hat eine Gerade <m>u</m> zur Symmetrieachse, wenn seine Punkte, Strahlen und Ebenen durch Spiegelung an <m>u</m> oder durch eine halbe Drehung um <m>u</m> paarweise ineinander übergehen.
         Es ist sich selbst zugeordnet in dem geschart involutorischen Raum, der die Gerade <m>u</m> und die unendlich ferne Gerade <m>v</m> der zu <m>u</m> normalen Ebenen zu Involutionsachsen hat.
         Die räumliche Anschauung des Gebildes wird uns durch jede seiner Symmetrieachsen erleichtert.
-        Beispielsweise hat ein Ellipsoid oder Hyperboloid seine drei Hauptachsen, die Schnittstrahlen seiner Symmentrieebenen<!-- As printed: "Symmentrieebenen"; should be "Symmetrieebenen". -->, zu Symmetrieachsen.
+        Beispielsweise hat ein Ellipsoid oder Hyperboloid seine drei Hauptachsen, die Schnittstrahlen seiner Symmetrieebenen<fn xml:id="reye-1918-corrected-1">The original prints <q>Symmentrieebenen</q>, an apparent typo.</fn>, zu Symmetrieachsen.
     </p>
 
     <p>
@@ -33,7 +33,7 @@
         Sie gehen durch den Nullpunkt der unendlich fernen Ebene; die <m>\infty^2</m> Durchmesser sind also zueinander und zu den Durchmesserebenen parallel.
         Jede Durchmesserebene enthält einen Büschel paralleler Komplexstrahlen und einen unendlich fernen Strahl von <m>\Gamma</m>.
         Als die <q>Hauptachse</q> des Nullraums wird der Durchmesser <m>h</m> bezeichnet, der die Nullpunkte aller zu den Durchmessern normalen Ebenen enthält, also der unendlich fernen Gerade <m>h_1</m> dieser Ebenen zugeordnet ist.
-        Der Komplex <m>\Gamma</m> enthält die <m>\infty^2</m> Strahlen, welche die Hauptachse <m>h</m> rechtwinklig schneiden; jeder zu <m>h</m> normale Strahl von <m>\Gamma</m> ist mit <m>h_1</m> und folglich auch mit <m>h</m> inzident.
+        Der Komplex <m>\Gamma</m> enthält die <m>\infty^3</m><fn xml:id="reye-1918-reading-1">The original prints <m>\infty^3</m>, perhaps a misprint for <m>\infty^2</m>. The lines that meet the principal axis <m>h</m> at right angles depend on two parameters (a point of <m>h</m> and a direction in the plane normal to <m>h</m> there), and the theorem on the same page counts them as <m>\infty^2</m>. <url href="https://github.com/Porism-library/mathematische-annalen-1918-v79-1-2/issues/14" visual="the question on GitHub">See the question on GitHub</url></fn> Strahlen, welche die Hauptachse <m>h</m> rechtwinklig schneiden; jeder zu <m>h</m> normale Strahl von <m>\Gamma</m> ist mit <m>h_1</m> und folglich auch mit <m>h</m> inzident.
     </p>
 
     <p>
@@ -73,16 +73,13 @@
                 </p>
             </li>
         </ol>
-    </p>
-
-    <p>
         Der Nullraum und sein Komplex <m>\Gamma</m> sind also auch invariant für die Drehungen um <m>h</m> und die Verschiebungen in der Richtung von <m>h</m>, was bereits Möbius und Giorgini bemerkt haben.
         Auch die Hauptachse <m>h</m> ist demnach eine Symmetrieachse des Nullraums.
     </p>
 
     <!-- page 200 (PDF 204) -->
     <p>
-        Durch eine halbe Drehung um eine der <m>\infty^2</m> Symmetrieachsen <m>u</m> gehen der Nullraum und <m>\Gamma</m> in sich selbst, ein Punkt <m>\mathsf{A}</m> und seine Nullebene <m>\alpha</m> aber in einen Punkt <m>\mathsf{A}_1</m> und dessen Nullebene <m>\alpha_1</m> über.
+        Durch eine halbe Drehung um eine der <m>\infty^3</m><fn xml:id="reye-1918-reading-2">The original prints <m>\infty^3</m>, perhaps a misprint for <m>\infty^2</m>. The axes meant are the symmetry axes <m>u</m> of the theorem on the preceding page, the lines meeting <m>h</m> at right angles, which the theorem counts as <m>\infty^2</m>. <url href="https://github.com/Porism-library/mathematische-annalen-1918-v79-1-2/issues/14" visual="the question on GitHub">See the question on GitHub</url></fn> Symmetrieachsen <m>u</m> gehen der Nullraum und <m>\Gamma</m> in sich selbst, ein Punkt <m>\mathsf{A}</m> und seine Nullebene <m>\alpha</m> aber in einen Punkt <m>\mathsf{A}_1</m> und dessen Nullebene <m>\alpha_1</m> über.
         Bei der Drehung um <m>u</m> bleiben der Abstand <m>r</m> des Punktes <m>\mathsf{A}</m> von der Hauptachse <m>h</m> und der Neigungswinkel <m>\varrho</m> von <m>\alpha</m> gegen <m>h</m> konstant; der Ort von <m>\mathsf{A}_1</m> ist also ein Rotationszylinder vom Radius <m>r</m>, der <m>h</m> zur Rotationsachse hat.
         Die Nullebenen <m>\alpha_1</m> der Punkte des Zylinders aber bilden mit <m>h</m> den konstanten Winkel <m>\varrho</m>.
         Ohne Schwierigkeit läßt sich hieraus der Satz von Möbius folgern, daß für jeden Punkt <m>\mathsf{A}_1</m> des Nullraums und seine Nullebene <m>\alpha_1</m> das Produkt <m>r \cdot \operatorname{tang} \varrho</m> konstant ist.

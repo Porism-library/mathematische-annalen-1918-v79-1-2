@@ -1,0 +1,64 @@
+entry: reye-1918
+decisions:
+  - pdf_page: 202
+    where: "first paragraph, last sentence: \"Symmentrieebenen\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: 'Symmentrieebenen'
+    corrected: 'Symmetrieebenen'
+    prints: '"Symmentrieebenen"'
+    means: '"Symmetrieebenen"'
+    note: "the page clearly prints Symmentrieebenen, a misspelling; the old as-printed comment is replaced by the CORRECTED marker"
+  - pdf_page: 203
+    where: "paragraph \"Als Durchmesser ...\": \"Der Komplex Γ enthält die ∞³ Strahlen, welche die Hauptachse h rechtwinklig schneiden\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "zoomed, the exponent has the flat top of the ³ in \"den ∞³ Strahlen\" (PDF 202), unlike the round-topped ² in \"die ∞² Durchmesser\" and in the theorem on the same page; the transcription had silently set ∞^2. Now transcribed as printed, with the misprint decision below"
+  - pdf_page: 203
+    where: "paragraph \"Als Durchmesser ...\": \"enthält die ∞³ Strahlen\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: 'enthält die <m>\infty^3</m><!-- CORRECTED 1 --> Strahlen'
+    corrected: 'enthält die <m>\infty^2</m><!-- CORRECTED 1 --> Strahlen'
+    prints: '$\infty^3$'
+    means: '$\infty^2$'
+    reason: 'The lines that meet the principal axis $h$ at right angles depend on two parameters (a point of $h$ and a direction in the plane normal to $h$ there), and the theorem on the same page counts them as $\infty^2$.'
+    note: "the printed exponent is a ³ (compared at 300 dpi with ² and ³ elsewhere in the entry); the family of lines meeting h perpendicularly is ∞², as the theorem a few lines later states, and nothing relies on ³ Left as printed: the correction changes markup, not only what is printed."
+    reading: 1
+    reader_note: The original prints $\infty^3$, perhaps a misprint for $\infty^2$. The lines that meet the principal axis $h$ at right angles depend on two parameters (a point of $h$ and a direction in the plane normal to $h$ there), and the theorem on the same page counts them as $\infty^2$.
+  - pdf_page: 204
+    where: "first line: \"Durch eine halbe Drehung um eine der ∞³ Symmetrieachsen u\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "zoomed, the exponent shows the same flat-topped ³ as on PDF 202 and in \"die ∞³ Strahlen\" on PDF 203, not the round ²; the transcription had silently set ∞^2. Now transcribed as printed, with the misprint decision below"
+  - pdf_page: 204
+    where: "first line: \"um eine der ∞³ Symmetrieachsen u\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: 'eine der <m>\infty^3</m><!-- CORRECTED 2 --> Symmetrieachsen'
+    corrected: 'eine der <m>\infty^2</m><!-- CORRECTED 2 --> Symmetrieachsen'
+    prints: '$\infty^3$'
+    means: '$\infty^2$'
+    reason: 'The axes meant are the symmetry axes $u$ of the theorem on the preceding page, the lines meeting $h$ at right angles, which the theorem counts as $\infty^2$.'
+    note: "the axes u referred to are those of the theorem on PDF 203, stated there as ∞²; nothing later uses the count Left as printed: the correction changes markup, not only what is printed."
+    reading: 2
+    reader_note: The original prints $\infty^3$, perhaps a misprint for $\infty^2$. The axes meant are the symmetry axes $u$ of the theorem on the preceding page, the lines meeting $h$ at right angles, which the theorem counts as $\infty^2$.
+  - pdf_page: 203
+    where: "after the numbered list 1.–3.: \"Der Nullraum und sein Komplex Γ sind also auch invariant ...\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "\"Der Nullraum\" starts flush left after item 3, so the paragraph that holds the list goes on; the text now continues inside that p after </ol>"
+summary: "The paragraph break after the numbered list was removed. Two ∞-exponents (PDF 203, 204) that the transcription had silently set to ² are printed as ³, and are now transcribed as printed, each with a misprint decision correcting it to ∞². The misspelling \"Symmentrieebenen\" gets a misprint decision too."
