@@ -136,7 +136,7 @@
         <theorem xml:id="dingler-1918-satz-2">
             <statement>
                 <p>
-                    Haben wir eine <m>W</m>-Reihe <m>R</m> ohne letztes Element, deren Endlimes von höherer Ordnung ist als alle vorhergehenden Limites, so ist sie eine reine Limesreihe und umgekehrt.
+                    Haben wir eine <m>W</m>-Reihe <m>R</m> ohne letstes<!-- misprint as printed: "letstes" for "letztes" --> Element, deren Endlimes von höherer Ordnung ist als alle vorhergehenden Limites, so ist sie eine reine Limesreihe und umgekehrt.
                 </p>
             </statement>
             <proof>
