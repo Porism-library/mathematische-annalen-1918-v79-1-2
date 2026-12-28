@@ -1,8 +1,727 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<chapter xml:id="mohrmann-1918" xmlns:xi="http://www.w3.org/2001/XInclude">
+<chapter xml:id="mohrmann-1918" xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über die Graßmannschen Doppelverhältnisse von vier geraden Linien im Raum</title>
+    <!-- Byline as printed, at the end of the dedication: "gewidmet von Hans Mohrmann in Karlsruhe i. B." -->
     <author>Hans Mohrmann</author>
-    <p>
-        Not yet transcribed (printed pages 180-197).
-    </p>
+
+    <!-- page 180 (PDF 184) -->
+    <introduction xml:id="mohrmann-1918-intro">
+        <!-- Original: dedication under the title, centred lines, the names in small capitals. -->
+        <p xml:id="mohrmann-1918-dedication">
+            Herrn Professor Dr. Max Noether zu seinem fünfzigjährigen Doktorjubiläum am 5. März 1918 gewidmet von Hans Mohrmann in Karlsruhe i. B.
+        </p>
+
+        <!-- Original: the article's own table of contents under the centred bold heading "Inhalt.", with a column headed "Seite". The heading is kept as the table's first row. -->
+            <tabular>
+                <col halign="right"/>
+                <col width="75%"/>
+                <col halign="right"/>
+                <row bottom="minor">
+                    <cell/>
+                    <cell halign="center">Inhalt.</cell>
+                    <cell>Seite</cell>
+                </row>
+                <row>
+                    <cell/>
+                    <cell>Einleitung</cell>
+                    <cell><xref ref="mohrmann-1918-einleitung" text="custom">181</xref></cell>
+                </row>
+                <row>
+                    <cell>I.</cell>
+                    <cell>Analytischer Ansatz</cell>
+                    <cell><xref ref="mohrmann-1918-part-1" text="custom">181</xref></cell>
+                </row>
+                <row>
+                    <cell>II.</cell>
+                    <cell>Beziehung der Graßmannschen Doppelverhältnisse von vier geraden Linien zu gewöhnlichen Doppelverhältnissen im binären Gebiet der von dreien unter ihnen bestimmten Regelschar 2. Ordnung</cell>
+                    <cell><xref ref="mohrmann-1918-part-2" text="custom">183</xref></cell>
+                </row>
+                <row>
+                    <cell>III.</cell>
+                    <cell>Die sechs linearen Kongruenzen von geraden Linien, die mit drei festen Geraden Graßmannsche Doppelverhältnisse gegebenen Wertes bilden</cell>
+                    <cell><xref ref="mohrmann-1918-part-3" text="custom">184</xref></cell>
+                </row>
+                <row>
+                    <cell>IV.</cell>
+                    <cell>Quadrupel von Geraden, deren Graßmannsche Doppelverhältnisse weniger als sechs verschiedene Werte annehmen, von denen einer willkürlich bleibt. Zu drei festen Geraden kovariante Komplexe</cell>
+                    <cell><xref ref="mohrmann-1918-part-4" text="custom">186</xref></cell>
+                </row>
+                <row>
+                    <cell>A.</cell>
+                    <cell>Die Doppelverhältnisse haben fünf verschiedene Werte. Drei lineare Komplexe</cell>
+                    <cell><xref ref="mohrmann-1918-part-4-a" text="custom">187</xref></cell>
+                </row>
+                <row>
+                    <cell>B.</cell>
+                    <cell>Die Doppelverhältnisse haben vier verschiedene Werte. Drei quadratische Komplexe</cell>
+                    <cell><xref ref="mohrmann-1918-part-4-b" text="custom">188</xref></cell>
+                </row>
+                <row>
+                    <cell>C.</cell>
+                    <cell>Die Doppelverhältnisse haben drei verschiedene Werte. Drei lineare Komplexe</cell>
+                    <cell><xref ref="mohrmann-1918-part-4-c" text="custom">189</xref></cell>
+                </row>
+                <row>
+                    <cell>V.</cell>
+                    <cell>Quadrupel von Geraden, deren Graßmannsche Doppelverhältnisse weniger als sechs Werte annehmen, von denen keiner willkürlich bleibt. Zu drei festen Geraden kovariante Kongruenzen</cell>
+                    <cell><xref ref="mohrmann-1918-part-5" text="custom">190</xref></cell>
+                </row>
+                <row>
+                    <cell>A.</cell>
+                    <cell>Die Doppelverhältnisse haben drei verschiedene Werte. Sechs lineare Kongruenzen</cell>
+                    <cell><xref ref="mohrmann-1918-part-5-a" text="custom">190</xref></cell>
+                </row>
+                <row>
+                    <cell>B.</cell>
+                    <cell>Die Doppelverhältnisse haben zwei verschiedene Werte. Fünf lineare Kongruenzen (zwei Fälle)</cell>
+                    <cell><xref ref="mohrmann-1918-part-5-b" text="custom">194</xref></cell>
+                </row>
+                <row>
+                    <cell>C.</cell>
+                    <cell>Die Doppelverhältnisse sind sämtlich einander gleich. Eine lineare Kongruenz</cell>
+                    <cell><xref ref="mohrmann-1918-part-5-c" text="custom">196</xref></cell>
+                </row>
+            </tabular>
+        
+        <!-- page 181 (PDF 185) -->
+        <!-- Original: unnumbered heading "Einleitung." (bold, centred). PreTeXt allows no title on a chapter's introduction, nor a titled paragraphs inside it, so the heading word is not printed (as in the Bohr entry; see notes). -->
+            <p xml:id="mohrmann-1918-einleitung">
+                Eine der einfachsten und bekanntesten Fragen, die mit dem Doppelverhältnis von vier Elementen eines binären Gebietes verknüpft sind, der einzigen unabhängigen (absoluten) Invariante der dreigliedrigen automorphen Gruppe von linearen Transformationen eines solchen Gebietes, ist die, <em>alle Figuren von vier Elementen aufzusuchen, für die zwei oder mehrere der sechs Werte, die das Doppelverhältnis bei beliebiger Vertauschung</em> (der Reihenfolge) <em>der vier Elemente annimmt, einander gleich werden.</em> Im Folgenden soll die analoge Aufgabe für die von Graßmann<!-- Original: footnote *), page 181 --><fn xml:id="mohrmann-1918-fn-grassmann">H. Graßmanns <pubtitle>Gesammelte Werke</pubtitle> I, 1, S. 272 und I, 2, S. 508.</fn> entdeckte und vor allem von Herrn Study<!-- Original: footnote **), page 181 --><fn xml:id="mohrmann-1918-fn-study">E. Study, <articletitle>Betrachtungen über Doppelverhältnisse</articletitle>, <pubtitle>Leipz. Ber.</pubtitle> Bd. 48 (1896), S. 199ff.</fn> einer eingehenderen Würdigung unterzogene <em>liniengeometrische projektive Invariante</em>, das Doppelverhältnis von vier (Plückerschen) geraden Linien im Raum, durchgeführt werden.
+            </p>
+            <p>
+                Die (keineswegs trivialen) Ergebnisse, zu denen man geführt wird (sieben Fälle, deren einer aufs engste mit den <em>primitiven</em> zwölften Einheitswurzeln verknüpft ist), lassen sich auch hier bei zweckmäßiger Anordnung an der Hand einer <em>ebenen</em> Figur, die nur (vier) <em>Kreise</em> und (neun) <em>gerade Linien</em> enthält, ebenso vollständig übersehen, wie die entsprechenden Ergebnisse für das gewöhnliche Doppelverhältnis, wenn man als Träger des binären Gebiets einen Kreis und drei Punkte auf ihm in symmetrischer Lage zum Mittelpunkte wählt.
+            </p>
+            </introduction>
+
+    <!-- Original: part "I." -->
+    <section xml:id="mohrmann-1918-part-1">
+        <title>Analytischer Ansatz</title>
+
+        <!-- Original: 1. -->
+            <p xml:id="mohrmann-1918-art-1">
+                1. Es seien <m>P_1 P_2</m> und <m>Q_1 Q_2</m> mit den homogenen Koordinaten <m>P_{1i}, P_{2i}</m> und <m>Q_{1i}, Q_{2i}</m><!-- The marks between P_{1i} and P_{2i}, and between Q_{1i} and Q_{2i}, are faint; read as commas. --> <m>(i = 1, 2, 3, 4)</m> die Endpunkte zweier Stäbe <m>k_1</m> und <m>k_2</m> auf den geraden Linien <m>p</m> und <m>q</m> im Raum; und es bedeute:
+                <md>
+                    <mrow xml:id="mohrmann-1918-eq-1" number="yes">(pq) = \begin{vmatrix} P_{11} \amp P_{12} \amp P_{13} \amp P_{14} \\ P_{21} \amp P_{22} \amp P_{23} \amp P_{24} \\ Q_{11} \amp Q_{12} \amp Q_{13} \amp Q_{14} \\ Q_{21} \amp Q_{22} \amp Q_{23} \amp Q_{24} \end{vmatrix} = p_{12} q_{34} + p_{13} q_{42} + \cdots + q_{14} p_{23}</mrow>
+                </md>
+                die bekannte bilineare Invariante der Cayleyschen Koordinaten der geraden Linien <m>p</m> und <m>q</m>, die also dem sechsfachen Volumen des Tetraeders proportional ist, das jene Stäbe <m>k_1</m> und <m>k_2</m> zu gegenüberliegenden Kanten hat. Alsdann sind die sechs Quotienten, die man aus den zu vier Geraden <m>g, g_1, g_2, g_3</m> gehörigen quadrilinearen Kollineationsinvarianten:
+                <md>
+                    <mrow xml:id="mohrmann-1918-eq-2" number="yes">U = (g g_1)(g_2 g_3), \quad V = (g g_2)(g_3 g_1), \quad W = (g g_3)(g_1 g_2)</mrow>
+                </md>
+                <!-- page 182 (PDF 186) -->
+                bilden kann:
+                <md>
+                    <mrow xml:id="mohrmann-1918-eq-3" number="yes">\left\{ \begin{aligned} D_1 \amp = \frac{V}{W}, \amp D_1' \amp = \frac{W}{V} = \frac{1}{D_1} \\ D_2 \amp = \frac{W}{U}, \amp D_2' \amp = \frac{U}{W} = \frac{1}{D_2} \\ D_3 \amp = \frac{U}{V}, \amp D_2' \amp = \frac{V}{U} = \frac{1}{D_3} \end{aligned} \right.</mrow>
+                </md>
+                <!-- As printed: the third line begins "D_2'" (the same subscript as in the line above, checked at 800 dpi against the D_3' of (4)); it should be D_3'. -->
+                nach Graßmann nicht nur unabhängig von der Länge und Richtung der angenommenen Stäbe, sondern auch invariant gegenüber kollinearen (und dualistischen) Transformationen des Raumes. Sie sind zugleich die <em>einfachsten liniengeometrischen (absoluten) Invarianten</em>, wenn man mit Plücker die gerade Linie als Raumelement ansieht.
+            </p>
+            <p>
+                Von den sechs Quotienten <m>D</m>, den <em>Graßmannschen Doppelverhältnissen</em> der vier Geraden <m>g, g_1, g_2, g_3</m> haben die letzten <m>D_i'</m> die reziproken Werte der ersten <m>D_i</m> <m>(i = 1, 2, 3)</m>. Außerdem bestehen die (aus einander folgenden) Relationen
+                <md>
+                    <mrow xml:id="mohrmann-1918-eq-4" number="yes">D_1 \cdot D_2 \cdot D_3 = 1, \quad D_1' \cdot D_2' \cdot D_3' = 1</mrow>
+                </md>
+                identisch, weitere Gleichungen jedoch nicht.
+            </p>
+            <p>
+                Von den sechs gewöhnlichen Doppelverhältnissen <m>d_i</m> im binären Gebiet haben ebenfalls drei die reziproken Werte der drei übrigen. Aber hier bestehen zwei <em>voneinander unabhängige</em> Beziehungen:
+                <md>
+                    <mrow>\prod_1^6 d_i = 1 \quad \text{und} \quad \sum_1^6 d_i = 3.</mrow>
+                </md>
+            </p>
+            <p>
+                Während also im binären Gebiet aus <em>einem</em> Doppelverhältnis von vier Elementen die Werte aller übrigen errechnet werden können, sind von den sechs Graßmannschen Doppelverhältnissen <em>zwei</em> und nur zwei unabhängig voneinander.
+            </p>
+        
+        <!-- Original: 2. -->
+            <p xml:id="mohrmann-1918-art-2">
+                2. Die Lage von vier Geraden im Raum ist, projektiven Transformationen gegenüber durch die Werte ihrer Graßmannschen Doppelverhältnisse vollständig charakterisiert, so lange diese alle endlich sind (d. h. keine zwei der Geraden einander schneiden) und die gemeinsame lineare Kongruenz nicht speziell ist<!-- Original: footnote *), page 182 --><fn xml:id="mohrmann-1918-fn-study-215">Vgl. Study, a. a. O. S. 215.<!-- XREF: outside this book (Study, Betrachtungen über Doppelverhältnisse, Leipz. Ber. 48 (1896), S. 215) --></fn>. Ist sie speziell, so hat man zu unterscheiden zwischen vier Geraden mit nur einer gemeinsamen Sekante und vier Geraden einer Regelschar zweiter Ordnung (mit <m>\infty^1</m> gemeinsamen Sekanten).
+            </p>
+            <p>
+                Die Bedingung dafür, daß eine Gerade <m>g</m> mit drei gegebenen Geraden <m>g_1, g_2, g_3</m> einer speziellen linearen Kongruenz angehört, besteht, wie schon Cayley<!-- Original: footnote **), page 182 --><fn xml:id="mohrmann-1918-fn-cayley">Cayley, <articletitle>Théorème relatif à l'équilibre de quatre forces</articletitle>, <pubtitle>Compt. Rend.</pubtitle> 61 (1865), p. 830. <mdash/> Vgl. auch A. Voss, <pubtitle>Math. Ann.</pubtitle> Bd. 8 (1875), S. 60, wo sich die Gleichung in Determinantenform findet.</fn> angegeben hat, darin, daß sie Tangente der Trägerfläche zweiten
+                <!-- page 183 (PDF 187) -->
+                Grades der durch <m>g_1, g_2, g_3</m> bestimmten Regelschar zweiter Ordnung ist, und findet ihren analytischen Ausdruck in der Gleichung:
+                <md>
+                    <mrow xml:id="mohrmann-1918-eq-5" number="yes">\sqrt{U} + \sqrt{V} + \sqrt{W} = 0</mrow>
+                </md>
+                oder in rationaler Form<!-- Original: footnote *), page 183 --><fn xml:id="mohrmann-1918-fn-tangentenquadrupel">Vgl. Mohrmann, <articletitle>Tangentenquadrupel einer gewundenen Kurve 3. Ordnung</articletitle>, <pubtitle>Jahresbericht d. Dtsch. Math.-Verein.</pubtitle> 26 (1917), S. 210.</fn>:
+                <md>
+                    <mrow xml:id="mohrmann-1918-eq-5prime">U^2 + V^2 + W^2 - 2VW - 2WU - 2UV = 0. \tag{5'}</mrow>
+                </md>
+            </p>
+            </section>
+
+    <!-- Original: part "II." -->
+    <section xml:id="mohrmann-1918-part-2">
+        <title>Beziehungen der Graßmannschen Doppelverhältnisse von vier Geraden zu gewöhnlichen Doppelverhältnissen im binären Gebiet der von dreien unter ihnen bestimmten Regelschar zweiter Ordnung</title>
+
+        <!-- Original: 3. -->
+            <p xml:id="mohrmann-1918-art-3">
+                3. Aus den Gleichungen <xref ref="mohrmann-1918-eq-3" text="custom">(3)</xref> ergibt sich in Verbindung mit <xref ref="mohrmann-1918-eq-4" text="custom">(4)</xref>
+                <md>
+                    <mrow xml:id="mohrmann-1918-eq-6" number="yes">U : V : W = \frac{1}{D_2} : D_1 : 1.</mrow>
+                </md>
+                Sind <m>g_1, g_2, g_3</m> drei fest gegebene Geraden, während <m>g</m> eine veränderliche Gerade bedeutet, so folgt aus <xref ref="mohrmann-1918-eq-6" text="custom">(6)</xref>, daß <em>auch bei Angabe zweier der sechs Werte der Graßmannschen Doppelverhältnisse von vier Geraden zu drei festen Geraden nicht</em>, wie im binären Gebiet, <em>nur eine vierte Gerade existiert, sondern sogleich deren <m>\infty^2</m>, die eine lineare Kongruenz</em> <xref ref="mohrmann-1918-eq-6" text="custom">(6)</xref> <em>erfüllen</em>.
+            </p>
+            <p>
+                Da die mit der Regelschar zweiter Ordnung <m>(g_1 g_2 g_3)</m> verbundene Regelschar zweiter Ordnung <m>[g_1 g_2 g_3]</m>, deren Gleichungen
+                <md>
+                    <mrow xml:id="mohrmann-1918-eq-7" number="yes">U = 0, \quad V = 0, \quad W = 0</mrow>
+                </md>
+                sind, in jeder Kongruenz <xref ref="mohrmann-1918-eq-6" text="custom">(6)</xref> enthalten ist, so müssen die Leitgeraden aller dieser <m>\infty^2</m> Kongruenzen notwendig der Regelschar <m>(g_1 g_2 g_3)</m> angehören. Auf Grund der Untersuchungen, die ich über die besondere Klasse algebraischer Linienkomplexe angestellt habe<!-- Original: footnote **), page 183 --><fn xml:id="mohrmann-1918-fn-linienkomplexe">Mohrmann, <articletitle>Über eine besondere Klasse von Linienkomplexen</articletitle>, <pubtitle>Math. Zeitschrift</pubtitle> Bd. 2 (1918), Heft 1/2. <mdash/> Ein Komplex <m>n^{\text{ten}}</m> Grades mit der Gleichung <m>f(U : V : W) = 0</m> besteht aus <m>\infty^1</m> linearen Kongruenzen, deren Leitgeraden sämtlich der Regelschar <m>(g_1 g_2 g_3)</m> angehören. Jede Erzeugende der verbundenen Regelschar <m>[g_1 g_2 g_3]</m> ist <m>n</m>-facher Komplexstrahl. Der Komplex ist autopolar in bezug auf die Trägerfläche <m>\varphi</m> jener Regelscharen. Sind <m>U = 0</m>, <m>V = 0</m>, <m>W = 0</m> die Gleichungen dreier Tangentialebenen von <m>\varphi</m> in Punkten auf <m>g_1, g_2, g_3</m> mit den Punktkoordinaten <m>U : V : W : Z = 0, 1, 1, 0</m>; <m>1, 0, 1, 0</m>; <m>1, 1, 0, 0</m>, so hat der Komplexkegel mit dem Schnittpunkt <m>S</m> jener Tangentialebene als Scheitel der Gleichung <m>f(U : V : W) = 0</m>, während der Tangentenkegel an <m>\varphi</m> aus <m>S</m> die Gleichung <m>\sqrt{U} + \sqrt{V} + \sqrt{W} = 0</m> hat.</fn>, deren Gleichung auf die Form
+                <md>
+                    <mrow>F(D_1 \, D_2 \, D_3 \, D_1' \, D_2' \, D_3') = C</mrow>
+                </md>
+                oder, was dasselbe besagt, <m>f(U : V : W) = 0</m>,
+                <!-- page 184 (PDF 188) -->
+                wo <m>f</m> in <m>U, V, W</m> <em>homogen</em> ist, gebracht werden kann, ergibt sich daraus unmittelbar der folgende, für die weiteren Betrachtungen grundlegende
+            </p>
+        
+        <!-- Original: Satz 1, page 184 -->
+        <theorem xml:id="mohrmann-1918-satz-1">
+            <statement>
+                <p>
+                    Die Leitgeraden jeder linearen Kongruenz <m>U : V : W = A : B : C</m>, wo <m>U = (g g_1)(g_2 g_3)</m>, <m>V = (g g_2)(g_3 g_1)</m>, <m>W = (g g_3)(g_1 g_2)</m> die linken Seiten der Komplexgleichungen dreier zueinander windschiefer gerader Linien <m>g_1, g_2, g_3</m> und <m>A, B, C</m> irgendwelche endlichen Zahlen sind, die nicht gleichzeitig verschwinden, gehören der Regelschar <m>(g_1 g_2 g_3)</m> an. Der irreduzible Kegelschnitt <m>k</m>, nach welchem die Trägerfläche <m>\varphi</m> dieser Regelschar von einer Ebene allgemeiner Lage <m>E</m> geschnitten wird, hat die Gleichung:
+                    <md>
+                        <mrow>k \equiv U^2 + V^2 + W^2 - 2VW - 2WU - 2UV = 0,</mrow>
+                    </md>
+                    wenn man <m>U : V : W</m> als homogene Punktkoordinaten deutet, die auf ein Koordinatendreieck bezogen sind, dessen Seiten <m>U = 0</m>, <m>V = 0</m>, <m>W = 0</m> Tangenten von <m>k</m> in den Schnittpunkten <m>G_1, G_2, G_3</m> von <m>E</m> mit den Geraden <m>g_1, g_2, g_3</m> sind, und dessen Einheitspunkt in den Schnittpunkt der drei Ecktransversalen nach diesen Berührungspunkten fällt. Die Polare in bezug auf <m>k</m> für einen Punkt der Ebene <m>E</m> mit den Koordinaten <m>U : V : W = A : B : C</m> trifft die beiden (in der Regelschar <m>(g_1 g_2 g_3)</m> enthaltenen) Leitgeraden <m>h</m> der linearen Kongruenz <m>U : V : W = A : B : C</m>. Die gewöhnlichen (binären) Doppelverhältnisse der Geraden <m>h</m> mit den festen Geraden <m>g_1, g_2, g_3</m> (in der Regelschar <m>(g_1 g_2 g_3)</m>) ergeben sich aus der Gleichung<!-- Original: footnote *), page 184 --><fn xml:id="mohrmann-1918-fn-study-201">Vg.<!-- As printed: "Vg." (the usual abbreviation is "Vgl."). --> Study, a. a. O. S. 201.<!-- XREF: outside this book (Study, Betrachtungen über Doppelverhältnisse, Leipz. Ber. 48 (1896), S. 201) --> <mdash/> Ferner Voss, <pubtitle>diese Ann.</pubtitle>, Bd. XIII, S. 238.</fn>:
+                    <md>
+                        <mrow xml:id="mohrmann-1918-eq-8" number="yes">\left( g_1 g_2 g_3 \left\{ \begin{matrix} h \\ h \end{matrix} \right. \right) = \frac{U + V - W \pm \sqrt{k}}{2U}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: part "III." -->
+    <section xml:id="mohrmann-1918-part-3">
+        <title>Die sechs linearen Kongruenzen von geraden Linien, die mit drei festen Geraden Graßmannsche Doppelverhältnisse gegebenen Wertes bilden</title>
+
+        <!-- Original: 4. -->
+            <p xml:id="mohrmann-1918-art-4">
+                4. Das gewöhnliche Doppelverhältnis
+                <md>
+                    <mrow xml:id="mohrmann-1918-eq-9" number="yes">(e \, e_1 \, e_2 \, e_3) = \frac{(e \, e_2)}{(e \, e_3)} : \frac{(e_1 \, e_2)}{(e_1 \, e_3)} \; (= d_1)</mrow>
+                </md>
+                von vier Elementen <m>e, e_1, e_2, e_3</m> eines binären Gebietes nimmt bei allen möglichen <m>4! = 24</m> Vertauschungen (der Reihenfolge) der vier Elemente nur sechs (im allgemeinen) voneinander verschiedene Werte an. Man erhält sie, indem man etwa ein Element <m>e</m> festhält, während man die übrigen drei <m>e_1, e_2, e_3</m> zyklisch und antizyklisch vertauscht. Wählt man daher als Träger des binären Gebietes einen Kreis und als Elemente <m>e_1, e_2, e_3</m> drei symmetrisch zum Mittelpunkte gelegene feste Punkte <m>G_1, G_2, G_3</m>, so erkennt man unmittelbar, daß die sechs Punkte <m>G</m>, für welche das Doppelverhältnis
+                <!-- page 185 (PDF 189) -->
+                <m>(G \, G_1 \, G_2 \, G_3)</m> einem der sechs Werte <xref ref="mohrmann-1918-eq-9" text="custom">(9)</xref> <m>(e \, e_i \, e_k \, e_l)</m> <m>(i \neq k \neq l = 1, 2, 3)</m><!-- The page prints the old sign "=" with a vertical stroke; written \neq. --> gleich ist, zu den festen Punkten <m>G_1, G_2, G_3</m> symmetrisch liegen. Sind daher zwei der sechs Werte einander gleich, so sind sofort drei Paare einander gleich. Es sind zwei Fälle zu unterscheiden: die Punkte können paarweise in die festen Punkte rücken (<em>parabolische Lage</em>) oder sie rücken paarweise in die symmetrisch zu den drei festen Punkten gelegenen drei Punkte (<em>harmonische Lage</em>). Endlich bleiben bei allen zyklischen Vertauschungen der Punkte des Kreises die absoluten Punkte fest, während sie bei antizyklischen Vertauschungen nur miteinander vertauscht werden. Diese Punkte, die das <em>Hessesche Paar</em><!-- Original: footnote *), page 185 --><fn xml:id="mohrmann-1918-fn-hessesches-paar">Das <em>Hessesche Paar</em> einer Gruppe von drei Elementen, deren zwei konjugiert-imaginär sind, während das dritte reell ist, besteht immer aus einem Paar <em>reeller</em> Elemente.</fn> zu den drei festen Punkten bilden, führen daher nur auf zwei verschiedene Werte der sechs Doppelverhältnisse <xref ref="mohrmann-1918-eq-9" text="custom">(9)</xref> (<em>äquianharmonische Lage</em>). Andere Fälle sind im binären Gebiete nicht möglich.
+            </p>
+        
+        <!-- Original: 5. -->
+            <p xml:id="mohrmann-1918-art-5">
+                5. Etwas komplizierter, aber nicht wesentlich schwieriger, ist die Behandlung der analogen Frage für die sechs Graßmannschen Doppelverhältnisse von vier geraden Linien im Raum. Auch hier lassen sich die Untersuchungen (auf Grund unseres <xref ref="mohrmann-1918-satz-1" text="custom">1.</xref> Satzes) fast ebenso anschaulich gestalten, wenn man wiederum metrische Begriffe zu Hilfe nimmt. Da in einem Gebilde, das eine dreigliedrige automorphe projektive Gruppe gestattet, drei Elemente beliebig gewählt werden dürfen, so werfen wir die drei festen Geraden <m>g_1, g_2, g_3</m> in drei Erzeugende einer rotatorischen Regelschar <m>(g_1 g_2 g_3)</m>, die zur Achse der Trägerfläche <m>\varphi</m> dieser Regelschar symmetrisch liegen. Sind <m>G_1, G_2, G_3</m> die Schnittpunkte von <m>g_1, g_2, g_3</m> mit der Kehlkreisebene <m>E</m> des Hyperboloids <m>\varphi</m> und wählt man in dieser Ebene <m>E</m> das Koordinatensystem <m>U : V : W</m> so, daß die drei (ein gleichseitiges Dreieck bildenden) Tangenten an <m>\varphi</m> in <m>G_1, G_2, G_3</m> die Seiten des Koordinatendreiecks sind, während sein Schwerpunkt der Einheitspunkt ist, so sind schon alle Mittel für die anschauliche Anwendung unseres <xref ref="mohrmann-1918-satz-1" text="custom">1.</xref> Satzes bereit. Man erkennt sofort (s. <xref ref="mohrmann-1918-fig-1" text="custom">Fig. S. 187</xref>) die Richtigkeit von folgendem
+            </p>
+        
+        <!-- Original: Satz 2, page 185 -->
+        <theorem xml:id="mohrmann-1918-satz-2">
+            <statement>
+                <p>
+                    Alle Geraden <m>g</m>, deren Graßmannsches Doppelverhältnis
+                    <md>
+                        <mrow xml:id="mohrmann-1918-eq-10" number="yes">[g \, g_1 \, g_2 \, g_3] = \frac{(g \, g_2)}{(g \, g_3)} : \frac{(g_1 \, g_2)}{(g_1 \, g_3)} \; (= D_1)</mrow>
+                    </md>
+                    mit drei festen Geraden <m>g_1, g_2, g_3</m> einen der sechs Werte <m>[g \, g_i \, g_k \, g_l]</m> <m>(i \neq k \neq l = 1, 2, 3)</m> hat, derer das Doppelverhältnis bei beliebiger Vertauschung der vier Geraden fähig ist, bilden sechs lineare Kongruenzen, deren <m>2 \cdot 6</m> Leitgeraden der Regelschar <m>(g_1 g_2 g_3)</m> angehören und in dieser mit <m>g_1, g_2, g_3</m> bei passen<!-- page 186 (PDF 190) -->der Wahl der Reihenfolge je nur ein und dasselbe gewöhnliche Doppelverhältnis bilden
+                    <md>
+                        <mrow xml:id="mohrmann-1918-eq-8-again">\left( g_i g_k g_l \left\{ \begin{matrix} h \\ h \end{matrix} \right. \right) = \frac{U + V - W \pm \sqrt{k}}{2U}. \tag{8}</mrow>
+                    </md>
+                    Ist <m>k</m> <xref ref="mohrmann-1918-eq-5prime" text="custom">(5')</xref> von 0 verschieden, so sind die sechs Kongruenzen nichtspeziell. Sie fallen immer und nur dann <em>paarweise</em> zusammen, wenn <em>entweder</em> eines der Graßmannschen Doppelverhältnisse den Wert 1 annimmt (oder unbestimmt wird)<!-- Original: footnote *), page 186 --><fn xml:id="mohrmann-1918-fn-drei-leitgeraden">In diesem Falle haben die drei (nicht-speziellen) Kongruenzen im ganzen nur drei Leitgeraden, die gegebenen Geraden nämlich.</fn> <em>oder</em> wenn <m>D_1, D_2, D_3</m><!-- A dot stands after D_3 on the page; taken for a speck. --> die Werte <m>-1, \pm\infty, \mp 0</m> oder diejenigen Werte haben, die durch zyklische Vertauschung aus jenen hervorgehen.<!-- Original: footnote **), page 186 --><fn xml:id="mohrmann-1918-fn-harmonisch">Auch hier fällt eine Leitgerade jeder der drei Kongruenzen mit einer der festen Geraden <m>g_i</m> zusammen; die andere aber ist diejenige Erzeugende der Regelschar <m>(g_1 g_2 g_3)</m>, die mit <m>g_i</m> <m>g_k</m> und <m>g_l</m> <m>(i \neq k \neq l = 1, 2, 3)</m> harmonisch trennt.</fn> Die sechs Kongruenzen fallen <em>tripelweise</em> zusammen, und sind speziell, wenn die drei Werte <m>D_i</m> oder (was dasselbe besagt) <m>D_i'</m> <m>(i = 1, 2, 3)</m> gleich <m>\varepsilon</m> sind, wo <m>\varepsilon</m> eine imaginäre dritte Einheitswurzel bedeutet (<xref ref="mohrmann-1918-satz-7" text="custom">Satz 7</xref>). Sie fallen <em>sämtlich</em> zusammen, ohne speziell zu werden, wenn zwei der Werte <m>D_i</m> oder <m>D_i'</m> (und damit notwendig sämtliche Graßmannsche Doppelverhältnisse) 1 sind (<xref ref="mohrmann-1918-satz-8" text="custom">Satz 8</xref>). Andere Arten des Zusammenfallens sind unmöglich.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: part "IV." -->
+    <section xml:id="mohrmann-1918-part-4">
+        <title>Quadrupel von Geraden, deren Graßmannsche Doppelverhältnisse weniger als sechs verschiedene Werte annehmen, von denen einer willkürlich bleibt. Zu drei festen Geraden kovariante Komplexe</title>
+
+        <introduction>
+            <!-- Original: 6. -->
+                <p xml:id="mohrmann-1918-art-6">
+                    6. Um die Figuren von Geraden aufzufinden, deren Graßmannsche Doppelverhältnisse weniger als sechs verschiedene Werte haben, hat man die Gleichungen oder Gleichungssysteme:
+                    <md>
+                        <mrow xml:id="mohrmann-1918-eq-11" number="yes">D_1 = D_1', \quad D_1 = D_2, \quad D_1 = D_2'</mrow>
+                    </md>
+                    zu diskutieren oder diejenigen, die durch zyklische Vertauschung der Indizes 1, 2, 3 aus ihnen hervorgehen.
+                </p>
+                <p>
+                    Aus der ersten der Gleichungen <xref ref="mohrmann-1918-eq-11" text="custom">(11)</xref> folgt:
+                    <md>
+                        <mrow>V^2 - W^2 = (V + W)(V - W) = 0.</mrow>
+                    </md>
+                    In der Abbildung unsres <xref ref="mohrmann-1918-satz-1" text="custom">1.</xref> Satzes erhält man daraus die drei durch den Schwerpunkt gehenden Ecktransversalen <m>t</m> des Koordinatendreiecks und die drei Parallelen <m>p</m> zu seinen Seiten durch die Ecken:
+                </p>
+
+                <!-- page 187 (PDF 191) -->
+                <!-- Original: uncaptioned figure at the top of page 187, cited as "Fig. S. 187", "unsere Figur", "(s. Fig.)". -->
+                <figure xml:id="mohrmann-1918-fig-1">
+                    <caption/>
+                    <image source="mohrmann-1918-figure-1" width="45%">
+                        <description>
+                            <p>An equilateral triangle with vertices labelled I (right), II (top) and III (left); the top vertex carries the label I in the drawing, the lower right II and the lower left III. A small circle <m>k</m>, drawn heavier, is inscribed in the triangle and touches its sides at <m>G_1</m> (bottom side), <m>G_2</m> (left side) and <m>G_3</m> (right side). The three lines <m>t_1, t_2, t_3</m> run from the vertices through the centre. Through each vertex a line parallel to the opposite side is drawn (<m>p_1</m> at the top, <m>p_2</m> and <m>p_3</m> below); these three lines form a larger triangle. Three circles <m>q_1, q_2, q_3</m> each pass through two vertices of the small triangle and the centre, and through one vertex of the larger triangle. Short arcs and rays near the centre mark angles.</p>
+                        </description>
+                    </image>
+                </figure>
+
+                <p>
+                    Aus der zweiten der Gleichungen <xref ref="mohrmann-1918-eq-11" text="custom">(11)</xref> folgt:
+                    <md>
+                        <mrow>W^2 - UV = 0.</mrow>
+                    </md>
+                    Die durch diese Gleichung (in der Abbildung unsres <xref ref="mohrmann-1918-satz-1" text="custom">1.</xref> Satzes) dargestellte Kurve 2. Ordnung geht durch den Einheitspunkt des Koordinatensystems hindurch und berührt zwei der Seiten des Koordinatendreiecks in ihren Schnittpunkten mit der dritten. Sie führt also auf drei <em>Kreise</em> <m>q</m>, die durch je zwei Ecken und den Schwerpunkt des Dreiecks bestimmt sind. Jeder dieser drei Kreise <m>q</m> enthält außerdem noch eine Ecke des von den geraden Linien <m>p</m> gebildeten Dreiecks, was für die weitere Untersuchung natürlich von Wichtigkeit ist.
+                </p>
+                <p>
+                    Aus der letzten der Gleichungen <xref ref="mohrmann-1918-eq-11" text="custom">(11)</xref> endlich ergibt sich:
+                    <md>
+                        <mrow>U = V.</mrow>
+                    </md>
+                    Sie führt also wieder auf die Geraden <m>t</m> und ergibt somit nichts neues.
+                </p>
+                    </introduction>
+
+        <!-- Original: "A." (spaced type, centred) -->
+        <subsection xml:id="mohrmann-1918-part-4-a">
+            <title>Die Doppelverhältnisse haben fünf verschiedene Werte. Drei lineare Komplexe</title>
+
+            <!-- Original: 7. -->
+                <p xml:id="mohrmann-1918-art-7">
+                    7. Die Geraden <m>p</m>, um mit diesen anzufangen, führen auf die Gleichungen
+                    <md>
+                        <mrow xml:id="mohrmann-1918-eq-12a">D_1 = -1, \quad D_1' = -1, \tag{12a}</mrow>
+                    </md>
+                    woraus sich in Verbindung mit den Gleichungen <xref ref="mohrmann-1918-eq-3" text="custom">(3)</xref> ergibt:
+                    <md>
+                        <mrow xml:id="mohrmann-1918-eq-12b">D_2 = c, \quad D_3 = -\frac{1}{c}; \quad D_2' = \frac{1}{c}, \quad D_3' = -c, \tag{12b}</mrow>
+                    </md>
+                    wo <m>c</m> eine <em>willkürliche Konstante</em> bedeutet. Hier haben also die Doppelverhältnisse fünf verschiedene Werte, von denen einer bestimmt <m>(-1)</m> ist. Wir formulieren sogleich (auf Grund unsres <xref ref="mohrmann-1918-satz-1" text="custom">1.</xref> Satzes und) an der Hand unsrer <xref ref="mohrmann-1918-fig-1" text="custom">Figur</xref> den
+                </p>
+            
+            <!-- page 188 (PDF 192) -->
+            <!-- Original: Satz 3, page 188 -->
+            <theorem xml:id="mohrmann-1918-satz-3">
+                <statement>
+                    <p>
+                        Alle Geraden <m>g</m>, die mit drei zueinander windschiefen festen Geraden <m>g_1, g_2, g_3</m> Graßmannsche Doppelverhältnisse bilden, von denen zwei und nur zwei denselben Wert haben (der notwendig gleich <m>-1</m> ist) erfüllen drei lineare Komplexe. Diese verbinden die beiden linearen Kongruenzen der Treffgeraden von <m>g_i</m> und <m>g_k</m> sowie von <m>g_l</m> und <em>derjenigen</em> Geraden, die mit <m>g_l</m> <m>g_i</m> und <m>g_k</m> harmonisch trennt.<!-- Original: footnote *), page 188 --><fn xml:id="mohrmann-1918-fn-strahlennetze">Die Komplexe können auch als durch <m>\infty^1</m> Strahlennetze erzeugt betrachtet werden, deren Leitgeraden der Regelschar <m>(g_1 g_2 g_3)</m> angehören und in dieser eine <em>involutorische Projektivität</em> hervorrufen, deren Doppelelemente <em>die</em> beiden Erzeugenden von <m>(g_1 g_2 g_3)</m> sind, die mit <m>g_1, g_2, g_3</m> bei passend, aber für ein Paar fest gewählter Reihenfolge Doppelverhältnisse vom Werte <m>\pm i</m> <m>(i = \sqrt{-1})</m> bilden.</fn>
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: "B." (spaced type, centred) -->
+        <subsection xml:id="mohrmann-1918-part-4-b">
+            <title>Die Doppelverhältnisse haben vier verschiedene Werte. Drei quadratische Komplexe</title>
+
+            <!-- Original: 8. -->
+                <p xml:id="mohrmann-1918-art-8">
+                    8. Auf einen ganz anderen Fall führen die Kreise <m>q</m>. Man erhält nämlich durch diese zunächst die Ausgangsgleichung zurück:
+                    <md>
+                        <mrow xml:id="mohrmann-1918-eq-13a">D_1 = D_2; \tag{13a}</mrow>
+                    </md>
+                    sodann aber auch die notwendig gleichzeitig bestehende Gleichung:
+                    <md>
+                        <mrow xml:id="mohrmann-1918-eq-13b">D_1' = D_2'. \tag{13b}</mrow>
+                    </md>
+                    In Verbindung mit den Gleichungen <xref ref="mohrmann-1918-eq-3" text="custom">(3)</xref> ergibt sich daraus:
+                    <md>
+                        <mrow xml:id="mohrmann-1918-eq-13c">D_1 = c, \quad D_2 = c, \quad D_3 = \frac{1}{c^2}; \quad D_1' = \frac{1}{c}, \quad D_2' = \frac{1}{c}, \quad D_3' = c^2. \tag{13c}</mrow>
+                    </md>
+                    Hier haben also die Doppelverhältnisse nur vier voneinander verschiedene Werte, wobei im Gegensatz zum ersten (und auch zum nächsten) Fall <em>keines</em> der Doppelverhältnisse auf einen <em>bestimmten</em> Wert angewiesen ist. Man gewinnt so den
+                </p>
+            
+            <!-- Original: Satz 4, page 188 -->
+            <theorem xml:id="mohrmann-1918-satz-4">
+                <statement>
+                    <p>
+                        Alle geraden Linien <m>g</m>, deren Graßmannsche Doppelverhältnisse mit drei festen Geraden <m>g_1, g_2, g_3</m> vier und nur vier voneinander verschiedene Werte haben (von denen keiner bestimmt ist) erfüllen drei wohl definierte quadratische Komplexe. Für diese sind die <m>\infty^1</m> gemeinsamen Sekanten von <m>g_1, g_2, g_3</m>, d. h. die Erzeugenden der mit <m>(g_1 g_2 g_3)</m> verbundenen Regelschar <m>[g_1 g_2 g_3]</m> Doppelstrahlen. Die singuläre Fläche dieser Komplexe besteht aus der Regelschar der Doppelstrahlen <m>[g_1 g_2 g_3]</m> und je vier voneinander verschiedenen stationären oder Fokal-Geraden<!-- Original: footnote **), page 188 --><fn xml:id="mohrmann-1918-fn-elementarteiler">Die Komplexe sind also die allgemeinen ihrer Art mit dem Symbol (der Weierstraßschen Elementarteilertheorie) <m>[(1\,1\,1)\,1\,1\,1]</m>. Jeder von ihnen enthält vier voneinander verschiedene spezielle lineare Kongruenzen; ihre Leitgeraden stehen zu unserem Problem in ausgezeichneter Beziehung (s. <xref ref="mohrmann-1918-fig-1" text="custom">Figur</xref> und <xref ref="mohrmann-1918-satz-7" text="custom">Satz 7</xref>).</fn>, die der Regel<!-- page 189 (PDF 193) -->schar <m>(g_1 g_2 g_3)</m> angehören und von denen zwei mit zwei der gegebenen Geraden <m>g_i</m> und <m>g_k</m> zusammenfallen. Fügt man hinzu, daß jeder dieser Komplexe 2. Grades außerdem die Kongruenzen der Treffgeraden von <m>g_i</m> und <m>g_l</m> sowie von <m>g_k</m> und <m>g_l</m> und die Kongruenz der Treffgeraden des Hesseschen Paares von <m>g_1, g_2, g_3</m> in <m>(g_1 g_2 g_3)</m> enthält, so ist er dadurch völlig bestimmt.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: "C." (spaced type, centred) -->
+        <subsection xml:id="mohrmann-1918-part-4-c">
+            <title>Die Doppelverhältnisse haben drei verschiedene Werte. Drei lineare Komplexe</title>
+
+            <!-- Original: 9. -->
+                <p xml:id="mohrmann-1918-art-9">
+                    9. Die geraden Linien <m>t</m> unserer Abbildung (s. <xref ref="mohrmann-1918-fig-1" text="custom">Fig.</xref>) führen auf die Gleichungen
+                    <md>
+                        <mrow xml:id="mohrmann-1918-eq-14a">D_1 = 1, \quad D_1' = 1, \tag{14a}</mrow>
+                    </md>
+                    aus denen in Verbindung mit den Gleichungen <xref ref="mohrmann-1918-eq-3" text="custom">(3)</xref> weiter folgt:
+                    <md>
+                        <mrow xml:id="mohrmann-1918-eq-14b">D_2 = c, \quad D_3 = \frac{1}{c}, \quad D_2' = \frac{1}{c}, \quad D_3' = c, \tag{14b}</mrow>
+                    </md>
+                    wo wieder <m>c</m> eine willkürliche Konstante bedeutet. Die Doppelverhältnisse haben daher hier nur drei verschiedene Werte (von denen einer bestimmt <m>(= 1)</m> ist). Es herrscht <em>vollkommene Analogie zum binären Gebiet</em>, wo ja immer das Gleichwerden zweier Doppelverhältnisse das Gleichwerden zweier weiterer Paare nach sich zieht (<xref ref="mohrmann-1918-art-4" text="custom">Nr. 4</xref>). Auf Grund unsres ersten Satzes erhalten wir hieraus den folgenden Satz, bei dessen Formulierung wir jedoch etwas vorsichtiger zu Werke gehen müssen, als bei den vorhergehenden Fällen, aus Gründen, die wir sogleich sehen werden. Sicher haben wir den
+                </p>
+            
+            <!-- Original: Satz 5, page 189 -->
+            <theorem xml:id="mohrmann-1918-satz-5">
+                <statement>
+                    <p>
+                        Es gibt eine aus drei linearen Komplexen bestehende Mannigfaltigkeit von <m>\infty^3</m> geraden Linien <m>g</m>, deren Graßmannsche Doppelverhältnisse mit drei festen (windschiefen) Geraden <m>g_1, g_2, g_3</m> drei und nur drei voneinander verschiedene Werte haben (von denen einer 1 ist). Jeder dieser drei Komplexe verbindet die Kongruenzen der Treffgeraden zweier der drei gegebenen Geraden mit der speziellen linearen Kongruenz der Tangenten der Trägerfläche von <m>(g_1 g_2 g_3)</m> in Punkten der dritten.<!-- Original: footnote *), page 189 --><fn xml:id="mohrmann-1918-fn-involution">Diese Komplexe können auch als erzeugt von <m>\infty^1</m> linearen Kongruenzen betrachtet werden, deren Leitgeraden der Regelschar <m>(g_1 g_2 g_3)</m> angehören, und in dieser eine <em>involutorische Projektivität</em> hervorrufen, deren Doppelelemente eine der gegebenen Geraden <m>g_i</m> und die 4. harmonische Erzeugende zu dieser und den beiden übrigen Geraden <m>g_k</m> und <m>g_l</m> ist <m>(i \neq k \neq l = 1, 2, 3)</m>.</fn>
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+    </section>
+
+    <!-- page 190 (PDF 194) -->
+    <!-- Original: part "V." -->
+    <section xml:id="mohrmann-1918-part-5">
+        <title>Quadrupel von Geraden, deren Graßmannsche Doppelverhältnisse weniger als sechs verschiedene Werte annehmen, von denen keiner willkürlich bleibt. Zu drei festen Geraden kovariante Kongruenzen</title>
+
+        <introduction>
+            <!-- Original: 10. -->
+                <p xml:id="mohrmann-1918-art-10">
+                    10. Im <xref ref="mohrmann-1918-part-4" text="custom">IV.</xref> Abschnitt haben wir alle Mannigfaltigkeiten von <m>\infty^{16-1}</m> Quadrupeln von geraden Linien aufgesucht, deren Graßmannsche Doppelverhältnisse weniger als sechs verschiedene Werte haben. Jede Mannigfaltigkeit dieser Beschaffenheit von weniger als 15 Dimensionen muß daher notwendig ein Durchschnitt jener sein. Die Doppelverhältnisse ihrer Quadrupel müssen sämtlich bestimmten Werten gleich sein. Um nun diese Mannigfaltigkeiten aufzusuchen, wenden wir uns zunächst unsrer <xref ref="mohrmann-1918-fig-1" text="custom">Figur</xref> zu. Ein Blick auf diese lehrt, daß durch jeden <em>reellen</em> Schnittpunkt zweier der neun in Frage stehenden Kurven, nämlich der drei Geraden <m>t</m>, der drei Geraden <m>p</m> und der drei Kreise <m>q</m>, immer noch wenigstens <em>zwei</em> weitere dieser Kurven hindurchgehen. Diesen Punkten entsprechen daher notwendig lineare Kongruenzen, deren Gerade <m>g</m> mit den festen Geraden <m>g_1, g_2, g_3</m> höchstens <em>zwei</em> voneinander verschiedene Werte haben.
+                </p>
+                <p>
+                    Nicht so einfach, aber dafür um so interessanter ist die Erledigung unserer Frage für die Fälle, zu denen die imaginären Schnittpunkte führen. Diese gehören notwendig den Kreisen <m>q</m> an. <em>In den noch zu behandelnden Fällen können daher auf Grund von <xref ref="mohrmann-1918-satz-4" text="custom">Satz 4</xref> höchstens drei der sechs Graßmannschen Doppelverhältnisse voneinander verschiedene Werte haben.</em><!-- "drei" is set in spaced type inside the italic sentence. -->
+                </p>
+                <p>
+                    Was nun zunächst die absoluten Punkte der Ebene <m>E</m> betrifft, so gehören sie <em>allen</em> Kreisen <m>q</m> gemeinsam an. Sie führen daher wieder auf einen Fall, in dem (höchstens) zwei verschiedene Werte der sechs Doppelverhältnisse vorhanden sein können. Diese Fälle wollen wir vorläufig zurückstellen.
+                </p>
+                    </introduction>
+
+        <!-- Original: "A." (spaced type, centred) -->
+        <subsection xml:id="mohrmann-1918-part-5-a">
+            <title>Die Doppelverhältnisse haben drei verschiedene Werte. Sechs lineare Kongruenzen</title>
+
+            <!-- Original: 11. -->
+                <p xml:id="mohrmann-1918-art-11">
+                    11. Die einzige Möglichkeit, die auf drei verschiedene bestimmte Werte führen kann (von denen keiner willkürlich bleibt), geben also die Schnittpunkte der Kreise <m>q_i</m> mit den geraden Linien <m>p_i</m> <m>(i = 1, 2, 3)</m> speziell also des Kreises <m>q_3</m>
+                    <md>
+                        <mrow>W^2 - UV = 0</mrow>
+                    </md>
+                    mit der Geraden <m>p_3</m>
+                    <md>
+                        <mrow>U + V = 0.</mrow>
+                    </md>
+                    Denn diese Punkte gehören <em>nur</em> diesen beiden Kurven an. Für ihre Koordinaten erhält man:
+                    <md>
+                        <mrow xml:id="mohrmann-1918-eq-15">U = \pm i, \quad V = -1, \quad W = 1, \tag{15}</mrow>
+                    </md>
+                    <!-- page 191 (PDF 195) -->
+                    woraus sich für die Graßmannschen Doppelverhältnisse die Werte ergeben:
+                    <md>
+                        <mrow xml:id="mohrmann-1918-eq-16">D_1 = -1, \quad D_2 = \mp i, \quad D_3 = \mp i, \quad D_1' = -1, \quad D_2' = \pm i, \quad D_3' = \pm i, \tag{16}</mrow>
+                    </md>
+                    (wo <m>i</m> die imaginäre Einheit bedeutet). Sie nehmen also tatsächlich drei und nur drei (wie es sein muß, bestimmte) Werte an.
+                </p>
+                <p>
+                    <em>Es gibt also außer den <m>\infty^3</m> Geraden der linearen Komplexe des <xref ref="mohrmann-1918-satz-5" text="custom">5.</xref> Satzes noch <m>\infty^2</m> jenen Komplexen nicht angehörende Geraden, deren Graßmannsche Doppelverhältnisse mit den festen Geraden <m>g_1, g_2, g_3</m> ebenfalls drei und nur drei verschiedene Werte haben.</em> Sie erfüllen sechs lineare Kongruenzen, deren Leitgeraden <m>h</m> wir noch zu bestimmen haben, was auf ein beachtenswertes Resultat führt.
+                </p>
+                <p>
+                    Die Geraden <m>h</m> entsprechen den Berührungspunkten der Tangenten an den Kreis <m>k</m> <xref ref="mohrmann-1918-eq-5" text="custom">(5)</xref> aus den Punkten <xref ref="mohrmann-1918-eq-15" text="custom">(15)</xref>. Für ihre Koordinaten findet man (durch Polarenbildung)
+                    <md>
+                        <mrow xml:id="mohrmann-1918-eq-17">U = \varepsilon + 1, \quad V = 1, \quad W = (1 \pm 2i)\varepsilon + 2, \tag{17}</mrow>
+                    </md>
+                    wo <m>\varepsilon</m> eine der beiden imaginären dritten Einheitswurzeln bedeutet:
+                    <md>
+                        <mrow>\varepsilon = -\frac{1}{2} \pm \frac{i}{2}\sqrt{3}.</mrow>
+                    </md>
+                    Dabei gehören die doppelten Vorzeichen in den Formeln <xref ref="mohrmann-1918-eq-17" text="custom">(17)</xref> zu den beiden Schnittpunkten einer Polare, während die beiden Werte <m>\varepsilon</m> die beiden Schnittpunktspaare mit den Polaren unterscheiden lassen. Um die gewöhnlichen Doppelverhältnisse
+                    <md>
+                        <mrow>\left( g_1 g_2 g_3 \left\{ \begin{matrix} h \\ h \end{matrix} \right. \right)</mrow>
+                    </md>
+                    zu ermitteln, welche die gesuchten Leitgeraden <m>h</m> bestimmen, projizieren wir die aufgefundenen Punkte <xref ref="mohrmann-1918-eq-17" text="custom">(17)</xref>, sowie die Punkte <m>G_1</m>, <m>G_2</m> und <m>G_3</m><!-- A faint mark at the upper right of this G_3 may be a prime or a speck; read as G_3. --> aus <m>G_3</m> durch Strahlen des Büschels
+                    <md>
+                        <mrow>W + \lambda(U - V) = 0.</mrow>
+                    </md>
+                    Man erhält so zunächst<!-- Original: footnote *), page 191 --><fn xml:id="mohrmann-1918-fn-formel-8">Was natürlich auch die Anwendung der Formel <xref ref="mohrmann-1918-eq-8" text="custom">(8)</xref> ergibt.</fn>:
+                    <md>
+                        <mrow xml:id="mohrmann-1918-eq-18a">\left\{ \begin{aligned} \amp \left( g_1 g_2 g_3 \left\{ \begin{matrix} h_3' \\ h_3' \end{matrix} \right. \right) = \bigl( 1, -1, 0, i(2 \pm \sqrt{3}) \bigr) = \frac{i}{\varepsilon}, \ \frac{i}{\varepsilon^2}; \\ \amp \left( g_1 g_2 g_3 \left\{ \begin{matrix} h_3'' \\ h_3'' \end{matrix} \right. \right) = \bigl( 1, -1, 0, i(-2 \pm \sqrt{3}) \bigr) = \frac{\varepsilon}{i}, \ \frac{\varepsilon^2}{i}, \end{aligned} \right. \tag{18a}</mrow>
+                    </md>
+                    wo
+                    <md>
+                        <mrow>\varepsilon = -\frac{1}{2} + \frac{i}{2}\sqrt{3}</mrow>
+                    </md>
+                    gesetzt ist. Durch zyklische Vertauschung der Indizes ergibt sich weiter:
+                    <md>
+                        <mrow xml:id="mohrmann-1918-eq-18b">\left\{ \begin{aligned} \amp \left( g_1 g_2 g_3 \left\{ \begin{matrix} h_1' \\ h_1' \end{matrix} \right. \right) = \left( g_3 g_2 g_1 \left\{ \begin{matrix} h_3' \\ h_3' \end{matrix} \right. \right) = \frac{i}{i - \varepsilon}, \ \frac{i}{i - \varepsilon^2}; \\ \amp \left( g_1 g_2 g_3 \left\{ \begin{matrix} h_1'' \\ h_1'' \end{matrix} \right. \right) = \left( g_3 g_2 g_1 \left\{ \begin{matrix} h_3'' \\ h_3'' \end{matrix} \right. \right) = \frac{\varepsilon}{\varepsilon - i}, \ \frac{\varepsilon^2}{\varepsilon^2 - i}; \end{aligned} \right. \tag{18b}</mrow>
+                    </md>
+                    <!-- The first subscript of g_3 g_2 g_1 in the first line of (18b) is worn; read as 3, as in the second line. -->
+                    <!-- page 192 (PDF 196) -->
+                    <md>
+                        <mrow xml:id="mohrmann-1918-eq-18c">\left\{ \begin{aligned} \amp \left( g_1 g_2 g_3 \left\{ \begin{matrix} h_2' \\ h_2' \end{matrix} \right. \right) = \left( g_1 g_3 g_2 \left\{ \begin{matrix} h_3' \\ h_3' \end{matrix} \right. \right) = \frac{\varepsilon - i}{\varepsilon}, \ \frac{\varepsilon^2 - i}{\varepsilon^2}, \\ \amp \left( g_1 g_2 g_3 \left\{ \begin{matrix} h_2'' \\ h_2'' \end{matrix} \right. \right) = \left( g_1 g_3 g_2 \left\{ \begin{matrix} h_3'' \\ h_3'' \end{matrix} \right. \right) = \frac{i - \varepsilon}{i}, \ \frac{i - \varepsilon^2}{i}, \end{aligned} \right. \tag{18c}</mrow>
+                    </md>
+                    <!-- The last subscript of g_1 g_3 g_2 in the second line of (18c) is worn; read as 2, as in the first line. -->
+                    wobei die unteren Indizes der <m>h</m> die Symmetrie der Lage der <em>Paare von Leitgeradenpaaren</em> in bezug auf die mit demselben Index bezeichnete Gerade <m>g</m> zum Ausdruck bringen sollen.
+                </p>
+                <p>
+                    Sind die drei festen Geraden sämtlich reell, so sind, wie man sieht, die sechs Kongruenzen sämtlich imaginär: <em>Kein Leitgeradenpaar ist konjugiert-imaginär.</em>
+                </p>
+            
+            <!-- Original: 12. -->
+                <p xml:id="mohrmann-1918-art-12">
+                    12. Allein unter den zwölf Werten der Doppelverhältnisse, welche die <m>6 \cdot 2</m> Leitgeraden <m>h</m> mit den festen Geraden <m>g_1, g_2, g_3</m> bilden, befinden sich vier einem und demselben Paar von Leitgeradenpaaren zugeordnete (komplexe) Werte, deren absoluter Betrag 1 ist. Hat aber das Doppelverhältnis <m>(a + ib, a - ib, r, x)</m>, wo <m>a, b, r</m> reelle Zahlen sind, einen komplexen Wert, der durch einen Punkt des Einheitskreises in der <em>Gaußischen komplexen Zahlenebene</em> repräsentiert wird, so ist <m>x</m> <em>reell</em>.<!-- Original: footnote *), page 192 --><fn xml:id="mohrmann-1918-fn-mohrmann-185">Vgl. Mohrmann, a. a. O. S. 185.<!-- XREF: outside this book (Mohrmann, Über eine besondere Klasse von Linienkomplexen, Math. Zeitschrift 2 (1918), S. 185) --></fn> Sind daher zwei der drei gegebenen Geraden <m>g_1, g_2, g_3</m> konjugiert-imaginär, während die dritte reell ist, so sind zwei der in Frage stehenden linearen Kongruenzen <em>reell</em> und zwar <em>hyperbolisch</em>, während die übrigen vier imaginär bleiben. Der von uns gewählte Ansatz bringt diese Tatsache übrigens auch unmittelbar zum Ausdruck: In der ersten Gruppe der letzten Formeln <xref ref="mohrmann-1918-eq-18a" text="custom">(18a)</xref> sind die Parameter der Geraden <m>h</m> <em>rein imaginär</em>, während von den Parametern der gegebenen Geraden zwei entgegengesetzt gleich sind und einer den Wert 0 hat. Durch Multiplikation sämtlicher Werte mit der imaginären Einheit <m>i</m> ergibt sich daher
+                    <md>
+                        <mrow>\amp \left( g_1 \, g_2 \, g_3 \, \left\{ \begin{matrix} h_3' \\ h_3' \end{matrix} \right. \right) = \bigl( i, -i, 0, -2 \mp \sqrt{3} \bigr) = \frac{i}{\varepsilon}, \ \frac{i}{\varepsilon^2}</mrow>
+                        <mrow>\text{und} \quad \amp \left( g_1 \, g_2 \, g_3 \, \left\{ \begin{matrix} h_3'' \\ h_3'' \end{matrix} \right. \right) = \bigl( i, -i, 0, +2 \mp \sqrt{3} \bigr) = \frac{\varepsilon}{i}, \ \frac{\varepsilon^2}{i},</mrow>
+                    </md>
+                    wo wieder <m>\varepsilon</m> eine imaginäre dritte Einheitswurzel bedeutet.
+                </p>
+                <p>
+                    Die vier Werte der zwölf Doppelverhältnisse <xref ref="mohrmann-1918-eq-18a" text="custom">(18)</xref> mit dem absoluten Betrage 1 sind nun, wie leicht ersichtlich, gerade die <em>vier primitiven zwölften Einheitswurzeln</em>.<!-- "vier primitiven" is set in spaced italic. --> Wirft man die Geraden <m>g_1, g_2</m> in die isotropen (absoluten) Erzeugenden einer rotatorischen Regelschar (zweiter Ordnung), so ergibt sich daraus sofort die <em>geometrische Interpretation</em>. Bezeichnet man nämlich mit <m>G, H</m> wieder die Schnittpunkte der Erzeugenden <m>g, h</m> der Regelschar mit der Kehlkreisebene <m>E</m> ihrer Trägerfläche <m>\varphi</m>, und weist man den Erzeugenden <m>g, h</m> bzw. den Punkten <m>G, H</m> als Parameter die
+                    <!-- page 193 (PDF 197) -->
+                    trigonometrischen Tangenten der Winkel zu, welche die die Punkte <m>G</m> und <m>H</m> aus dem reellen Punkte <m>G_3</m> projizierenden Geraden mit der Tangente des Kehlkreises <m>k</m> in <m>G_3</m> bilden, so ist:
+                    <md>
+                        <mrow>\amp \left( g_1 \, g_2 \, g_3 \, \left\{ \begin{matrix} h_3' \\ h_3' \end{matrix} \right. \right) = (-i, i, 0, \mathrm{tg}\,\varphi') = \frac{\varepsilon}{i}, \ \frac{\varepsilon^2}{i}</mrow>
+                        <mrow>\text{und} \quad \amp \left( g_1 \, g_2 \, g_3 \, \left\{ \begin{matrix} h_3'' \\ h_3'' \end{matrix} \right. \right) = (-i, i, 0, \mathrm{tg}\,\varphi'') = \frac{i}{\varepsilon}, \ \frac{i}{\varepsilon^2}.</mrow>
+                    </md>
+                    Nun ist aber allgemein:
+                    <md>
+                        <mrow>(-i, i, 0, \mathrm{tg}\,\varphi) = \cos 2\varphi + i \sin 2\varphi,</mrow>
+                    </md>
+                    woraus sich unmittelbar für die gesuchten Winkel <m>\varphi', \varphi''</m> die Gleichungen ergeben:
+                    <md>
+                        <mrow xml:id="mohrmann-1918-eq-19">\left\{ \begin{aligned} 2\varphi' \amp = \frac{\pi}{6}, \ \frac{5\pi}{6}; \\ 2\varphi'' \amp = \frac{11\pi}{6}, \ \frac{7\pi}{6}. \end{aligned} \right. \tag{19}</mrow>
+                    </md>
+                </p>
+                <p>
+                    Beachtet man noch (s. <xref ref="mohrmann-1918-fig-1" text="custom">Fig.</xref>), daß der Sehntangentenwinkel am Kreis halb so groß ist wie der zugehörige Zentriwinkel, so ist die Lage der gesuchten Leitgeraden <m>h</m> evident: Ihre Schnittpunkte mit dem Kehlkreis <m>k</m> sind genau die den vier primitiven zwölften Einheitswurzeln entsprechenden Kreisteilungspunkte, den Schnittpunkt der reellen festen Geraden <m>g_3</m> mit dem Kehlkreis als Ausgangspunkt <m>(+1)</m> gerechnet. Paare bilden dabei die Geraden <m>h</m>, für welche das Produkt der komplexen Doppelverhältnisse gleich <m>-1</m> ist. Zusammenfassend erhält man den folgenden
+                </p>
+            
+            <!-- Original: Satz 6, page 193 -->
+            <theorem xml:id="mohrmann-1918-satz-6">
+                <statement>
+                    <p>
+                        Außer der Mannigfaltigkeit von <m>\infty^3</m> Geraden des <xref ref="mohrmann-1918-satz-5" text="custom">5.</xref> Satzes gibt es noch <m>\infty^2</m> jener Mannigfaltigkeit nicht angehörende Gerade <m>g</m>, deren Graßmannsche Doppelverhältnisse mit drei festen Geraden <m>g_1, g_2, g_3</m> ebenfalls drei und nur drei verschiedene Werte haben. Diese Werte sind:
+                        <md>
+                            <mrow>-1, \ +i, \ -i \qquad (i = \sqrt{-1}).</mrow>
+                        </md>
+                        Die Geraden <m>g</m> erfüllen sechs lineare Kongruenzen, deren zwölf Leitgeraden der Regelschar <m>(g_1 g_2 g_3)</m> angehören. Die Kongruenzen gruppieren sich zu drei Paaren derart, daß die vier Leitgeraden eines Paares mit den gegebenen Geraden <m>g_1, g_2, g_3</m> bei passend, aber für ein Paar fest gewählter Reihenfolge gewöhnliche Doppelverhältnisse bilden, die gleich den vier <em>primitiven</em><!-- Original: footnote *), page 193 --><fn xml:id="mohrmann-1918-fn-andere-wurzeln">Die anderen zwölften Einheitswurzeln haben für unsere Frage keine Bedeutung.</fn> zwölften Einheitswurzeln sind. Die Paarung der Leitgeraden einer Kongruenz ist dadurch charakterisiert, daß das Produkt der ihnen zugeordneten Doppelverhältnisse <m>-1</m> sein muß. Sind die Geraden <m>g_1, g_2, g_3</m> reell, so sind sämtliche sechs Kongruenzen imaginär. Sind hingegen zwei der festen Geraden <m>g_1</m> und <m>g_2</m> konjugiert-imaginär, während die dritte <m>g_3</m> reell ist, so
+                        <!-- page 194 (PDF 198) -->
+                        sind zwei der sechs Kongruenzen reell und zwar <em>hyperbolisch</em>. Wirft man die beiden konjugiert-imaginären Geraden in die absoluten (isotropen) Geraden einer rotatorischen Regelschar, so ist die Lage der reellen Leitgeraden dieser Kongruenzen dadurch charakterisiert, daß ihre Schnittpunkte mit dem Kehlkreis der Trägerfläche jener Regelschar die Kreisteilungspunkte sind, die den vier primitiven zwölften Einheitswurzeln entsprechen, wobei als Nullpunkt <m>(x + iy = +1)</m> der Schnittpunkt <m>G_3</m> mit der reellen Geraden <m>g_3</m> zu nehmen ist, und die Punkte eines Paares so zu wählen sind, daß sie mit dem Punkte <m>G_3</m> auf einem Kreisbogen liegen, der kleiner als ein Halbkreis ist.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: "B." (spaced type, centred) -->
+        <subsection xml:id="mohrmann-1918-part-5-b">
+            <title>Die Doppelverhältnisse haben zwei verschiedene Werte. Fünf lineare Kongruenzen (zwei Fälle)</title>
+
+            <!-- Original: 13. -->
+                <p xml:id="mohrmann-1918-art-13">
+                    13. Nunmehr sind die Kongruenzen von Geraden zu bestimmen, deren Graßmannsche Doppelverhältnisse mit drei festen Geraden nur zwei verschiedene Werte annehmen.
+                </p>
+                <p>
+                    Da sind, wie wir schon wissen, in der Abbildung unseres ersten Satzes zunächst die absoluten Punkte der Ebene <m>E</m>, die den Kreisen <m>q</m>
+                    <md>
+                        <mrow>\left\{ \begin{aligned} VW - U^2 \amp = 0 \\ WU - V^2 \amp = 0 \\ UV - W^2 \amp = 0 \end{aligned} \right.</mrow>
+                    </md>
+                    gemeinsam angehören. Sie liegen aber auch auf dem Fundamentalkreise <m>k</m> <xref ref="mohrmann-1918-eq-5" text="custom">(5)</xref>. Ihnen entsprechen daher zwei <em>spezielle</em> lineare Kongruenzen. Für die Werte der Doppelverhältnisse findet man ohne weiteres
+                    <md>
+                        <mrow xml:id="mohrmann-1918-eq-20">D_1 = D_2 = D_3 = \varepsilon, \quad D_1' = D_2' = D_3' = \varepsilon^2, \tag{20}</mrow>
+                    </md>
+                    wo <m>\varepsilon</m> wieder eine der beiden imaginären dritten Einheitswurzeln bedeutet. Hier herrscht also wieder <em>vollkommene Analogie</em> zu dem entsprechenden Falle <em>im binären Gebiet</em>.
+                </p>
+            
+            <!-- Original: 14. -->
+                <p xml:id="mohrmann-1918-art-14">
+                    14. Es kommt aber für die Graßmannschen Doppelverhältnisse auch hier noch ein weiterer Fall hinzu. Er ist den (reellen) gemeinsamen Schnittpunkten der Geraden <m>p</m> und <m>t</m> zugeordnet (die auch den Kreisen <m>q</m> angehören). Für die Koordinaten dieses Schnittpunktsystems hat man:
+                    <md>
+                        <mrow xml:id="mohrmann-1918-eq-21">U : V : W = \left\{ \begin{array}{rrr} 1 \amp 1 \amp -1 \\ 1 \amp -1 \amp 1 \\ -1 \amp 1 \amp 1. \end{array} \right. \tag{21}</mrow>
+                    </md>
+                    <!-- A speck stands before the last 1 of the third row; ignored. -->
+                    Die Berührungspunkte der Tangenten aus diesen Punkten mit <m>k</m> sind, wie sich aus einer ganz einfachen elementargeometrischen Betrachtung ergibt, gerade die reellen Schnittpunkte der Kreise <m>q</m> mit <m>k</m>. (Ihnen entsprechen also parabolische lineare Kongruenzen in den quadratischen Komplexen
+                    <!-- page 195 (PDF 199) -->
+                    des <xref ref="mohrmann-1918-satz-4" text="custom">vierten Satzes</xref>.) Man findet, indem man etwa die Schnittpunkte des Kreises <m>q_3</m>
+                    <md>
+                        <mrow>UV - W^2 = 0</mrow>
+                    </md>
+                    vom Radius <m>r</m> mit dem Kreise <m>k</m> <xref ref="mohrmann-1918-eq-5" text="custom">(5)</xref> vom Radius <m>\varrho</m> aus <m>G_3</m> projiziert, wegen
+                    <md>
+                        <mrow>\cos 2\varphi = \frac{\varrho}{2r} = \frac{1}{4}; \quad \sin 2\varphi = \pm \frac{1}{4}\sqrt{15}</mrow>
+                    </md>
+                    und mithin:
+                    <md>
+                        <mrow>\mathrm{tg}\,\varphi = \frac{\sin 2\varphi}{1 + \cos 2\varphi} = \pm \frac{1}{5}\sqrt{15}</mrow>
+                    </md>
+                    <md>
+                        <mrow xml:id="mohrmann-1918-eq-22a">\begin{aligned} \left( g_1 \, g_2 \, g_3 \, \left\{ \begin{matrix} h_3 \\ h_3 \end{matrix} \right. \right) \amp = \Bigl( \sqrt{3}, -\sqrt{3}, 0, \pm \frac{1}{5}\sqrt{15} \Bigr) \\ \amp = \Bigl( 1, -1, 0, \pm \frac{1}{5}\sqrt{5} \Bigr) = \frac{3 \pm \sqrt{5}}{2}, \end{aligned} \tag{22a}</mrow>
+                    </md>
+                    woraus sich durch zyklische Vertauschung die weiteren Gleichungspaare ergeben:
+                    <md>
+                        <mrow xml:id="mohrmann-1918-eq-22b">\left\{ \begin{aligned} \amp \left( g_1 \, g_2 \, g_3 \, \left\{ \begin{matrix} h_1 \\ h_1 \end{matrix} \right. \right) = \frac{1 \pm \sqrt{5}}{2}, \\ \amp \left( g_1 \, g_2 \, g_3 \, \left\{ \begin{matrix} h_2 \\ h_2 \end{matrix} \right. \right) = \frac{-1 \pm \sqrt{5}}{2}, \end{aligned} \right. \tag{22b}</mrow>
+                    </md>
+                    wo wiederum die Indizes der <m>h</m> die Symmetrie der Lage zu der mit dem gleichen Index versehenen Geraden <m>g</m> kennzeichnen. Die Paarung der Geraden <m>h</m> (unter den drei möglichen) ist dabei, drei reelle Geraden <m>g_1, g_2, g_3</m> vorausgesetzt, geometrisch dadurch charakterisiert, daß zwischen je zwei Elementen eines Paares immer zwei Elemente der übrigen Paare liegen. Man hat also für die Paarung das Schema:
+                    <md>
+                        <mrow>\cdots, h_3, g_1, h_2, h_1, g_2, h_3, h_2, g_3, h_1, \cdots</mrow>
+                    </md>
+                    Sind zwei der drei festen Geraden <m>g_1, g_2, g_3</m> konjugiert-imaginär, so hat das Schema natürlich keinen Sinn mehr. In diesem Falle sind auch zwei der in Frage stehenden Kongruenzen imaginär; eine jedoch, die dem reellen Element zugeordnete, ist <em>reell</em> und zwar <em>elliptisch</em>. Man findet nämlich:
+                    <md>
+                        <mrow xml:id="mohrmann-1918-eq-22c">\begin{aligned} \left( g_1 \, g_2 \, g_3 \, \left\{ \begin{matrix} h_3 \\ h_3 \end{matrix} \right. \right) \amp = \Bigl( 1, -1, 0, \pm \frac{1}{5}\sqrt{5} \Bigr) \\ \amp = \Bigl( i, -i, 0, \pm \frac{i}{5}\sqrt{5} \Bigr) = \frac{3 \pm \sqrt{5}}{2}, \end{aligned} \tag{22c}</mrow>
+                    </md>
+                    d. h. die dem reellen Element <m>g_3</m> zugeordneten Geraden <m>h_3</m> sind <em>konjugiert-imaginär</em>, was für die anderen, wie man aus den Gleichungspaaren <xref ref="mohrmann-1918-eq-22b" text="custom">(22b)</xref> leicht erkennt, natürlich nicht der Fall ist. Zusammenfassend ergibt sich der
+                </p>
+            
+            <!-- Original: Satz 7, page 195 -->
+            <theorem xml:id="mohrmann-1918-satz-7">
+                <statement>
+                    <p>
+                        Sollen die sechs Graßmannschen Doppelverhältnisse zwei und nur zwei voneinander verschiedene Werte annehmen, so sind diese notwendig entweder gleich <m>\varepsilon</m> und <m>\varepsilon^2</m>, wo <m>\varepsilon</m> eine imaginäre dritte Einheitswurzel bedeutet, oder aber <xref ref="mohrmann-1918-eq-21" text="custom">(21)</xref> gleich <m>+1</m> und <m>-1</m>. Im ersten Falle erfüllen die zu drei
+                        <!-- page 196 (PDF 200) -->
+                        festen Gerade<!-- As printed: "Gerade"; the construction asks for "Geraden". --> <m>g_1, g_2, g_3</m> gehörigen Geraden <m>g</m> zwei spezielle lineare Kongruenzen<!-- Original: footnote *), page 196 --><fn xml:id="mohrmann-1918-fn-gemeinsam">Diese gehören den drei quadratischen Komplexen des <xref ref="mohrmann-1918-satz-4" text="custom">4.</xref> Satzes gemeinsam an.</fn>, deren Leitgeraden von dem Hesseschen Paar zu <m>g_1, g_2, g_3</m> in der Regelschar <m>(g_1 g_2 g_3)</m> gebildet werden, und deren Strahlen Tangenten der Trägerfläche dieser Regelschar sind. Im zweiten Falle existieren drei nichtspezielle lineare Kongruenzen von Geraden, deren Leitgeradenpaare mit den festen Geraden <m>g_1, g_2, g_3</m> bei passend, aber für ein Paar fest gewählter Reihenfolge gewöhnliche Doppelverhältnisse vom Wert <m>\frac{3 \pm \sqrt{5}}{2}</m> bilden. Sind die drei Geraden reell, so sind die Kongruenzen hyperbolisch; sind zwei von ihnen konjugiert-imaginär, während die dritte reell ist, so ist nur eine Kongruenz reell und zwar elliptisch. In jedem Falle können die Leitgeradenpaare auch dadurch charakterisiert werden, daß sie die Achsen der speziellen linearen Kongruenzen sind, die je nur <em>einem</em> der drei quadratischen Komplexe des <xref ref="mohrmann-1918-satz-4" text="custom">vierten Satzes</xref> angehören.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: "C." (spaced type, centred) -->
+        <subsection xml:id="mohrmann-1918-part-5-c">
+            <title>Sämtliche Doppelverhältnisse sind einander gleich. Eine lineare Kongruenz</title>
+
+            <!-- Original: 15. -->
+                <p xml:id="mohrmann-1918-art-15">
+                    15. Die Frage endlich, ob und wann die sechs Graßmannschen Doppelverhältnisse von vier geraden Linien im Raum nur einen Wert annehmen können, ist rasch beantwortet. Unsere <xref ref="mohrmann-1918-fig-1" text="custom">Figur</xref> gibt die Antwort ebenso unmittelbar wie die Gleichungen <xref ref="mohrmann-1918-eq-3" text="custom">(3)</xref> in dem
+                </p>
+            
+            <!-- Original: Satz 8, page 196 -->
+            <theorem xml:id="mohrmann-1918-satz-8">
+                <statement>
+                    <p>
+                        Alle Geraden <m>g</m>, die mit drei festen zueinander windschiefen Geraden <m>g_1, g_2, g_3</m> Graßmannsche Doppelverhältnisse bilden, die nur einen bestimmten Wert haben (der dann notwendig 1 ist), erfüllen eine nicht spezielle lineare Kongruenz, deren Leitgeraden von dem Hesseschen Paar der gegebenen Geraden in der durch diese bestimmten Regelschar zweiter Ordnung gebildet werden. Sind die gegebenen Geraden reell, so ist die Kongruenz elliptisch; sind zwei von ihnen konjugiert-imaginär, während die dritte reell ist, so ist die Kongruenz hyperbolisch.
+                    </p>
+                </statement>
+            </theorem>
+
+            <!-- Original: 16. -->
+                <p xml:id="mohrmann-1918-art-16">
+                    16. Die Erzeugenden aller Hyperboloide des Büschels <m>(\lambda)</m> mit der Gleichung (in rechtwinkligen kartesischen Koordinaten <m>x, y, z</m>):
+                    <md>
+                        <mrow>(\lambda) \equiv (x^2 + y^2) - \lambda^2 (z^2 + c^2) = 0</mrow>
+                    </md>
+                    bilden zwei miteinander verbundene rechts- und linksgewundene elliptische lineare Kongruenzen.<!-- Original: footnote **), page 196 --><fn xml:id="mohrmann-1918-fn-klein">Vgl. Klein, <pubtitle>Vorlesungen über Nicht-Euklidische Geometrie</pubtitle> II (1892), S. 33.</fn> Zu unserem <xref ref="mohrmann-1918-satz-8" text="custom">8.</xref> Satze ergibt sich daher leicht das
+                </p>
+            
+            <!-- Original: unnumbered "Korollar:" (spaced), page 196 -->
+            <corollary xml:id="mohrmann-1918-korollar">
+                <statement>
+                    <p>
+                        Alle Geraden <m>g</m> eines Umdrehungs-Strahlennetzes (einer rotatorischen, elliptischen, linearen Kongruenz) bilden mit irgend drei zur Achse des Netzes symmetrisch gelegenen Strahlen des verbundenen Netzes Graßmannsche Doppelverhältnisse, deren sämtliche Werte 1 sind.
+                    </p>
+                </statement>
+            </corollary>
+
+            <!-- page 197 (PDF 201) -->
+            <!-- Original: 17. -->
+                <p xml:id="mohrmann-1918-art-17">
+                    17. Wir vermerken endlich noch, daß für die Treffgeraden <em>einer</em> der drei festen Geraden <m>g_1, g_2, g_3</m> <em>ein</em> Graßmannsches Doppelverhältnis 0 wird, so daß für die <m>\infty^2</m> Treffgeraden <em>zweier</em> der Geraden <m>g_1, g_2, g_3</m> <em>zwei</em>, für die Erzeugenden der Regelschar <m>[g_1 g_2 g_3]</m> <em>sämtliche Doppelverhältnisse unbestimmt</em> werden. Für die Erzeugenden der Regelschar <m>(g_1 g_2 g_3)</m> hingegen, soweit diese sich nicht mit <m>g_1, g_2, g_3</m> in parabolischer, harmonischer oder äquianharmonischer Lage (<xref ref="mohrmann-1918-art-4" text="custom">Nr. 4</xref>) befinden, sind <em>sämtliche Doppelverhältnisse endlich und voneinander verschieden</em>.
+                </p>
+                    </subsection>
+    </section>
+
+    <conclusion>
+        <!-- Original: unnumbered heading "Schluß." (bold, centred), followed by article 18. PreTeXt allows no title on a chapter's conclusion, nor a titled paragraphs inside it, so the heading word is not printed (as for the Einleitung; see notes). -->
+            <!-- Original: 18. (bold run-in number) -->
+            <p xml:id="mohrmann-1918-art-18">
+                18. Zum Schluß geben wir eine <em>tabellarische Übersicht</em> über die möglichen Wertsysteme der Graßmannschen Doppelverhältnisse von vier Geraden, wenn diese weniger als sechs verschiedene endliche Werte haben. Dabei gibt <m>A</m> die Anzahl der Werte an, während <m>c</m> eine willkürliche Konstante, <m>i</m> die imaginäre Einheit und <m>\varepsilon</m> eine imaginäre dritte Einheitswurzel bedeutet. Die letzte Kolonne enthält eine Angabe über die den einzelnen Wertsystemen entsprechenden zu drei festen Geraden kovarianten Komplexe und Kongruenzen. Die beste Übersicht über die Verteilung der Leitgeraden dieser Kongruenzen (in der Regelschar <m>(g_1 g_2 g_3)</m>) sowie derjenigen, die die genannten Komplexe erzeugen, gibt unsere Figur (<xref ref="mohrmann-1918-fig-1" text="custom">S. 187</xref>), ausgenommen für den Fall (IV), der Teildurchschnitt von (I) und (II), nicht aber Spezialfall von (III) ist, und dessentwegen wir auf unseren <xref ref="mohrmann-1918-satz-6" text="custom">sechsten Satz</xref> verweisen müssen:
+            </p>
+            <!-- Original: uncaptioned table, ruled; a double rule under row (III). -->
+            <tabular>
+                <col right="minor"/>
+                <col halign="center" right="minor"/>
+                <col halign="center"/>
+                <col halign="center"/>
+                <col halign="center" right="minor"/>
+                <col halign="center"/>
+                <col halign="center"/>
+                <col halign="center" right="minor"/>
+                <col/>
+                <row bottom="minor">
+                    <cell/>
+                    <cell><m>A</m></cell>
+                    <cell><m>D_k</m></cell>
+                    <cell><m>D_l</m></cell>
+                    <cell><m>D_m</m></cell>
+                    <cell><m>D_k'</m></cell>
+                    <cell><m>D_l'</m></cell>
+                    <cell><m>D_m'</m></cell>
+                    <cell><m>(k \neq l \neq m = 1, 2, 3)</m></cell>
+                </row>
+                <row>
+                    <cell>(I)</cell>
+                    <cell>5</cell>
+                    <cell><m>-1</m></cell>
+                    <cell><m>c</m></cell>
+                    <cell><m>-\frac{1}{c}</m></cell>
+                    <cell><m>-1</m></cell>
+                    <cell><m>\frac{1}{c}</m></cell>
+                    <cell><m>-c</m></cell>
+                    <cell>3 lineare Komplexe <m>p</m></cell>
+                </row>
+                <row>
+                    <cell>(II)</cell>
+                    <cell>4</cell>
+                    <cell><m>c</m></cell>
+                    <cell><m>c</m></cell>
+                    <cell><m>\frac{1}{c^2}</m></cell>
+                    <cell><m>\frac{1}{c}</m></cell>
+                    <cell><m>\frac{1}{c}</m></cell>
+                    <cell><m>c^2</m></cell>
+                    <cell>3 quadratische Komplexe <m>q</m></cell>
+                </row>
+                <row bottom="major">
+                    <cell>(III)</cell>
+                    <cell>3</cell>
+                    <cell><m>1</m></cell>
+                    <cell><m>c</m></cell>
+                    <cell><m>\frac{1}{c}</m></cell>
+                    <cell><m>1</m></cell>
+                    <cell><m>\frac{1}{c}</m></cell>
+                    <cell><m>c</m></cell>
+                    <cell>3 lineare Komplexe <m>t</m></cell>
+                </row>
+                <row>
+                    <cell>(IV)</cell>
+                    <cell>3</cell>
+                    <cell><m>-1</m></cell>
+                    <cell><m>+i</m></cell>
+                    <cell><m>+i</m></cell>
+                    <cell><m>-1</m></cell>
+                    <cell><m>+i</m></cell>
+                    <cell><m>+i</m><!-- As printed: row (IV) shows "+i" in all four places; by (16) the values are ∓i, ∓i, ±i, ±i (a lower bar of ± may be lost in the print). --></cell>
+                    <cell>6 lineare Kongruenzen</cell>
+                </row>
+                <row>
+                    <cell>(V)</cell>
+                    <cell>2</cell>
+                    <cell><m>\varepsilon</m></cell>
+                    <cell><m>\varepsilon</m></cell>
+                    <cell><m>\varepsilon</m></cell>
+                    <cell><m>\varepsilon^2</m></cell>
+                    <cell><m>\varepsilon^2</m></cell>
+                    <cell><m>\varepsilon^2</m></cell>
+                    <cell>2 spezielle l. Kongruenzen</cell>
+                </row>
+                <row>
+                    <cell>(VI)</cell>
+                    <cell>2</cell>
+                    <cell><m>1</m></cell>
+                    <cell><m>-1</m></cell>
+                    <cell><m>-1</m></cell>
+                    <cell><m>1</m></cell>
+                    <cell><m>-1</m></cell>
+                    <cell><m>-1</m></cell>
+                    <cell>3 lineare Kongruenzen</cell>
+                </row>
+                <row>
+                    <cell>(VII)</cell>
+                    <cell>1</cell>
+                    <cell><m>1</m></cell>
+                    <cell><m>1</m></cell>
+                    <cell><m>1</m></cell>
+                    <cell><m>1</m></cell>
+                    <cell><m>1</m></cell>
+                    <cell><m>1</m></cell>
+                    <cell>1 lineare Kongruenz.</cell>
+                </row>
+            </tabular>
+            <p>
+                Karlsruhe i. B., d. 27. Februar 1918.
+            </p>
+            </conclusion>
 </chapter>
