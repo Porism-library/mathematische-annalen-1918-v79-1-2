@@ -1,8 +1,95 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="reye-1918" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 198 (PDF 202) -->
     <title>Die Symmetrieachsen des Nullraums und seines linearen Strahlenkomplexes</title>
+    <!-- Byline as printed: "Von Th. Reye in Straßburg i. E." -->
     <author>Th. Reye</author>
+
     <p>
-        Not yet transcribed (printed pages 198-200).
+        Ein geometrisches Gebilde, z. B. eine Kurve oder Fläche hat eine Gerade <m>u</m> zur Symmetrieachse, wenn seine Punkte, Strahlen und Ebenen durch Spiegelung an <m>u</m> oder durch eine halbe Drehung um <m>u</m> paarweise ineinander übergehen.
+        Es ist sich selbst zugeordnet in dem geschart involutorischen Raum, der die Gerade <m>u</m> und die unendlich ferne Gerade <m>v</m> der zu <m>u</m> normalen Ebenen zu Involutionsachsen hat.
+        Die räumliche Anschauung des Gebildes wird uns durch jede seiner Symmetrieachsen erleichtert.
+        Beispielsweise hat ein Ellipsoid oder Hyperboloid seine drei Hauptachsen, die Schnittstrahlen seiner Symmentrieebenen<!-- As printed: "Symmentrieebenen"; should be "Symmetrieebenen". -->, zu Symmetrieachsen.
+    </p>
+
+    <p>
+        Auch der Nullraum und sein linearer Strahlenkomplex <m>\Gamma</m> haben Symmetrieachsen, und zwar <m>\infty^2</m>, von denen aber bisher nur eine, seine Hauptachse, erkannt zu sein scheint.
+        Zu ihrem Nachweis gelangen wir mit Hilfe folgender Eigenschaften<fn xml:id="reye-1918-fn-1">Vgl. Reye, <pubtitle>Geometrie der Lage</pubtitle> II, 4. Aufl., 1907, 15. Vortrag.<!-- XREF: outside this book (Reye, Geometrie der Lage II, 4. Aufl., 15. Vortrag) --></fn> des Komplexes <m>\Gamma</m>.
+    </p>
+
+    <p>
+        Der lineare Komplex <m>\Gamma</m> besteht aus den <m>\infty^3</m> Strahlen, die in einem Nullraum oder Nullsystem sich selbst zugeordnet sind.
+        Die Korrelation <m>\nu</m> des Nullraums verwandelt jede Ebene <m>\alpha</m> in einen auf <m>\alpha</m> gelegenen <q>Nullpunkt</q> <m>\mathsf{A}</m> und läßt alle Strahlen des Büschels erster Ordnung <m>(\mathsf{A}, \alpha)</m> in Ruhe.
+        Der Komplex <m>\Gamma</m> der für <m>\nu</m> invarianten Strahlen sendet in jede Ebene <m>\alpha</m> und ebenso durch jeden Punkt <m>\mathsf{A}</m> die Strahlen eines Büschels 1. Ordnung.
+        Durch die <m>\infty^3</m> Strahlenbüschel <m>(\mathsf{A}, \alpha)</m> von <m>\Gamma</m> ist jeder Ebene <m>\alpha</m> ihr Nullpunkt <m>\mathsf{A}</m> und jedem Punkte <m>\mathsf{A}</m> seine Nullebene <m>\alpha</m> zugeordnet; der Nullraum und sein linearer Komplex bestimmen sich also gegenseitig.
+        Jeder Gerade <m>g</m> ist durch <m>\Gamma</m> sowohl wie durch die Nullkorrelation <m>\nu</m> eine zu <m>g</m> windschiefe Gerade <m>g_1</m> zugeordnet, sodaß alle mit <m>g</m> und <m>g_1</m> inzidenten
+        <!-- page 199 (PDF 203) -->
+        Strahlen in <m>\Gamma</m> enthalten sind, und jeder mit <m>g</m> inzidente Strahl von <m>\Gamma</m> auch <m>g_1</m> schneidet.
+        Ist <m>g</m> ein Komplexstrahl, so fallen <m>g</m> und <m>g_1</m> zusammen.
+    </p>
+
+    <p>
+        Als Durchmesser und Durchmesserebenen des Nullraums werden die Geraden und Ebenen bezeichnet, die durch <m>\nu</m> je einer unendlich fernen Gerade bzw. je einem unendlich fernen Nullpunkte zugeordnet sind.
+        Sie gehen durch den Nullpunkt der unendlich fernen Ebene; die <m>\infty^2</m> Durchmesser sind also zueinander und zu den Durchmesserebenen parallel.
+        Jede Durchmesserebene enthält einen Büschel paralleler Komplexstrahlen und einen unendlich fernen Strahl von <m>\Gamma</m>.
+        Als die <q>Hauptachse</q> des Nullraums wird der Durchmesser <m>h</m> bezeichnet, der die Nullpunkte aller zu den Durchmessern normalen Ebenen enthält, also der unendlich fernen Gerade <m>h_1</m> dieser Ebenen zugeordnet ist.
+        Der Komplex <m>\Gamma</m> enthält die <m>\infty^2</m> Strahlen, welche die Hauptachse <m>h</m> rechtwinklig schneiden; jeder zu <m>h</m> normale Strahl von <m>\Gamma</m> ist mit <m>h_1</m> und folglich auch mit <m>h</m> inzident.
+    </p>
+
+    <p>
+        Drei windschiefe Strahlen <m>u, v, w</m> des Komplexes <m>\Gamma</m> bestimmen eine sie enthaltende Regelschar zweiten Grades <m>(uvw)</m>.
+        Diese besteht aus <m>\infty^1</m> Komplexstrahlen, weil ihre Leitstrahlen durch die Nullkorrelation <m>\nu</m> paarweise einander zugeordnet sind.
+        In jedem geschart involutorischen Raum, der zwei Strahlen <m>u, v</m> von <m>\Gamma</m> zu Involutionsachsen hat, ist der lineare Komplex <m>\Gamma</m> sich selbst zugeordnet.
+        Denn je zwei durch <m>u, v</m> harmonisch getrennte Strahlen <m>w, w_1</m> liegen mit <m>u</m> und <m>v</m> in einer Regelschar zweiten Grades, und diese besteht, wenn <m>w</m> in <m>\Gamma</m> enthalten ist, aus Komplexstrahlen; die Strahlen von <m>\Gamma</m> sind also<!-- The page shows a dot below the baseline after "also", read as a speck, not a comma. --> paarweise durch <m>u, v</m> harmonisch getrennt.
+        Wenn nun <m>u</m> die Hauptachse <m>h</m> rechtwinklig schneidet, kann für <m>v</m> der unendlich ferne Strahl der zu <m>u</m> normalen Durchmesserebenen angenommen werden; folglich ist <m>u</m> eine Symmetrieachse von <m>\Gamma</m>.
+        Kurz:
+    </p>
+
+    <!-- Original: unheaded italic statement, no number -->
+    <theorem xml:id="reye-1918-thm-1">
+        <statement>
+            <p>
+                Jede der <m>\infty^2</m> Geraden <m>u</m>, welche die Hauptachse <m>h</m> des Nullraums rechtwinklig schneiden, ist eine Symmetrieachse des Nullraumes und seines linearen Komplexes <m>\Gamma</m>.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Aus den Spiegelungen an zweien <m>u, u_1</m> dieser Symmetrieachsen resultiert
+        <ol marker="1.">
+            <li>
+                <p>
+                    eine Verschiebung des Nullraums um die Strecke <m>2d</m> in der Richtung der Hauptachse <m>h</m>, wenn <m>u</m> und <m>u_1</m> mit <m>h</m> in einer Ebene liegen und voneinander den Abstand <m>d</m> haben;
+                </p>
+            </li>
+            <li>
+                <p>
+                    eine Drehung um <m>h</m> durch den Winkel <m>2\varphi</m>, wenn <m>u</m> und <m>u_1</m> sich in einem Punkte von <m>h</m> schneiden und den Winkel <m>\varphi</m> einschließen;
+                </p>
+            </li>
+            <li>
+                <p>
+                    eine Schraubung um <m>h</m>, wenn <m>u</m> und <m>u_1</m> zueinander windschief sind.
+                </p>
+            </li>
+        </ol>
+    </p>
+
+    <p>
+        Der Nullraum und sein Komplex <m>\Gamma</m> sind also auch invariant für die Drehungen um <m>h</m> und die Verschiebungen in der Richtung von <m>h</m>, was bereits Möbius und Giorgini bemerkt haben.
+        Auch die Hauptachse <m>h</m> ist demnach eine Symmetrieachse des Nullraums.
+    </p>
+
+    <!-- page 200 (PDF 204) -->
+    <p>
+        Durch eine halbe Drehung um eine der <m>\infty^2</m> Symmetrieachsen <m>u</m> gehen der Nullraum und <m>\Gamma</m> in sich selbst, ein Punkt <m>\mathsf{A}</m> und seine Nullebene <m>\alpha</m> aber in einen Punkt <m>\mathsf{A}_1</m> und dessen Nullebene <m>\alpha_1</m> über.
+        Bei der Drehung um <m>u</m> bleiben der Abstand <m>r</m> des Punktes <m>\mathsf{A}</m> von der Hauptachse <m>h</m> und der Neigungswinkel <m>\varrho</m> von <m>\alpha</m> gegen <m>h</m> konstant; der Ort von <m>\mathsf{A}_1</m> ist also ein Rotationszylinder vom Radius <m>r</m>, der <m>h</m> zur Rotationsachse hat.
+        Die Nullebenen <m>\alpha_1</m> der Punkte des Zylinders aber bilden mit <m>h</m> den konstanten Winkel <m>\varrho</m>.
+        Ohne Schwierigkeit läßt sich hieraus der Satz von Möbius folgern, daß für jeden Punkt <m>\mathsf{A}_1</m> des Nullraums und seine Nullebene <m>\alpha_1</m> das Produkt <m>r \cdot \operatorname{tang} \varrho</m> konstant ist.
+    </p>
+
+    <!-- Dateline, letterspaced "Straßburg" in the original -->
+    <p>
+        Straßburg, den 22. März 1918.
     </p>
 </chapter>
