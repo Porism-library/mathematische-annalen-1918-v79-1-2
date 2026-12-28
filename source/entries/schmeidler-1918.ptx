@@ -331,7 +331,7 @@
             </p>
 
             <p>
-                Hierzu gehen wir aus von den Gleichungen<fn xml:id="schmeidler-1918-corrected-2">The original prints <m>b_{mr}\mathfrak{z}_r + \cdots + b_{mr}\mathfrak{z}_r</m>, an apparent misprint. The first line of <xref ref="schmeidler-1918-eq-I-14"/> and the matrix <m>(b_{ik})</m> just below begin the row with <m>b_{m1}\mathfrak{z}_1</m>.</fn>
+                Hierzu gehen wir aus von den Gleichungen<fn xml:id="schmeidler-1918-corrected-2">The original prints <m>b_{mr}\mathfrak{z}_r + \cdots + b_{mr}\mathfrak{z}_r</m>, an apparent misprint. The first line of <xref ref="schmeidler-1918-eq-I-14" text="custom">(14)</xref> and the matrix <m>(b_{ik})</m> just below begin the row with <m>b_{m1}\mathfrak{z}_1</m>.</fn>
                 <md>
                     <mrow xml:id="schmeidler-1918-eq-I-14">\left\{\begin{aligned} \mathfrak{x}_1 \amp = \xi_1 + b_{11}\mathfrak{z}_1 + \cdots + b_{1r}\mathfrak{z}_r + \{2\} = g_1(\mathfrak{z}_1, \cdots, \mathfrak{z}_r) \\ \amp \cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots \\ \mathfrak{x}_m \amp = \xi_m + b_{m1}\mathfrak{z}_1 + \cdots + b_{mr}\mathfrak{z}_r + \{2\} = g_m(\mathfrak{z}_1, \cdots, \mathfrak{z}_r), \end{aligned}\right. \tag{14}</mrow>
                 </md>
@@ -351,7 +351,7 @@
                 <md>
                     <mrow xml:id="schmeidler-1918-eq-I-16">\left\{\begin{aligned} \mathfrak{z}_{r+1} \amp = k_1(\mathfrak{z}_1, \cdots, \mathfrak{z}_r) \\ \amp \cdots\cdots\cdots\cdots \\ \mathfrak{z}_m \amp = k_{m-r}(\mathfrak{z}_1, \cdots, \mathfrak{z}_r), \end{aligned}\right. \tag{16}</mrow>
                 </md>
-                worin die Funktionen rechter Hand vom Untergrad <m>\geqq 2</m> sind. Dann sind in den Gleichungen<fn xml:id="schmeidler-1918-corrected-4">The original prints <m>b_{r+1}\mathfrak{z}_1</m>, an apparent misprint. The coefficients in each row of <xref ref="schmeidler-1918-eq-I-17"/> carry two indices, as <m>b_{r+1\,r}\mathfrak{z}_r</m> in the same row does.</fn>
+                worin die Funktionen rechter Hand vom Untergrad <m>\geqq 2</m> sind. Dann sind in den Gleichungen<fn xml:id="schmeidler-1918-corrected-4">The original prints <m>b_{r+1}\mathfrak{z}_1</m>, an apparent misprint. The coefficients in each row of <xref ref="schmeidler-1918-eq-I-17" text="custom">(17)</xref> carry two indices, as <m>b_{r+1\,r}\mathfrak{z}_r</m> in the same row does.</fn>
                 <md>
                     <mrow xml:id="schmeidler-1918-eq-I-17">\left\{\begin{aligned} \mathfrak{x}_1 \amp = \xi_1 + b_{11}\mathfrak{z}_1 + \cdots + b_{1r}\mathfrak{z}_r + \{2\} = h_1(\mathfrak{z}_1, \cdots, \mathfrak{z}_m) \\ \amp \cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots \\ \mathfrak{x}_r \amp = \xi_r + b_{r1}\mathfrak{z}_1 + \cdots + b_{rr}\mathfrak{z}_r + \{2\} = h_r(\mathfrak{z}_1, \cdots, \mathfrak{z}_m) \\ \mathfrak{x}_{r+1} \amp = \xi_{r+1} + b_{r+1\,1}\mathfrak{z}_1 + \cdots + b_{r+1\,r}\mathfrak{z}_r + \mathfrak{z}_{r+1} = h_{r+1}(\mathfrak{z}_1, \cdots, \mathfrak{z}_m) \\ \amp \cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots \\ \mathfrak{x}_m \amp = \xi_m + b_{m1}\mathfrak{z}_1 + \cdots + b_{mr}\mathfrak{z}_r + \mathfrak{z}_m = h_m(\mathfrak{z}_1, \cdots, \mathfrak{z}_m) \end{aligned}\right. \tag{17}</mrow>
                 </md>
@@ -604,7 +604,7 @@
         </p>
 
         <p>
-            Es ergibt sich daher<fn xml:id="schmeidler-1918-corrected-7">The original prints <m>r_\alpha s_\gamma</m>, an apparent misprint. The sum runs over <m>\alpha + \beta = \gamma</m>, and the next line and <xref ref="schmeidler-1918-eq-II-14"/> have <m>r_\alpha s_\beta</m>.</fn>
+            Es ergibt sich daher<fn xml:id="schmeidler-1918-corrected-7">The original prints <m>r_\alpha s_\gamma</m>, an apparent misprint. The sum runs over <m>\alpha + \beta = \gamma</m>, and the next line and <xref ref="schmeidler-1918-eq-II-14" text="custom">(14)</xref> have <m>r_\alpha s_\beta</m>.</fn>
             <md>
                 <mrow>l_\gamma \amp = \sum_{\alpha + \beta = \gamma} (\varphi(m, \alpha) \varphi(n, \beta) - r_\alpha s_\beta)</mrow>
                 <mrow>\amp = \varphi(m + n, \gamma) - \sum_{\alpha + \beta = \gamma} r_\alpha s_\beta.</mrow>
