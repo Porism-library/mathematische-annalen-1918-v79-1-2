@@ -1,0 +1,62 @@
+entry: mohrmann-1918
+decisions:
+  - pdf_page: 186
+    where: "display (3), third line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: "D_2' \\amp = \\frac{V}{U}"
+    corrected: "D_3' \\amp = \\frac{V}{U}"
+    prints: "$D_2' = \\frac{V}{U}$"
+    means: "$D_3' = \\frac{V}{U}$"
+    reason: "The line defines the reciprocal of $D_3$, $D_2'$ is already defined in the line above, and [[mohrmann-1918-eq-4]] uses $D_3'$."
+    note: "the zoom shows the same subscript 2 as the line above (the 3 of D_3 in the same line looks different); V/U = 1/D_3 and (4) force D_3'. The old 'as printed' comment was removed. Left as printed: a second reviewer does not read the page so (In the 400 dpi photograph the subscript in the third line of (3) is a 3: it has the same rounded, open-bottomed shape as the 3 in D_3 and 1/D_3 on that line, and not the flat-based 2 of D_2' in the line above. The page prints D_3' = V/U = 1/D_3, which is right (D_3' = 1/D_3, and (4) and the text use D_1', D_2', D_3'). The D_2' is a slip in the transcription, not a misprint in the original. The source should read D_3' there, with no corrected-misprint footnote)."
+    reading: 1
+    reader_note: The original prints $D_2' = \frac{V}{U}$, perhaps a misprint for $D_3' = \frac{V}{U}$. The line defines the reciprocal of $D_3$, $D_2'$ is already defined in the line above, and [[mohrmann-1918-eq-4]] uses $D_3'$.
+  - pdf_page: 188
+    where: "footnote *) to Satz 1 (printed page 184)"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: "Vg. Study"
+    corrected: "Vgl. Study"
+    prints: '"Vg."'
+    means: '"Vgl."'
+    note: "the zoom shows 'Vg.' clearly; every other such footnote has 'Vgl.'. The old 'as printed' comment was removed; the CORRECTED comment stands after the footnote."
+  - pdf_page: 190
+    where: "Satz 2, 'und sind, speziell, wenn'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "the zoom shows a comma after 'sind'; added"
+  - pdf_page: 191
+    where: "figure 1, image description"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "the description first gave the vertex labels wrongly and then correctly; the drawing shows I top, II lower right, III lower left, and the description now says only that"
+  - pdf_page: 200
+    where: "Satz 7, first line of printed page 196"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: "festen Gerade<!-- CORRECTED 2 -->"
+    corrected: "festen Geraden<!-- CORRECTED 2 -->"
+    prints: '"festen Gerade"'
+    means: '"festen Geraden"'
+    note: "the zoom shows 'Gerade'; after 'zu drei festen' the dative plural must be 'Geraden'. The printed string includes the marker comment because 'festen Gerade' alone is a substring of the many 'festen Geraden'. The old 'as printed' comment was replaced by the marker. Left as printed: the correction changes markup, not only what is printed."
+  - pdf_page: 201
+    where: "closing table, row (IV)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["+", "\\pm"]
+    note: "the archive's full-size photograph (zooms r4-dl-dm, r4-dlp-dmp, r4-dl-big, r4-dmp-big) shows a faint but distinct bar in all four cells, as wide as the crossbar of the +: below it for D_l and D_m (±i), above it for D_l' and D_m' (∓i). The shapes match the clear ∓ and ± of display (16) on PDF p. 195 (zooms p195-eq16-mp3, p195-eq16-pm3), and differ from the plain + of the header (zoom p201-header-plus, which shows ≠, as transcribed). The PDF had lost the bars. The cells now read ±i, ±i, ∓i, ∓i (+ had been transcribed for ± in two cells and for ∓ in two).This is consistent: D' = 1/D, and it gives the same pair of value systems as (16), whose ∓, ∓, ±, ± is the same set in the other sign order, so no misprint. The decision rests on the photograph; the mathematics only confirms it. The READING 1 mark, the reader note and the 'as printed' comment were removed."
+summary: "All six findings were checked on the scan and all six are real. Three transcription faults were fixed: a dropped comma in Satz 2, a self-contradictory figure description, and table row (IV), where the full-size photograph shows ±i, ±i, ∓i, ∓i (the PDF had lost the bars). Three slips of the original are marked for correction: D_2' for D_3' in (3), 'Vg.' and 'Gerade'. No questions remain."
