@@ -225,9 +225,8 @@
                         Es sei <m>\mathfrak{M} = \mathfrak{M}(x_1, \cdots, x_m)</m> ein primärer Punktmodul von der Charakteristik <m>h</m>, der im Punkte <m>(\xi_1, \cdots, \xi_m)</m> verschwindet. Dann erhalten wir auf folgende Weise einen äquivalenten, im Punkte <m>(\eta_1, \cdots, \eta_m)</m> verschwindenden Modul:
                     </p>
                     <p>
-                        Wir setzen in die Funktionen von <m>\mathfrak{M}</m> für <m>x_1, \cdots, x_m</m> respektive gewisse Funktionen
+                        Wir setzen in die Funktionen von <m>\mathfrak{M}</m> für <m>x_1, \cdots, x_m</m> respektive gewisse Funktionen<fn xml:id="schmeidler-1918-reading-1">The original prints <m>a_{m1}(y_m - \eta_m)</m>, perhaps a misprint for <m>a_{1m}(y_m - \eta_m)</m>. The first line holds the coefficients <m>a_{11}, \ldots, a_{1m}</m> of <m>g_1</m>, as the last line <m>a_{m1}, \ldots, a_{mm}</m> and the determinant (row index first) show. <url href="https://github.com/Porism-library/mathematische-annalen-1918-v79-1-2/issues/16" visual="the question on GitHub">See the question on GitHub</url></fn>
                         <md>
-                            <!-- As printed: the first line has a_{m1}(y_m - \eta_m) where the last line and the determinant below (row index first) call for a_{1m}. -->
                             <mrow>g_1(y_1 - \eta_1, \cdots, y_m - \eta_m) \amp = \xi_1 + a_{11}(y_1 - \eta_1) + \cdots + a_{m1}(y_m - \eta_m) + \cdots</mrow>
                             <mrow>\amp \cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots</mrow>
                             <mrow>g_m(y_1 - \eta_1, \cdots, y_m - \eta_m) \amp = \xi_m + a_{m1}(y_1 - \eta_1) + \cdots + a_{mm}(y_m - \eta_m) + \cdots</mrow>
@@ -238,10 +237,9 @@
                         </md>
                         von Null verschieden ist, und fügen endlich alle Potenzprodukte <m>(h + 1)^{\text{ter}}</m>
                         <!-- page 64 (PDF 68) -->
-                        Dimension in <m>y_1 - \eta_1, \cdots, y_m - \eta_m</m> hinzu. Der so entstehende Modul
+                        Dimension in <m>y_1 - \eta_1, \cdots, y_m - \eta_m</m> hinzu. Der so entstehende Modul<fn xml:id="schmeidler-1918-corrected-1">The original prints <m>\mathfrak{N}(y_1, \cdots, y_n)</m>, an apparent misprint. Satz IV has only the <m>m</m> variables <m>y_1, \ldots, y_m</m>, as the right-hand side shows.</fn>
                         <md>
-                            <!-- As printed: "y_n" in N(y_1, ..., y_n), where the theorem's variables are y_1, ..., y_m (the subscript reads as n on a 600-dpi zoom). -->
-                            <mrow>\mathfrak{N}(y_1, \cdots, y_n) = \bigl(\mathfrak{M}(g_1(y_1 - \eta_1, \cdots, y_m - \eta_m), \cdots, g_m(y_1 - \eta_1, \cdots, y_m - \eta_m)),</mrow>
+                            <mrow>\mathfrak{N}(y_1, \cdots, y_m) = \bigl(\mathfrak{M}(g_1(y_1 - \eta_1, \cdots, y_m - \eta_m), \cdots, g_m(y_1 - \eta_1, \cdots, y_m - \eta_m)),</mrow>
                             <mrow>\qquad O^{h+1}(y_1 - \eta_1, \cdots, y_m - \eta_m)\bigr)</mrow>
                         </md>
                         ist zu <m>\mathfrak{M}</m> äquivalent.
@@ -333,14 +331,13 @@
             </p>
 
             <p>
-                Hierzu gehen wir aus von den Gleichungen
+                Hierzu gehen wir aus von den Gleichungen<fn xml:id="schmeidler-1918-corrected-2">The original prints <m>b_{mr}\mathfrak{z}_r + \cdots + b_{mr}\mathfrak{z}_r</m>, an apparent misprint. The first line of <xref ref="schmeidler-1918-eq-I-14"/> and the matrix <m>(b_{ik})</m> just below begin the row with <m>b_{m1}\mathfrak{z}_1</m>.</fn>
                 <md>
-                    <!-- As printed: the first term of the last line is "b_{mr}\mathfrak{z}_r", where the pattern of the first line calls for b_{m1}\mathfrak{z}_1. -->
-                    <mrow xml:id="schmeidler-1918-eq-I-14">\left\{\begin{aligned} \mathfrak{x}_1 \amp = \xi_1 + b_{11}\mathfrak{z}_1 + \cdots + b_{1r}\mathfrak{z}_r + \{2\} = g_1(\mathfrak{z}_1, \cdots, \mathfrak{z}_r) \\ \amp \cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots \\ \mathfrak{x}_m \amp = \xi_m + b_{mr}\mathfrak{z}_r + \cdots + b_{mr}\mathfrak{z}_r + \{2\} = g_m(\mathfrak{z}_1, \cdots, \mathfrak{z}_r), \end{aligned}\right. \tag{14}</mrow>
+                    <mrow xml:id="schmeidler-1918-eq-I-14">\left\{\begin{aligned} \mathfrak{x}_1 \amp = \xi_1 + b_{11}\mathfrak{z}_1 + \cdots + b_{1r}\mathfrak{z}_r + \{2\} = g_1(\mathfrak{z}_1, \cdots, \mathfrak{z}_r) \\ \amp \cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots \\ \mathfrak{x}_m \amp = \xi_m + b_{m1}\mathfrak{z}_1 + \cdots + b_{mr}\mathfrak{z}_r + \{2\} = g_m(\mathfrak{z}_1, \cdots, \mathfrak{z}_r), \end{aligned}\right. \tag{14}</mrow>
                 </md>
-                durch die sich die Größen <m>\mathfrak{x}_1, \cdots, \mathfrak{x}_m</m> in <m>\mathfrak{A}</m> darstellen lassen; <m>\{2\}</m> bedeutet dabei eine Größe zweiter Stufe, und die konstanten Glieder rechter Hand sind genau <m>\xi_1, \cdots, \xi_m</m>, weil sowohl <m>\mathfrak{x}_1 - \xi_1, \cdots, \mathfrak{x}_m - \xi_m</m> als auch <m>\mathfrak{z}_1, \cdots, \mathfrak{z}_r</m> Wurzelgrößen sind. Weil nun die Größen <m>\mathfrak{z}_1, \cdots, \mathfrak{z}_r</m> ein Hauptsystem erster Dimension bilden, so folgt
+                durch die sich die Größen <m>\mathfrak{x}_1, \cdots, \mathfrak{x}_m</m> in <m>\mathfrak{A}</m> darstellen lassen; <m>\{2\}</m> bedeutet dabei eine Größe zweiter Stufe, und die konstanten Glieder rechter Hand sind genau <m>\xi_1, \cdots, \xi_m</m>, weil sowohl <m>\mathfrak{x}_1 - \xi_1, \cdots, \mathfrak{x}_m - \xi_m</m> als auch <m>\mathfrak{z}_1, \cdots, \mathfrak{z}_r</m> Wurzelgrößen sind. Weil nun die Größen <m>\mathfrak{z}_1, \cdots, \mathfrak{z}_r</m> ein Hauptsystem erster Dimension bilden, so folgt<fn xml:id="schmeidler-1918-corrected-3">The original prints <m>a_{m1} \cdots a_{mm}</m>, an apparent misprint. The matrix <m>(a_{ik})</m> defining <m>\mathfrak{z}_1, \ldots, \mathfrak{z}_r</m> has the last row <m>a_{r1}, \ldots, a_{rm}</m>, and only an <m>r \times m</m> factor times the <m>m \times r</m> matrix <m>(b_{ik})</m> gives the <m>r</m>-rowed unit matrix on the right.</fn>
                 <md>
-                    <mrow>\begin{pmatrix} a_{11} \amp \cdots \amp a_{1m} \\ \cdot \amp \cdot \amp \cdot \\ a_{m1} \amp \cdots \amp a_{mm} \end{pmatrix} \begin{pmatrix} b_{11} \amp \cdots \amp b_{1r} \\ \cdot \amp \cdot \amp \cdot \\ b_{m1} \amp \cdots \amp b_{mr} \end{pmatrix} = \begin{pmatrix} 1 \amp \cdots \amp 0 \\ \cdot \amp \cdot \amp \cdot \\ 0 \amp \cdots \amp 1 \end{pmatrix},</mrow>
+                    <mrow>\begin{pmatrix} a_{11} \amp \cdots \amp a_{1m} \\ \cdot \amp \cdot \amp \cdot \\ a_{r1} \amp \cdots \amp a_{rm} \end{pmatrix} \begin{pmatrix} b_{11} \amp \cdots \amp b_{1r} \\ \cdot \amp \cdot \amp \cdot \\ b_{m1} \amp \cdots \amp b_{mr} \end{pmatrix} = \begin{pmatrix} 1 \amp \cdots \amp 0 \\ \cdot \amp \cdot \amp \cdot \\ 0 \amp \cdots \amp 1 \end{pmatrix},</mrow>
                 </md>
                 wo rechts die <m>r</m>-reihige Einheitsmatrix steht. Daher ist auch die Matrix <m>(b_{ik})</m> vom Range <m>r</m>, und ohne Beschränkung der Allgemeinheit kann
                 <md>
@@ -354,7 +351,7 @@
                 <md>
                     <mrow xml:id="schmeidler-1918-eq-I-16">\left\{\begin{aligned} \mathfrak{z}_{r+1} \amp = k_1(\mathfrak{z}_1, \cdots, \mathfrak{z}_r) \\ \amp \cdots\cdots\cdots\cdots \\ \mathfrak{z}_m \amp = k_{m-r}(\mathfrak{z}_1, \cdots, \mathfrak{z}_r), \end{aligned}\right. \tag{16}</mrow>
                 </md>
-                worin die Funktionen rechter Hand vom Untergrad <m>\geqq 2</m> sind. Dann sind in den Gleichungen
+                worin die Funktionen rechter Hand vom Untergrad <m>\geqq 2</m> sind. Dann sind in den Gleichungen<fn xml:id="schmeidler-1918-corrected-4">The original prints <m>b_{r+1}\mathfrak{z}_1</m>, an apparent misprint. The coefficients in each row of <xref ref="schmeidler-1918-eq-I-17"/> carry two indices, as <m>b_{r+1\,r}\mathfrak{z}_r</m> in the same row does.</fn>
                 <md>
                     <mrow xml:id="schmeidler-1918-eq-I-17">\left\{\begin{aligned} \mathfrak{x}_1 \amp = \xi_1 + b_{11}\mathfrak{z}_1 + \cdots + b_{1r}\mathfrak{z}_r + \{2\} = h_1(\mathfrak{z}_1, \cdots, \mathfrak{z}_m) \\ \amp \cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots \\ \mathfrak{x}_r \amp = \xi_r + b_{r1}\mathfrak{z}_1 + \cdots + b_{rr}\mathfrak{z}_r + \{2\} = h_r(\mathfrak{z}_1, \cdots, \mathfrak{z}_m) \\ \mathfrak{x}_{r+1} \amp = \xi_{r+1} + b_{r+1\,1}\mathfrak{z}_1 + \cdots + b_{r+1\,r}\mathfrak{z}_r + \mathfrak{z}_{r+1} = h_{r+1}(\mathfrak{z}_1, \cdots, \mathfrak{z}_m) \\ \amp \cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots \\ \mathfrak{x}_m \amp = \xi_m + b_{m1}\mathfrak{z}_1 + \cdots + b_{mr}\mathfrak{z}_r + \mathfrak{z}_m = h_m(\mathfrak{z}_1, \cdots, \mathfrak{z}_m) \end{aligned}\right. \tag{17}</mrow>
                 </md>
@@ -510,9 +507,8 @@
                         <!-- The last row of A reads a_{l1} ... a_{lk}; the first subscript letter is worn and could be taken for 1. -->
                         <mrow>A = \begin{pmatrix} a_{11} \cdots a_{1k} \\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot \\ a_{l1} \cdots a_{lk} \end{pmatrix} \qquad B = \begin{pmatrix} b_{11} \cdots b_{1m} \\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot \\ b_{n1} \cdots b_{nm} \end{pmatrix}</mrow>
                     </md>
-                    zwei rechteckige Matrizen mit konstanten Elementen vom Range <m>r</m> bzw. <m>s</m>. Dann hat die Matrix
+                    zwei rechteckige Matrizen mit konstanten Elementen vom Range <m>r</m> bzw. <m>s</m>. Dann hat die Matrix<fn xml:id="schmeidler-1918-corrected-5">The original prints <m>a_{lk} b_{k1}</m>, an apparent misprint. The last row of each block of <m>A \times B</m> multiplies by the last row <m>b_{n1}, \ldots, b_{nm}</m> of <m>B</m>, as <m>a_{lk} b_{nm}</m> at the end of the same row and <m>a_{l1} b_{n1}</m> in the left block show.</fn>
                     <md>
-                        <!-- The subscript of b in the last entry, a_{lk} b_{n1}, is worn; it could also be read k1 (see notes). -->
                         <mrow>A \times B = \begin{pmatrix} a_{11} b_{11} \cdots a_{11} b_{1m} \amp a_{1k} b_{11} \cdots a_{1k} b_{1m} \\ \cdots\cdots\cdots\cdots \amp \cdots\cdots\cdots\cdots \\ a_{11} b_{n1} \cdots a_{11} b_{nm} \amp a_{1k} b_{n1} \cdots a_{1k} b_{nm} \\ \cdots\cdots\cdots\cdots \amp \cdots\cdots\cdots\cdots \\ a_{l1} b_{11} \cdots a_{l1} b_{1m} \amp a_{lk} b_{11} \cdots a_{lk} b_{1m} \\ \cdots\cdots\cdots\cdots \amp \cdots\cdots\cdots\cdots \\ a_{l1} b_{n1} \cdots a_{l1} b_{nm} \amp a_{lk} b_{n1} \cdots a_{lk} b_{nm} \end{pmatrix}</mrow>
                     </md>
                     den Rang <m>rs</m>.
@@ -602,16 +598,15 @@
             <md>
                 <mrow xml:id="schmeidler-1918-eq-II-13">f_\alpha^{(i)} g_\beta^{(j)} \begin{pmatrix} i = 1, \cdots, r_\alpha \\ j = 1, \cdots, s_\beta \end{pmatrix} \tag{13}</mrow>
             </md>
-            hinzu und wenden den <xref ref="schmeidler-1918-hilfssatz" text="custom">Hilfssatz</xref> auf die Gesamtheit der Formen in <xref ref="schmeidler-1918-eq-II-10" text="custom">(10)</xref><!-- No comma is visible after "(10)" at the end of the line. --> <xref ref="schmeidler-1918-eq-II-11" text="custom">(11)</xref>, <xref ref="schmeidler-1918-eq-II-12" text="custom">(12)</xref> und <xref ref="schmeidler-1918-eq-II-13" text="custom">(13)</xref> an, indem wie<!-- As printed: "wie"; "wir" is meant. --> als Matrix <m>A</m> das Schema der Koeffizienten der Formen <m>\alpha^{\text{ten}}</m> Grades in <m>F_\alpha^{(i)}</m>, <m>f_\alpha^{(i)}</m>, als Matrix <m>B</m> das Schema der Koeffizienten der Formen <m>\beta^{\text{ten}}</m> Grades in <m>G_\beta^{(j)}</m>, <m>g_\beta^{(j)}</m> ansehen. Wir erhalten somit <m>p_\alpha s_\beta + r_\alpha q_\beta + p_\alpha q_\beta + r_\alpha s_\beta</m> linear unabhängige Formen; also sind auch die Formen in <xref ref="schmeidler-1918-eq-II-10" text="custom">(10)</xref>, <xref ref="schmeidler-1918-eq-II-11" text="custom">(11)</xref>, <xref ref="schmeidler-1918-eq-II-12" text="custom">(12)</xref> linear unabhängig, diese sind aber als lineare Verbindungen der Formen <m>\gamma^{\text{ten}}</m> Grades in <xref ref="schmeidler-1918-eq-II-8" text="custom">(8)</xref> und <xref ref="schmeidler-1918-eq-II-9" text="custom">(9)</xref> darstellbar. Im ganzen erhalten wir also, wenn wir diese Schlußweise auf jedes Wertepaar
+            hinzu und wenden den <xref ref="schmeidler-1918-hilfssatz" text="custom">Hilfssatz</xref> auf die Gesamtheit der Formen in <xref ref="schmeidler-1918-eq-II-10" text="custom">(10)</xref><!-- No comma is visible after "(10)" at the end of the line. --> <xref ref="schmeidler-1918-eq-II-11" text="custom">(11)</xref>, <xref ref="schmeidler-1918-eq-II-12" text="custom">(12)</xref> und <xref ref="schmeidler-1918-eq-II-13" text="custom">(13)</xref> an, indem wir<fn xml:id="schmeidler-1918-corrected-6">The original prints <q>wie</q>, an apparent typo.</fn> als Matrix <m>A</m> das Schema der Koeffizienten der Formen <m>\alpha^{\text{ten}}</m> Grades in <m>F_\alpha^{(i)}</m>, <m>f_\alpha^{(i)}</m>, als Matrix <m>B</m> das Schema der Koeffizienten der Formen <m>\beta^{\text{ten}}</m> Grades in <m>G_\beta^{(j)}</m>, <m>g_\beta^{(j)}</m> ansehen. Wir erhalten somit <m>p_\alpha s_\beta + r_\alpha q_\beta + p_\alpha q_\beta + r_\alpha s_\beta</m> linear unabhängige Formen; also sind auch die Formen in <xref ref="schmeidler-1918-eq-II-10" text="custom">(10)</xref>, <xref ref="schmeidler-1918-eq-II-11" text="custom">(11)</xref>, <xref ref="schmeidler-1918-eq-II-12" text="custom">(12)</xref> linear unabhängig, diese sind aber als lineare Verbindungen der Formen <m>\gamma^{\text{ten}}</m> Grades in <xref ref="schmeidler-1918-eq-II-8" text="custom">(8)</xref> und <xref ref="schmeidler-1918-eq-II-9" text="custom">(9)</xref> darstellbar. Im ganzen erhalten wir also, wenn wir diese Schlußweise auf jedes Wertepaar
             <!-- page 73 (PDF 77) -->
             <m>\alpha, \beta</m> mit der Summe <m>\gamma</m> anwenden, <m>\sum\limits_{\alpha + \beta = \gamma} (p_\alpha s_\beta + r_\alpha q_\beta + p_\alpha q_\beta)</m> linear unabhängige Verbindungen der Formen <m>\gamma^{\text{ten}}</m> Grades in <xref ref="schmeidler-1918-eq-II-8" text="custom">(8)</xref> und <xref ref="schmeidler-1918-eq-II-9" text="custom">(9)</xref>.
         </p>
 
         <p>
-            Es ergibt sich daher
+            Es ergibt sich daher<fn xml:id="schmeidler-1918-corrected-7">The original prints <m>r_\alpha s_\gamma</m>, an apparent misprint. The sum runs over <m>\alpha + \beta = \gamma</m>, and the next line and <xref ref="schmeidler-1918-eq-II-14"/> have <m>r_\alpha s_\beta</m>.</fn>
             <md>
-                <!-- As printed: "r_\alpha s_\gamma" in the first line, where the second line has r_\alpha s_\beta. -->
-                <mrow>l_\gamma \amp = \sum_{\alpha + \beta = \gamma} (\varphi(m, \alpha) \varphi(n, \beta) - r_\alpha s_\gamma)</mrow>
+                <mrow>l_\gamma \amp = \sum_{\alpha + \beta = \gamma} (\varphi(m, \alpha) \varphi(n, \beta) - r_\alpha s_\beta)</mrow>
                 <mrow>\amp = \varphi(m + n, \gamma) - \sum_{\alpha + \beta = \gamma} r_\alpha s_\beta.</mrow>
             </md>
             Wird nun
