@@ -1,8 +1,1049 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<chapter xml:id="dingler-1918" xmlns:xi="http://www.w3.org/2001/XInclude">
+<chapter xml:id="dingler-1918" xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über wohlgeordnete Mengen</title>
+    <!-- Byline as printed: "Von Hugo Dingler in München." -->
     <author>Hugo Dingler</author>
-    <p>
-        Not yet transcribed (printed pages 40-55).
-    </p>
+
+    <introduction>
+        <!-- page 40 (PDF 44) -->
+        <p>
+            Ich habe in meiner Habilitationsschrift <q><pubtitle>Über wohlgeordnete Mengen und zerstreute Mengen im allgemeinen</pubtitle></q><!-- Original: footnote *), page 40 --><fn xml:id="dingler-1918-fn-1">München 1912 bei Theodor Ackermann (im Buchhandel), weiterhin zitiert als <q>l. c.</q></fn> gezeigt, daß sich auf Grund geeigneter Begriffsbildungen eine geschlossene Reihe von Sätzen über Limites wohlgeordneter Reihen unabhängig von jeder Bezeichnung aufstellen läßt, die für sämtliche wohlgeordnete Mengen (<m>W</m>-Reihen) gelten. Zuerst hatte wohl Gerhard Hessenberg in seinen <q><pubtitle>Grundbegriffen der Mengenlehre</pubtitle></q> (Göttingen 1906) ein detaillierteres Studium der Limites mittels allgemeiner Sätze begonnen. Nun hat Georg Cantor für die Zahlen der zweiten Zahlenklasse zwei Erzeugungsprinzipien angegeben, welche für deren Aufstellung hinreichen: es ist dies die Hinzufügung von <q>1</q> und die Bildung des Limes einer Fundamentalreihe. Andererseits ergibt sich aus den Cantorschen Sätzen, daß man mit diesen beiden Erzeugungsprinzipien allein niemals über die <m>Z(\mathrm{II})</m> hinausgelangen kann. Denn da die Summe einer <m>\omega</m>-Reihe von abzählbaren Mengen stets wieder eine abzählbare Menge liefert, so bleibt man mit den beiden Erzeugungsprinzipien immer innerhalb der <m>Z(\mathrm{II})</m>.
+        </p>
+
+        <p>
+            In meiner Habilitationsschrift habe ich nun zwei Sätze bewiesen, welche für alle <m>W</m>-Reihen gelten, und welche die Limesbildung auf Grund von Fundamentalreihen als für <em>sämtliche</em> <m>W</m>-Reihen ausschlaggebend erscheinen lassen. Diese Sätze sind:
+        </p>
+
+        <p>
+            <ol marker="1.">
+                <li>
+                    <p>
+                        Jede <m>W</m>-Reihe hat einen Limes höchster Ordnung (l. c. VI. 34)<!-- XREF: outside this book (Dingler, Habilitationsschrift, München 1912, VI. 34) -->.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Der Limes höchster Ordnung kann in der <m>W</m>-Reihe nur eine endliche Zahl von Malen vorkommen (l. c. VI. 33)<!-- XREF: outside this book (Dingler, Habilitationsschrift, München 1912, VI. 33) -->.
+                    </p>
+                </li>
+            </ol>
+        </p>
+
+        <p>
+            Um zu sehen, ob nicht, wie diese Sätze es wahrscheinlich machen, die <m>W</m>-Reihen mit der Cantorschen <m>Z(\mathrm{II})</m> überhaupt zusammenfallen, dazu wäre es nötig, festzustellen, ob jeder Limes einer <m>W</m>-Reihe als Limes einer Fundamentalreihe betrachtet werden kann (l. c. VI. 32)<!-- XREF: outside this book (Dingler, Habilitationsschrift, München 1912, VI. 32) -->.
+        </p>
+
+        <!-- page 41 (PDF 45) -->
+        <p>
+            Um diese Untersuchung durchzuführen, bediene ich mich einiger in meiner Habilitationsschrift gegebenen Definitionen und Sätze, die ich daher hier kurz wiedergebe:
+        </p>
+
+        <p>
+            <ol marker="1.">
+                <li>
+                    <p>
+                        Eine einfach geordnete Menge heiße kurz <q>Reihe</q>, eine wohlgeordnete <q><m>W</m>-Reihe</q>. Durch jedes Element <m>e</m> einer <m>W</m>-Reihe <m>W</m> wird ein <q>Abschnitt</q> bestimmt, der alle Elemente <m>x</m> von <m>W</m> enthält, für die <m>x \prec e</m>.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Eine Teilreihe <m>T</m> einer Reihe <m>R</m> heißt ein <q>Stück von <m>R</m></q>, wenn jedes Element <m>x</m> von <m>R</m>, das <m>T</m> nicht angehört, und wovon mindestens eines vorhanden ist, zu sämtlichen Elementen <m>t</m> von <m>T</m> entweder in der Beziehung <m>x \prec t</m> oder <m>t \prec x</m> steht.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Enthält jedes Stück einer Reihe <m>R</m>, sowie sie selbst, ein erstes und letztes Element, so heißt sie eine <q><em>endliche Reihe</em></q> (Stäckels Definition).<!-- Original: footnote *), page 41 --><fn xml:id="dingler-1918-fn-2">Der Einwurf, den ich in meiner Schrift <q><pubtitle>Das Prinzip der logischen Unabhängigkeit in der Mathematik, zugleich als Einführung in die Axiomatik</pubtitle></q>, München 1915, gegen diese Definition gemacht habe, hat in der vorliegenden Abhandlung keinen unmittelbaren Ansatzpunkt und wird daher im folgenden nicht weiter berücksichtigt. Der Vorwurf macht ja nichts falsch und die mathematische Folgerichtigkeit wird durch ihn in keiner Weise gestört; er sagt nur, daß die Definition in gewisser Hinsicht nicht eng genug sei. In den folgenden Überlegungen kommt er nirgends direkt zur Wirkung, auch bei seiner Berücksichtigung würde sich nichts am folgenden ändern. Ich werde bei anderer Gelegenheit diesen Punkt eingehender zur Sprache bringen.</fn>
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Enthält eine Reihe weder eine Teilreihe vom Typus <m>\omega</m> noch eine solche vom Typus <m>{}^*\omega</m>, so ist sie eine endliche Reihe.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Enthält eine Reihe zu jedem ihrer Elemente außer zu einem eventuell vorhandenen ersten oder letzten Elemente ein unmittelbar vorhergehendes und ein unmittelbar nachfolgendes Element, so heißt sie eine <q><em>geschlossene Reihe</em></q>.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Eine Reihe heißt <q><em>wohlgeordnet</em></q>, wenn sie keine Teilreihe vom Typus <m>{}^*\omega</m> enthält. (Jede fallende Teilreihe einer <m>W</m>-Reihe ist eine endliche Reihe.)
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Ist eine <m>W</m>-Reihe <m>R</m> zerlegbar in eine Summe unter sich ähnlicher Stücke <m>P</m>, so heißt <m>R</m> ein <q><em>Multiplum von <m>P</m></em></q>.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Betrachten wir in einer <m>W</m>-Reihe <m>R</m>, welche ein Multiplum von <m>P</m> ist, jedes Stück <m>P</m> als ein einfaches Element, so heißt die Reihe dieser Elemente <q>die <m>P</m>-Ableitung von <m>R</m></q> (in Zeichen <m>R'(P)</m>).
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Hat die <m>X</m>-Ableitung von <m>R</m> kein letztes Element, dann heißt <m>R</m> ein <q><em>Limes von Reihen <m>X</m></em></q>.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Sei <m>R</m> eine gegebene, <m>R_0</m> eine beliebige niedrigere <m>W</m>-Reihe. Ist dann <m>R</m> stets Limes von <m>R_0</m>, so heißt <m>R</m> eine <q><em>reine Limesreihe</em></q>.
+                    </p>
+                </li>
+                <li>
+                    <!-- page 42 (PDF 46) -->
+                    <p>
+                        Ist <m>R</m> Limes von Reihen <m>P</m>, so ist es auch Limes von Reihen <m>P'</m>, wenn <m>P' \lt P</m>.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Irgend ein Abschnitt einer <m>W</m>-Reihe, der kein letztes Element hat, heißt ein <q><em>Limesabschnitt</em></q>. Wegen Definition des Begriffes <q><em>Endlimes</em></q> siehe l. c. VI. 17 u. 24<!-- XREF: outside this book (Dingler, Habilitationsschrift, München 1912, VI. 17 and VI. 24) -->.
+                    </p>
+                    <!-- This paragraph is indented like a new paragraph on the page; it continues the definitions of item 12 and is kept inside it. -->
+                    <!-- The R after "Ist" is printed upright (roman), with a dot before it, unlike every other R of the entry; read as the italic R. -->
+                    <p>
+                        Ist <m>R</m> Limes von Reihen <m>X</m> und hat <m>X</m> den Endlimes <m>E</m>, dann heißt der Endlimes von <m>R</m> <q><em>von höherer Ordnung als der Limes <m>E</m></em></q>. Der Limes 1. Ordnung heißt <q><m>\omega</m></q>.
+                    </p>
+                </li>
+            </ol>
+        </p>
+
+        <p>
+            Sonst wird im folgenden noch von einigen geläufigen Begriffen und Sätzen aus der Theorie der wohlgeordneten Mengen Gebrauch gemacht.
+        </p>
+    </introduction>
+
+    <!-- Original: I. -->
+    <section xml:id="dingler-1918-part-1">
+        <title/>
+
+        <!-- Original: unnumbered Satz, page 42 -->
+        <theorem xml:id="dingler-1918-satz-1">
+            <statement>
+                <p>
+                    Zwei reine Limesreihen mit dem gleichen Endlimes sind ähnlich.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Seien <m>R</m> und <m>R'</m> zwei reine Limesreihen mit dem gleichen Endlimes. Wäre dann etwa <m>R'</m> ähnlich zu einem Abschnitte <m>A</m> von <m>R</m>, so wäre <m>R</m> Limes von Reihen <m>A</m>, d. h. der Endlimes von <m>R</m> höher als der von <m>A</m> gegen die Voraussetzung.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: unnumbered Satz, page 42 -->
+        <theorem xml:id="dingler-1918-satz-2">
+            <statement>
+                <p>
+                    Haben wir eine <m>W</m>-Reihe <m>R</m> ohne letztes Element, deren Endlimes von höherer Ordnung ist als alle vorhergehenden Limites, so ist sie eine reine Limesreihe und umgekehrt.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Wäre <m>R</m> keine reine Limesreihe, also z. B. nicht Limes von Reihen <m>G</m>, wo <m>G \lt R</m>. Hat dann <m>R</m> eine <m>G</m>-Ableitung <m>R'(G)</m>, so hat diese ein letztes Element. Also ist <m>R'(G)</m> entweder eine endliche Reihe oder von der Form <m>U + E</m>, wo <m>U</m> ohne letztes Element, <m>E</m> eine endliche Reihe. Im ersten Fall würde der Endlimes in jedem der endlich vielen Summanden <m>G</m> vorkommen, wäre also nicht höher als alle vorhergehenden. Im zweiten Falle hätte der Abschnitt von <m>R</m>, dessen <m>G</m>-Ableitung gleich <m>U</m> ist, einen Endlimes höherer Ordnung als <m>R</m>. (Denn der Endlimes von <m>R</m> ist gleich dem Endlimes von <m>G</m>. Aber <m>U</m> ist Limes von Reihen <m>G</m>.) Beides gegen die Voraussetzung. <mdash/> Hat nun <m>R</m> keine <m>G</m>-Ableitung, so läßt es sich darstellen in der Form <m>R_1 + G_1</m>, wo <m>R_1</m> eine <m>G</m>-Ableitung hat, und <m>G_1 \lt G</m>. Macht man dann für <m>R_1</m> genau die gleiche Überlegung bezüglich der <m>G</m>-Ableitung von <m>R_1</m>, wie oben bezüglich der <m>G</m>-Ableitung von <m>R</m>, so findet man, daß stets der Endlimes nicht höher ist als alle vorhergehenden, bzw. daß ihm höhere vorhergehen. Beides gegen die Voraussetzung. <mdash/> Ist umgekehrt <m>R</m> eine reine Limesreihe, und <m>L</m> ein Limesabschnitt von <m>R</m>, so ist <m>R</m> Limes von Reihen <m>L</m>, d. h. der Endlimes von <m>R</m> höher als der von <m>L</m>, d. h. der Endlimes von <m>R</m> ist der höchste der Reihe. (Einfacher mittels des Begriffes der <m>C</m>-Reihe l. c. VI. 17<!-- XREF: outside this book (Dingler, Habilitationsschrift, München 1912, VI. 17) -->.)
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- page 43 (PDF 47) -->
+        <!-- Original: unnumbered Satz, page 43 -->
+        <theorem xml:id="dingler-1918-satz-3">
+            <statement>
+                <p>
+                    Jeder Limes einer <m>W</m>-Reihe kann Endlimes einer reinen Limesreihe sein.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Es sei gegeben eine <m>W</m>-Reihe <m>W</m>. <m>L</m> sei der ihr angehörende zu untersuchende Limes. Sei dann <m>R</m> der zu <m>L</m> gehörende Limesabschnitt, so daß <m>L</m> der Endlimes von <m>R</m> ist. Dann ist entweder schon <m>R</m> selbst eine reine Limesreihe, dann ist der Satz erfüllt. Ist <m>R</m> dagegen keine reine Limesreihe, so enthält es einen höchsten Limes, der nach vorigem Satze nicht der Endlimes ist. Dieser höchste Limes kommt in <m>R</m> nur eine endliche Zahl von Malen vor. Es gibt dann unter den Elementen von <m>R</m>, die so beschaffen sind, daß nach ihnen der höchste Limes nicht mehr vorkommt, ein niederstes. Dieses sei <m>e_1</m>. Dieses bestimmt einen Rest <m>R_1</m>, der nur Limites enthält, die niedriger sind als der höchste. Dann ist entweder <m>R_1</m> eine reine Limesreihe oder nicht. Ist sie es, so ist der Satz erfüllt; ist sie es nicht, so machen wir bei <m>R_1</m> die gleiche Überlegung wie bei <m>R</m>. Wir erhalten so einen Rest <m>R_2</m>, der nur Limites enthält, die niedriger sind als der Höchstlimes von <m>R_1</m>. Die Reihe der Höchstlimites von <m>R</m>, <m>R_1</m>, <m>R_2</m>, <m>\cdots</m> ist eine fallende, muß also endlich sein. Nach einer endlichen Zahl von Anwendungen des gleichen Verfahrens muß also ein Rest <m>R_n</m> kommen, der durch dieses Verfahren nicht mehr erniedrigt werden kann (der aber auch nicht Null ist, sonst wäre der vorhergehende Schritt der letzte). Dieser Rest muß dann eine reine Limesreihe sein, der <m>L</m> als Endlimes hat.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: unnumbered Corrolar, page 43 -->
+        <corollary xml:id="dingler-1918-cor-1">
+            <statement>
+                <p>
+                    Ist <m>R</m> eine <m>W</m>-Reihe ohne letztes Element, und keine reine Limesreihe, ihr Endlimes <m>L</m>, so ist stets <m>R = K + L</m>, wo <m>L</m> eine reine Limesreihe mit dem Endlimes <m>L</m>.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: unnumbered Definition, page 43 -->
+        <definition xml:id="dingler-1918-def-1">
+            <statement>
+                <p>
+                    Ist ein Limesabschnitt einer <m>W</m>-Reihe eine reine Limesreihe, so heiße er ein <q><em>reiner Limesabschnitt</em></q>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: unnumbered Satz, page 43 -->
+        <theorem xml:id="dingler-1918-satz-4">
+            <statement>
+                <p>
+                    Sei <m>R</m> eine reine Limesreihe, <m>e_1</m> und <m>e_2</m> irgend zwei Elemente von ihr, so daß <m>e_1 \prec e_2</m>, dann gibt es einen kleinsten reinen Limesabschnitt von <m>R</m>, dem (<m>e_1</m> und) <m>e_2</m> angehört.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Sei <m>E_2</m> der zu <m>e_2</m> gehörende Abschnitt von <m>R</m>, so hat <m>R'(E_2)</m> kein letztes Element, ist also sicher keine endliche Reihe. Dann ist <m>R'(E_2)</m> entweder gleich der reinen Limesreihe 1. Ordnung <m>\omega</m>, oder größer als <m>\omega</m>. Im letzteren Fall betrachten wir den Abschnitt von <m>R</m>, dessen <m>E_2</m>-Ableitung gleich <m>\omega</m> ist. Dieser Abschnitt ist der gesuchte kleinste reine Limesabschnitt.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: unnumbered Definition, page 43 -->
+        <definition xml:id="dingler-1918-def-2">
+            <statement>
+                <p>
+                    Sind <m>e_1</m> und <m>e_2</m> Elemente einer reinen Limesreihe <m>R</m>, dann heißt der kleinste reine Limesabschnitt von <m>R</m>, dem <m>e_1</m> und <m>e_2</m> als Elemente angehören <q><em>der zu <m>e_1</m> und <m>e_2</m> gehörige Deckungslimes</em></q> (in Zeichen <m>A(e_1 e_2)</m>, welches Zeichen auch den betreffenden Abschnitt bedeuten soll). Dabei heiße <m>e_1</m> das Anfangselement, <m>e_2</m> das Richtungselement des Deckungslimes.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- page 44 (PDF 48) -->
+        <!-- Original: unnumbered Definition, page 44 -->
+        <definition xml:id="dingler-1918-def-3">
+            <statement>
+                <p>
+                    Ist <m>L_1</m>, <m>L_2</m>, <m>\cdots</m>, <m>L_i</m>, <m>\cdots</m> eine gegebene <m>\omega</m>-Reihe von <m>W</m>-Reihen, so beschaffen, daß für <m>i \lt k</m> auch <m>L_i \lt L_k</m>, so sagen wir, <em>die <m>L_i</m> streben einer Grenzreihe <m>\Lambda</m> zu,</em> die folgendermaßen definiert ist:
+                </p>
+                <p>
+                    Sei <m>L_{i+1} = L_i + K_{i+1}</m>, so sei <m>\Lambda</m> definiert als die (nach Axiom l. c. II. 16<!-- XREF: outside this book (Dingler, Habilitationsschrift, München 1912, Axiom II. 16) --> existierende) Summe: <m>\Lambda = L_1 + K_2 + K_3 + \cdots</m>.
+                </p>
+                <p>
+                    Die Elemente von <m>\Lambda</m>, welche die Abschnitte <m>L_1</m>, <m>L_2</m>, <m>\cdots</m> von <m>\Lambda</m> bestimmen, heißen: <q><em>eine <m>\Lambda</m> definierende Fundamentalreihe</em></q>. Durch die Fundamentalreihe ist der Limes bestimmt.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: unnumbered Definition, page 44 -->
+        <definition xml:id="dingler-1918-def-4">
+            <statement>
+                <p>
+                    Ist <m>A</m> ein Abschnitt einer <m>W</m>-Reihe <m>R</m> und ist <m>x</m> das auf den Abschnitt unmittelbar folgende Element von <m>R</m>, so schreiben wir dies in Zeichen: <m>A \vdash x</m>.
+                </p>
+                <p>
+                    Die Angabe des auf einen Abschnitt unmittelbar folgenden Elementes heiße <em>die Operation der Anhängung des nächsten Elementes</em>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: unnumbered Definition, page 44 -->
+        <definition xml:id="dingler-1918-def-5">
+            <statement>
+                <p>
+                    Ist <m>e_1</m>, <m>e_2</m>, <m>\cdots</m>, <m>e_i</m>, <m>\cdots</m> eine Fundamentalreihe von Elementen einer <m>W</m>-Reihe, so werde sie bezeichnet durch <m>[e_i]</m>. Die Angabe des durch eine Fundamentalreihe definierten Limes heiße <em>die Operation der Limesbildung</em>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: unnumbered Satz, page 44 -->
+        <theorem xml:id="dingler-1918-satz-5">
+            <statement>
+                <p>
+                    Zu jedem Limes einer gegebenen <m>W</m>-Reihe läßt sich eine definierende Fundamentalreihe angeben.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Wir werden diesen Beweis zunächst nur teilweise führen, die verbleibende Lücke wird darnach ausgefüllt werden. Sei <m>W</m> die gegebene <m>W</m>-Reihe, <m>L</m> der zu betrachtende, ihr angehörige Limes. Dann hat nach vorigen Sätzen <m>W</m> einen reinen Limesabschnitt, dessen Endlimes <m>L</m> ist. Diesen Limesabschnitt nennen wir <m>R</m>.
+                </p>
+                <p>
+                    Zunächst zeigt sich, daß es genügt, nachzuweisen, daß <m>L</m> in <m>R</m> eine definierende Fundamentalreihe hat. Tritt dann <m>L</m> später als Endlimes eines anderen Abschnittes <m>R'</m> von <m>W</m>, wo <m>R \lt R'</m>, wieder auf und soll dort seine definierende Fundamentalreihe angegeben werden, so verfahren wir so: Es ist <m>R' = K + L</m>, wo <m>L</m> eine Reihe ähnlich zu <m>R</m> ist. Sind dann <m>e_1 e_2 \cdots e_i \cdots</m> die Elemente der definierenden Fundamentalreihe in <m>R</m>; <m>E_1 E_2 \cdots E_i \cdots</m> die durch sie bestimmten Abschnitte von <m>R</m>, so sind die zu den Abschnitten <m>K + E_1</m>, <m>K + E_2</m>, <m>\cdots</m>, <m>K + E_i</m>, <m>\cdots</m> von <m>R'</m> gehörigen Elemente von <m>R'</m> eine definierende Fundamentalreihe für den Endlimes <m>L</m> von <m>R'</m>. Es genügt daher die Betrachtung der reinen Limesreihe <m>R</m>.
+                </p>
+                <p>
+                    Seien dann <m>e_1</m> und <m>e_2</m> irgend zwei Elemente von <m>R</m> und <m>e_1 \prec e_2</m>. Dann bilden wir den zu <m>e_1</m> und <m>e_2</m> gehörigen Deckungslimes <m>A(e_1 e_2)</m>. Fällt dann bereits dieser mit <m>R</m> (besser mit <m>L</m>) zusammen, so ist, wenn <m>E_2</m> der zu <m>e_2</m> gehörige Abschnitt, die Reihe der durch die Abschnitte
+                    <md>
+                        <mrow>E_2,\ 2E_2,\ 3E_2,\ \cdots,\ nE_2,\ \cdots</mrow>
+                    </md>
+                    bestimmten Elemente eine definierende Fundamentalreihe von <m>R</m>.
+                </p>
+                <!-- page 45 (PDF 49) -->
+                <p>
+                    Ist nun <m>A(e_1 e_2) \lt R</m> (was sonst einzig in Betracht kommt), so nennen wir das auf <m>A(e_1 e_2)</m> unmittelbar folgende Element <m>e_3</m>, also <m>A(e_1 e_2) \vdash e_3</m>. Ebenso bilden wir: <m>A(e_1 e_3)</m> und <m>A(e_1 e_3) \vdash e_4</m>. Sei allgemein auf diese Weise ein Element <m>e_n</m> erreicht, so bilden wir <m>A(e_1 e_n) \vdash e_{n+1}</m>. Damit ist aber eine Fundamentalreihe bestimmt:
+                    <md>
+                        <mrow>[e_n] = e_1 e_2 \cdots e_n \cdots</mrow>
+                    </md>
+                    und durch diese ein Limes: <m>\lim\limits_{n=\omega} e_n = A_\omega</m>.
+                </p>
+                <p>
+                    Der Limes <m>A_\omega</m> kann dann wiederum zu <m>L</m> folgende Beziehungen haben:
+                    <ol marker="1.">
+                        <li xml:id="dingler-1918-case-1">
+                            <p>
+                                <m>A_\omega = R</m>, d. h. die Endlimites von <m>A_\omega</m> und <m>R</m> sind von gleicher Ordnung. Dann ist die Fundamentalreihe <m>[e_n]</m> die gesuchte Fundamentalreihe von <m>L</m>.
+                            </p>
+                        </li>
+                        <li xml:id="dingler-1918-case-2">
+                            <p>
+                                <m>A_\omega \gt R</m>, also <m>\lim e_n \gt L</m>. Sei dann etwa: <m>E_n \leqq R \lt E_{n+1}</m> (wo <m>E_n</m> der zu <m>e_n</m> gehörige Abschnitt), dann kann hiervon nur <m>E_n = R</m> eintreten, weil, wenn <m>R</m> zwischen <m>E_n</m> und <m>E_{n+1}</m> läge, es nicht Limes von <m>E_n</m> sein könnte, was seiner Eigenschaft als reiner Limesreihe widerspräche.
+                            </p>
+                            <p>
+                                Ist aber <m>E_n = R</m>, so ist nach Definition: <m>A(e_1 e_{n-1}) \vdash e_n</m> also die Reihe:
+                                <md>
+                                    <mrow>E_{n-1},\ 2E_{n-1},\ \cdots,\ KE_{n-1},\ \cdots</mrow>
+                                </md>
+                                eine <m>L</m> definierende Fundamentalreihe.
+                            </p>
+                        </li>
+                        <li xml:id="dingler-1918-case-3">
+                            <p>
+                                <m>A_\omega \lt R</m>. Dieser Fall ist nun weiter zu behandeln. Wir hatten:
+                                <md>
+                                    <mrow>\lim_{k} A(e_1 e_k) = A_\omega.</mrow>
+                                </md>
+                                Wir bilden dann wiederum <m>A_\omega \vdash e_{11}</m>, und daraus sukzessive:
+                                <!-- The second subscript of the third term is printed e_{k-1} (not e_{1,k-1}); checked at 600 dpi and kept. -->
+                                <md>
+                                    <mrow>A(e_1 e_{11}) \vdash e_{12};\ A(e_1 e_{12}) \vdash e_{13} \cdots A(e_1 e_{k-1}) \vdash e_{1k} \cdots</mrow>
+                                </md>
+                                sowie
+                                <md>
+                                    <mrow>\lim_{k} A(e_1 e_{1k}) = A_{\omega 1},</mrow>
+                                </md>
+                                dann wiederum <m>A_{\omega 1} \vdash e_{21}</m>. Ferner:
+                                <!-- The sign after e_{11} is printed as a colon, the others as semicolons; kept as printed. -->
+                                <md>
+                                    <mrow>A_\omega \vdash e_{11}:\ A_{\omega 1} \vdash e_{21};\ A_{\omega 2} \vdash e_{31};\ \cdots;\ A_{\omega k} \vdash e_{k1} \cdots</mrow>
+                                </md>
+                                sowie
+                                <md>
+                                    <mrow>\lim_{k} A_{\omega k} = A_{\omega\omega}.</mrow>
+                                </md>
+                                Ferner:
+                                <md>
+                                    <mrow>A_\omega A_{\omega\omega} A_{\omega\omega\omega} \cdots A_{\omega^k} \cdots</mrow>
+                                </md>
+                                und
+                                <md>
+                                    <mrow>\lim_{k} A_{\omega^k} = A_{\omega^\omega} \quad \text{usw.}</mrow>
+                                </md>
+                            </p>
+                        </li>
+                    </ol>
+                </p>
+                <p>
+                    Wir nennen diese Operation die Operation der sukzessiven Limesbildung. Wir setzen sie beliebig fort.
+                </p>
+                <p>
+                    Wird dabei der Limes <m>L</m> erreicht oder überschritten, so treten die obigen Fälle <xref ref="dingler-1918-case-1" text="custom">1.</xref> und <xref ref="dingler-1918-case-2" text="custom">2.</xref> ein, so daß in diesem Falle das Vorhandensein einer definierenden Fundamentalreihe für den untersuchten Limes nachgewiesen
+                    <!-- page 46 (PDF 50) -->
+                    ist. Dabei tritt im Falle <xref ref="dingler-1918-case-2" text="custom">2.</xref> folgende Betrachtung für den allgemeinen Fall ein: Es ist leicht zu sehen, daß von <m>A(e_1 e_2)</m> ab sämtliche durch das Symbol <m>A(e_1 e_n)</m><!-- The second subscript is small and blurred (it looks like an x); read as n, the shape of the italic n subscripts of PDF 49. --> dargestellte Limites reine Limesreihen darstellen und zwar erhalten wir, wie das obige Verfahren zeigt, auch sämtliche reinen Limites dabei. Gelangen wir also mit unserer Konstruktion bis <m>L</m> oder über <m>L</m> hinaus, so fällt <m>L</m> sicher mit einem der konstruierten Limites zusammen, und da diese sämtlich durch Fundamentalreihen definiert sind, so erhält damit auch <m>L</m> seine definierende Fundamentalreihe.
+                </p>
+                <p>
+                    Nun fehlt noch der Nachweis, daß auch jeder Limes einer gegebenen <m>W</m>-Reihe durch unsere Konstruktion erreicht werden kann. Diesen Nachweis wollen wir nun gesondert führen. Wir füllen damit die erwähnte Lücke aus.
+                </p>
+            </proof>
+        </theorem>
+    </section>
+
+    <!-- Original: II. -->
+    <section xml:id="dingler-1918-part-2">
+        <title/>
+
+        <!-- Original: unnumbered Axiom, page 46 -->
+        <axiom xml:id="dingler-1918-axiom-1">
+            <statement>
+                <p>
+                    Ein Ding besteht oder besteht nicht.
+                </p>
+            </statement>
+        </axiom>
+
+        <!-- Original: unnumbered Axiom, page 46 -->
+        <axiom xml:id="dingler-1918-axiom-2">
+            <statement>
+                <p>
+                    Ein bestehendes Ding ist entweder hergestellt oder nicht hergestellt. Ist ein bestehendes Ding hergestellt, so besteht es durch sich selbst und umgekehrt. Ist ein bestehendes Ding nicht hergestellt, so besteht es durch (eine Gruppe von) Bestimmungen und umgekehrt.
+                </p>
+            </statement>
+        </axiom>
+
+        <!-- Original: unnumbered Definition, page 46 -->
+        <definition xml:id="dingler-1918-def-6">
+            <statement>
+                <p>
+                    Jedes bestehende Ding heiße <q><em>bestimmt</em></q>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: unnumbered Definition, page 46 -->
+        <definition xml:id="dingler-1918-def-7">
+            <statement>
+                <p>
+                    Besteht ein Ding durch Bestimmungen, so heiße es <q><em>wohlbestimmt</em></q>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: unnumbered Axiom, page 46 -->
+        <axiom xml:id="dingler-1918-axiom-3">
+            <statement>
+                <p>
+                    Jede Bestimmung ist ein Ding.
+                </p>
+            </statement>
+        </axiom>
+
+        <!-- Original: unnumbered Axiom, page 46 -->
+        <axiom xml:id="dingler-1918-axiom-4">
+            <statement>
+                <p>
+                    Besteht ein Ding durch (eine Gruppe von) Bestimmungen, so besteht auch jede dieser Bestimmungen (ist ein bestehendes Ding).
+                </p>
+            </statement>
+        </axiom>
+
+        <!-- Original: unnumbered Axiom, page 46 -->
+        <axiom xml:id="dingler-1918-axiom-5">
+            <statement>
+                <p>
+                    Besteht ein Ding durch eine Gruppe von Bestimmungen, so bestehen auch alle übrigen Bestimmungen des Dinges durch die Bestimmungen dieser Gruppe.
+                </p>
+            </statement>
+        </axiom>
+
+        <!-- Original: unnumbered Axiom, page 46 -->
+        <axiom xml:id="dingler-1918-axiom-6">
+            <statement>
+                <p>
+                    Durch eine Gruppe von bestehenden Bestimmungen eines Dinges, welche so beschaffen sind, daß durch sie nicht alle übrigen Bestimmungen des Dinges bestehen, kann das Ding nicht bestehen. Bestehen nur die Bestimmungen dieser Gruppe, so besteht das Ding nicht.
+                </p>
+            </statement>
+        </axiom>
+
+        <!-- Original: unnumbered Satz, page 46 -->
+        <theorem xml:id="dingler-1918-satz-6">
+            <statement>
+                <p>
+                    Ist ein Ding nicht hergestellt und nicht wohlbestimmt, so besteht das Ding nicht.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: unnumbered Definition, page 46; its two following paragraphs (pages 46-47) are kept in it. -->
+        <definition xml:id="dingler-1918-def-8">
+            <statement>
+                <p>
+                    Besteht ein Ding durch eine Gruppe von Bestimmungen, so heiße diese Gruppe: <q><em>eine bestimmende Basisgruppe (von Bestimmungen) des Dinges.</em></q>
+                </p>
+                <p>
+                    Jede Gruppe von Bestimmungen, welche bestimmende Basisgruppe eines Dinges sein kann, heiße <q><em>eine Basisgruppe von Bestimmungen des Dinges</em></q>.
+                </p>
+                <!-- page 47 (PDF 51) -->
+                <p>
+                    Besteht keine Bestimmung dieser Gruppe durch die übrigen Bestimmungen der Gruppe, so heiße die Gruppe eine <q><em>kanonische Gruppe</em></q>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: unnumbered Definition, page 47 -->
+        <definition xml:id="dingler-1918-def-9">
+            <statement>
+                <p>
+                    Bestehen die Bestimmungen einer bestimmenden Basisgruppe eines durch Bestimmungen bestehenden Dinges durch sich selbst, so heiße das Ding <q><em>gegeben</em></q>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: unnumbered Definition, page 47 -->
+        <definition xml:id="dingler-1918-def-10">
+            <statement>
+                <p>
+                    Bestehen sie nicht durch sich selbst, so heißt das Ding <q><em><m>B</m>-bestimmt</em></q> (d. h. bestimmungsbestimmt).
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: unnumbered Satz, page 47 -->
+        <theorem xml:id="dingler-1918-satz-7">
+            <statement>
+                <p>
+                    Ein bestehendes Ding ist <m>B</m>-bestimmt, wenn eine Basisgruppe der Bestimmungen seiner Bestimmungen hergestellt, gegeben oder <m>B</m>-bestimmt ist.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: unnumbered Satz, page 47 -->
+        <theorem xml:id="dingler-1918-satz-8">
+            <statement>
+                <p>
+                    Besteht ein Ding durch Bestimmungen, so ist es entweder gegeben oder <m>B</m>-bestimmt.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: unnumbered Satz, page 47, with a second statement on the next line -->
+        <theorem xml:id="dingler-1918-satz-9">
+            <statement>
+                <p>
+                    Ist ein Ding <m>B</m>-bestimmt, so ist es auch wohlbestimmt und bestimmt.
+                </p>
+                <p>
+                    Ist ein Ding wohlbestimmt, so ist es auch bestimmt.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: unnumbered Axiom, page 47 -->
+        <axiom xml:id="dingler-1918-axiom-7">
+            <statement>
+                <p>
+                    Jede Menge ist ein Ding.
+                </p>
+            </statement>
+        </axiom>
+
+        <!-- Original: unnumbered Axiom, page 47 -->
+        <axiom xml:id="dingler-1918-axiom-8">
+            <statement>
+                <p>
+                    Die Elemente der Menge sind Bestimmungen der Menge und zwar eine Basisgruppe von Bestimmungen.
+                </p>
+            </statement>
+        </axiom>
+
+        <!-- Original: unnumbered Satz, page 47 -->
+        <theorem xml:id="dingler-1918-satz-10">
+            <statement>
+                <p>
+                    Sind die Elemente einer Menge bestimmt, so ist die Menge wohlbestimmt.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: unnumbered Satz, page 47 -->
+        <theorem xml:id="dingler-1918-satz-11">
+            <statement>
+                <p>
+                    Sind die Elemente einer Menge gegeben, so ist die Menge wohlbestimmt.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: unnumbered Satz, page 47 -->
+        <theorem xml:id="dingler-1918-satz-12">
+            <statement>
+                <p>
+                    Sind die Elemente einer Menge hergestellt, so ist die Menge gegeben.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: unnumbered Axiom, page 47 -->
+        <axiom xml:id="dingler-1918-axiom-9">
+            <statement>
+                <p>
+                    Ist ein bestehendes Ding wohlbestimmt, und wird von ihm das Bestehen einer Bestimmung logisch widerspruchslos bewiesen, so ist die betreffende Bestimmung bestimmt.
+                </p>
+            </statement>
+        </axiom>
+
+        <!-- Original: unnumbered Satz, page 47 -->
+        <theorem xml:id="dingler-1918-satz-13">
+            <statement>
+                <p>
+                    Ist eine endliche Reihe bestimmt, so ist auch ihr letztes Element bestimmt.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Für eine endliche Reihe ist jedes Element eine Bestimmung, auch das letzte. Diese Bestimmung wird aus der Definition der endlichen Reihe als bestehend bewiesen. Also ist die Bestimmung bestimmt; d. h. das letzte Element einer bestimmten endlichen Reihe ist bestimmt.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: unnumbered Definition, page 47 -->
+        <definition xml:id="dingler-1918-def-11">
+            <statement>
+                <p>
+                    Ist eine Bestimmung gegeben, welche zu dem ersten Element einer <m>\omega</m>-Reihe von Elementen und darnach zu jedem weiteren ein unmittelbar folgendes Element bestimmt, so heiße diese Bestimmung ein <q><em>Erzeugungsprinzip</em></q> oder eine <q><em>Erzeugungsregel der <m>\omega</m>-Reihe</em></q> <em>(<m>\omega</m>-Operation)</em>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: unnumbered Axiom, page 47 -->
+        <axiom xml:id="dingler-1918-axiom-10">
+            <statement>
+                <p>
+                    Eine Basisgruppe von Bestimmungen einer <m>\omega</m>-Reihe von Elementen (Fundamentalreihe) sind:
+                    <ol marker="a)" cols="2">
+                        <li>das erste Element,</li>
+                        <li>die Erzeugungsregel.</li>
+                    </ol>
+                </p>
+            </statement>
+        </axiom>
+
+        <!-- Original: unnumbered NB., page 47 -->
+        <note xml:id="dingler-1918-nb-1">
+            <p>
+                Im Praktischen kann jeder Fall auf diese Form gebracht werden.
+            </p>
+        </note>
+
+        <!-- Original: unnumbered Axiom, pages 47-48 -->
+        <axiom xml:id="dingler-1918-axiom-11">
+            <statement>
+                <p>
+                    Für jede wohlbestimmte Fundamentalreihe ist ein kleinster
+                    <!-- page 48 (PDF 52) -->
+                    endlicher Abschnitt bestimmt derart, daß, wenn dieser Abschnitt (durch seine sämtlichen Elemente) bestimmt (<m>B</m>-bestimmt gegeben, hergestellt) ist, damit jedes andere Element der Reihe bestimmt und damit auch die Erzeugungsregel der Reihe bestimmt (<m>B</m>-bestimmt gegeben, hergestellt) ist.
+                </p>
+            </statement>
+        </axiom>
+
+        <!-- Original: unnumbered Definition, page 48 -->
+        <definition xml:id="dingler-1918-def-12">
+            <statement>
+                <p>
+                    Der im vorigen Axiom genannte Abschnitt heißt <q><em>die Basis der <m>\omega</m>-Reihe oder Fundamentalreihe</em></q>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: unnumbered Satz, page 48, with two further statements in their own paragraphs -->
+        <theorem xml:id="dingler-1918-satz-14">
+            <statement>
+                <p>
+                    Ist die Basis einer Fundamentalreihe <m>B</m>-bestimmt, so ist die Fundamentalreihe <m>B</m>-bestimmt.
+                </p>
+                <p>
+                    Ist die Basis einer Fundamentalreihe gegeben, so ist die Fundamentalreihe <m>B</m>-bestimmt.
+                </p>
+                <p>
+                    Ist die Basis einer Fundamentalreihe hergestellt, so ist die Fundamentalreihe gegeben.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: unnumbered Satz, page 48 -->
+        <theorem xml:id="dingler-1918-satz-15">
+            <statement>
+                <p>
+                    Sind die Basiselemente einer Fundamentalreihe hergestellt, so ist keines derselben durch die übrigen wohlbestimmt.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Wäre eines durch die übrigen wohlbestimmt, so wäre die Fundamentalreihe bereits durch die übrigen Basiselemente wohlbestimmt, also wäre die gegebene Basis nicht der kleinste derartige Abschnitt gegen die Definition.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: unnumbered Definition, pages 48-49 -->
+        <definition xml:id="dingler-1918-def-13">
+            <statement>
+                <p>
+                    Es sei eine <m>W</m>-Reihe <m>W</m> gegeben. Es seien dann irgend zwei Elemente von ihr <m>e_1</m> und <m>e_2</m> (<m>e_1 \prec e_2</m>) hergestellt. Es werde dann eine Reihe von Elementen und Limites in <m>W</m> durch fortgesetzte Anwendung folgender drei Operationen auf die bisher bereits durch deren Anwendung (bzw. durch Gegebensein von <m>e_1</m> und <m>e_2</m>, welches im allgemeinen die beiden ersten Elemente von <m>W</m> sein sollen) bestimmte Reihe wohlbestimmt:
+                    <ol marker="1.">
+                        <li>durch die Operation der Bildung des Deckungslimes, wenn zwei Elemente hergestellt sind, wovon das zweite das höchste bisher durch die drei Operationen (oder durch Hergestelltsein von <m>e_1</m> und <m>e_2</m>) Hergestellte ist,</li>
+                        <li>durch die Operation der Bildung des höchsten Limes, falls durch Anwendung dieser drei Operationen eine diesen definierende Fundamentalreihe von Elementen durch Herstellung der Basiselemente gegeben ist,</li>
+                        <li>durch die Operation der Anhängung und Herstellung des nächsten Elementes, wenn ein höchster Limes durch diese drei Operationen gegeben ist.</li>
+                    </ol>
+                </p>
+                <p>
+                    Dabei sollen sämtliche Elemente, welche nicht gegebenen Fundamentalreihen (deren Basis hergestellt ist) angehören, derart durch die früheren hergestellten Elemente bestimmt sein, daß, wenn ein Element der Reihe nicht bestimmt ist auch kein folgendes bestimmt sein kann, indem insbesondere auch alle zwischenliegenden reinen Limesabschnitte wohlbestimmt sind; umgekehrt sollen neue Elemente nur hergestellt werden, wenn weitere Elemente durch die früheren hergestellten Elemente nicht mehr wohlbestimmt
+                    <!-- page 49 (PDF 53) -->
+                    sind. Die neuhergestellten Elemente sollen auf sämtliche durch die früher hergestellten Elemente wohlbestimmten Elemente folgen.
+                </p>
+                <p>
+                    Dann heiße die Reihe der so wohlbestimmten Elemente und Limites: <em>der zu den beiden Elementen <m>e_1</m> und <m>e_2</m> gehörige Limesaufbau dieser <m>W</m>-Reihe</em>.
+                </p>
+                <p>
+                    Die Tätigkeit der Bestimmung des Limesaufbaus heiße: <em>die Konstruktion des Limesaufbaues dieser <m>W</m>-Reihe</em>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: unnumbered NB., page 49 -->
+        <note xml:id="dingler-1918-nb-2">
+            <p>
+                Diese Forderungen lassen sich in der Praxis stets gewährleisten. Die Berücksichtigung der Möglichkeit von Unregelmäßigkeiten und Abweichungen wäre überaus langwierig und verwirrend, insbesondere aber unnötig, da ja diese Festsetzungen durchaus von uns abhängen. Sämtliche in Gebrauch befindlichen aufgestellten <m>W</m>-Reihen gehorchen diesen Forderungen.
+            </p>
+        </note>
+
+        <!-- Original: unnumbered Definition, page 49 -->
+        <definition xml:id="dingler-1918-def-14">
+            <statement>
+                <p>
+                    Wählen wir für <m>e_1</m> und <m>e_2</m> die beiden ersten Elemente der gegebenen <m>W</m>-Reihe <m>W</m>, so heiße der entstehende Limesaufbau: der allgemeine Limesaufbau der <m>W</m>-Reihe <m>W</m>. Andernfalls heiße er <q><em>speziell</em></q>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: unnumbered Definition, page 49 -->
+        <definition xml:id="dingler-1918-def-15">
+            <statement>
+                <p>
+                    Jede Fundamentalreihe, die durch die Konstruktion des (allgemeinen) Limesaufbaues einer <m>W</m>-Reihe gegeben ist, (deren Basis also hergestellt ist) heiße eine <q><em>für diese Konstruktion benutzte Fundamentalreihe</em></q>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: unnumbered Definition, page 49 -->
+        <definition xml:id="dingler-1918-def-16">
+            <statement>
+                <p>
+                    Die Reihe der letzten Basiselemente der bei der Konstruktion eines Limesaufbaues einer <m>W</m>-Reihe benutzten Fundamentalreihen heiße <q><em>die Reihe der Abbruchelemente</em></q>, kurz <q><em>Abbruchreihe</em></q>. Das letzte Basiselement einer benutzten Fundamentalreihe heiße <q><em>das Abbruchelement dieser Fundamentalreihe</em></q>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: unnumbered Satz, page 49 -->
+        <theorem xml:id="dingler-1918-satz-16">
+            <statement>
+                <p>
+                    Ist ein Limesaufbau gegeben, so ist seine Abbruchreihe bestimmt.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Im Falle eines allgemeinen oder speziellen Limesaufbaues sind die durch die drei Operationen aufgebauten, für den Limesaufbau benutzten Fundamentalreihen nach der Definition des Limesaufbaues durch die Herstellung ihrer Basis wohlbestimmt. Es ist die Basis jeder dieser Fundamentalreihen bestimmt, also auch jeweils das letzte Element dieser Basis. Damit ist aber jedes Element der Abbruchreihe bestimmt und damit die Reihe selbst.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: unnumbered Corrolar, page 49 -->
+        <corollary xml:id="dingler-1918-cor-2">
+            <statement>
+                <p>
+                    Ist ein Limesaufbau gegeben, so sind sämtliche Abbruchelemente bestimmt.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: unnumbered Satz, page 49 -->
+        <theorem xml:id="dingler-1918-satz-17">
+            <statement>
+                <p>
+                    Die Abbruchreihe eines Limesaufbaues einer gegebenen <m>W</m>-Reihe enthält keine Teilreihe vom Typus <m>{}^*\omega</m>.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Weil die Abbruchreihe Teilreihe einer <m>W</m>-Reihe ist.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: unnumbered Satz, page 49; its proof is on page 50 -->
+        <theorem xml:id="dingler-1918-satz-18">
+            <statement>
+                <p>
+                    Die Basiselemente der zur Konstruktion des Limesaufbaues einer <m>W</m>-Reihe benutzten Fundamentalreihen bilden eine kanonische Basisgruppe von Bestimmungen des Limesaufbaues.
+                </p>
+            </statement>
+            <!-- page 50 (PDF 54) -->
+            <proof>
+                <p>
+                    Keines dieser Elemente ist durch die übrigen wohlbestimmt, durch sie aber sind sämtliche übrigen Elemente des Limesaufbaues wohlbestimmt.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: unnumbered Satz, page 50 -->
+        <theorem xml:id="dingler-1918-satz-19">
+            <statement>
+                <p>
+                    Sind die Basiselemente der zur Konstruktion eines Limesaufbaues einer <m>W</m>-Reihe benutzten Fundamentalreihen hergestellt, so ist der Limesaufbau gegeben. Auch wenn nur diese hergestellt sind.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Diese bilden eine Basisgruppe von Bestimmungen des Limesaufbaues und zwar eine kanonische.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: unnumbered Satz, page 50 -->
+        <theorem xml:id="dingler-1918-satz-20">
+            <statement>
+                <p>
+                    Enthält die Basisgruppe von Bestimmungen eines Limesaufbaues nur hergestellte Elemente, sind aber nicht sämtliche Elemente einer kanonischen Basisgruppe von Elementen bestimmt, so ist der Limesaufbau nicht gegeben.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Weil keine Basisgruppe von Bestimmungen des Limesaufbaues bestimmt ist.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: unnumbered Satz, page 50 -->
+        <theorem xml:id="dingler-1918-satz-21">
+            <statement>
+                <p>
+                    Die Abbruchreihe <m>A</m> eines gegebenen Limesaufbaues <m>L</m> einer gegebenen <m>W</m>-Reihe <m>W</m> enthält keine <m>\omega</m>-Reihe als Teilreihe.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Angenommen, <m>A</m> enthalte ein Stück vom Typus <m>\omega</m>. Da der Limesaufbau gegeben, so ist die Abbruchreihe bestimmt. Da also dieses Stück (Abschnitt) von <m>A</m> eine bestimmte Fundamentalreihe <m>F</m> wäre, so wäre deren Basis bestimmt, sowie deren letztes Element <m>l</m>. Sei dann <m>F</m> der durch die Fundamentalreihe <m>F</m> bestimmte Limes, <m>e_1</m> das erste Element des Limesaufbaues. Dann wären nach Bestimmung des Limesaufbaues soweit, daß die Abbruchreihe gleich <m>F</m> ist, gemäß der Definition des Limesaufbaues jetzt die dort genannten Operationen zum Aufbau des Limesaufbaues weiter anzuwenden. Dies gibt (nach früherer Bezeichnung) <m>F \vdash q</m>, ferner <m>A(e_1 q)</m> usw. Die auf <m>F</m> im Limesaufbau folgende, zum Limesaufbau benutzte Fundamentalreihe <m>F'</m> enthält dann als erstes Element <m>e_1</m>, als zweites Element aber entweder das Element <m>q</m> oder ein späteres Element als <m>q</m>. Sei dann <m>l'</m> das Abbruchelement von <m>F'</m>, dann ist <m>l'</m> das auf <m>l</m> unmittelbar folgende Abbruchelement. Also sind sämtliche Elemente <m>x</m> von <m>F</m>, für welche <m>l \prec x</m>, auch so beschaffen, daß <m>x \prec q</m>, d. h. diese Elemente <m>x</m> liegen zwischen den beiden unmittelbar folgenden Abbruchelementen <m>l</m> und <m>l'</m>, sind also keine Abbruchelemente gegen die Voraussetzung. Daher kann die Abbruchreihe niemals eine <m>\omega</m>-Reihe sein, auch nicht eine solche als Stück oder Teilreihe enthalten.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: unnumbered Satz, page 50 -->
+        <theorem xml:id="dingler-1918-satz-22">
+            <statement>
+                <p>
+                    Die Abbruchreihe eines gegebenen Limesaufbaues ist eine endliche Reihe.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Da sie weder eine Teilreihe vom Typus <m>\omega</m> noch vom Typus <m>{}^*\omega</m> enthält.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: unnumbered Definition, pages 50-51; the paragraph that follows it on page 51 is kept in it. -->
+        <definition xml:id="dingler-1918-def-17">
+            <statement>
+                <p>
+                    Haben wir eine gegebene <m>W</m>-Reihe <m>W</m> und haben wir
+                    <!-- page 51 (PDF 55) -->
+                    einen allgemeinen Limesaufbau <m>L</m> derselben derart, daß unter den durch den Limesaufbau bestimmten Limites sich der höchste Limes <m>H</m> von <m>W</m> befindet, so sagen wir, der Limesaufbau sei <q><em>der zu <m>W</m> gehörige allgemeine Limesaufbau</em></q>.
+                </p>
+                <p>
+                    Ist <m>W</m> eine Limesreihe, dann heiße der zu <m>W</m> gehörige allgemeine Limesaufbau <q>der <m>W</m> deckende Limesaufbau</q>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: unnumbered Satz, page 51 -->
+        <theorem xml:id="dingler-1918-satz-23">
+            <statement>
+                <p>
+                    Jeder Endlimes einer reinen Limesreihe, welche einen deckenden Limesaufbau hat, hat eine definierende Fundamentalreihe.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Nach dem oben teilweise bewiesenen Satze hat jeder Limes, der von dem Limesaufbau erreicht wird, eine definierende Fundamentalreihe. Dieser Fall liegt hier vor.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: unnumbered Definition, page 51 -->
+        <definition xml:id="dingler-1918-def-18">
+            <statement>
+                <p>
+                    Es seien zwei Elemente <m>e_1</m> und <m>e_2</m> hergestellt, wo <m>e_1 \prec e_2</m>, derart, daß <m>e_1</m> und <m>e_2</m> die Basis einer <m>\omega</m>-Reihe bilden. Es werde dann eine <m>W</m>-Reihe gegeben, indem folgende Operationen fortgesetzt ausgeübt werden:
+                    <ol marker="1.">
+                        <li>Die Operation der Bildung des Deckungslimes, wenn zwei Elemente hergestellt sind, wovon das zweite das höchste bisher durch die drei Operationen (oder durch Hergestelltsein von <m>e_1</m> und <m>e_2</m>) Hergestellte ist.</li>
+                        <li>Die Operation der Bildung des höchsten Limes, falls durch Anwendung dieser drei Operationen eine diesen definierende Fundamentalreihe von Elementen durch Herstellung der Basiselemente gegeben ist.</li>
+                        <li>Die Operation der Anhängung und Herstellung des nächsten Elementes, wenn ein höchster Limes durch diese drei Operationen gegeben ist.</li>
+                    </ol>
+                </p>
+                <!-- "folgen" at the end of this paragraph is followed by a raised point; read as a full stop. -->
+                <p>
+                    Dabei sollen sämtliche Elemente, welche nicht gegebenen Fundamentalreihen (deren Basis hergestellt ist) angehören, durch die früheren hergestellten Elemente derart bestimmt sein, daß, wenn ein Element der Reihe nicht bestimmt ist, auch kein folgendes bestimmt sein kann, indem insbesondere auch alle zwischenliegenden reinen Limesabschnitte wohlbestimmt sind; umgekehrt sollen neue Elemente nur hergestellt werden, wenn weitere Elemente durch die früheren hergestellten Elemente nicht mehr wohlbestimmt sind. Die neuhergestellten Elemente sollen auf sämtliche durch die früher hergestellten Elemente bestimmten Elemente folgen.
+                </p>
+                <p>
+                    Dann heiße eine solche <m>W</m>-Reihe eine <q><em>konstruktive <m>W</m>-Reihe</em></q>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: unnumbered NB., page 51 -->
+        <note xml:id="dingler-1918-nb-3">
+            <p>
+                Hier ist die gleiche Bemerkung anzufügen, wie bei der Definition des Limesaufbaues.
+            </p>
+        </note>
+
+        <!-- Original: unnumbered NB., page 51 -->
+        <note xml:id="dingler-1918-nb-4">
+            <p>
+                Hier tritt fortgesetzt der Fall auf, daß die Basis einer Fundamentalreihe aus zwei Elementen besteht. Dies ist z. B. immer der Fall, wenn jedes Element der Fundamentalreihe durch das unmittelbar vorhergehende in gleicher Weise wohlbestimmt ist, wie das zweite Element der Reihe durch das erste.
+            </p>
+        </note>
+
+        <!-- Original: unnumbered NB., pages 51-52 -->
+        <note xml:id="dingler-1918-nb-5">
+            <p>
+                Es ist klar, daß die vorstehend genannten drei Operationen auch
+                <!-- page 52 (PDF 56) -->
+                die Cantorschen beiden Erzeugungsprinzipien der 2. Zahlenklasse einschließen bzw. mit ihnen zusammenfallen.
+            </p>
+        </note>
+
+        <!-- Original: unnumbered Satz, page 52 -->
+        <theorem xml:id="dingler-1918-satz-24">
+            <statement>
+                <p>
+                    Ist eine konstruktive <m>W</m>-Reihe gegeben, so ist gleichzeitig ein zugehöriger deckender Limesaufbau gegeben. Umgekehrt kann zu jedem gegebenen Limesaufbau einer <m>W</m>-Reihe eine konstruktive <m>W</m>-Reihe konstruiert werden, welche von dem Limesaufbau gedeckt wird.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Nach den Definitionen des Limesaufbaues und der konstruktiven <m>W</m>-Reihen sind in beiden Fällen die Operationen identisch.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: unnumbered "Corrolare" (plural), page 52: two statements under one heading -->
+        <corollary xml:id="dingler-1918-cor-3">
+            <statement>
+                <p>
+                    Jede konstruktive <m>W</m>-Reihe hat ein endliche Abbruchreihe.
+                </p>
+                <p>
+                    Jeder Limes einer konstruktiven <m>W</m>-Reihe hat eine definierende Fundamentalreihe.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: unnumbered NB., page 52 -->
+        <note xml:id="dingler-1918-nb-6">
+            <p>
+                Überhaupt übertragen sich damit sämtliche für den Limesaufbau aufgestellten Begriffsbildungen auf die konstruktiven <m>W</m>-Reihen.
+            </p>
+        </note>
+
+        <!-- Original: unnumbered Satz, page 52 -->
+        <theorem xml:id="dingler-1918-satz-25">
+            <statement>
+                <p>
+                    Ein gemäß der 3. Operation der Definition der konstruktiven <m>W</m>-Reihen an eine gegebene konstruktive <m>W</m>-Reihe etwa anzuhängendes und herzustellendes nächstes Element (die konstruktive <m>W</m>-Reihe endigt also in diesem Falle naturgemäß mit einem Limes) ist durch die vorhergehenden Elemente nicht wohlbestimmt.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Wäre es wohlbestimmt, so dürfte nach Definition der konstruktiven <m>W</m>-Reihen die 3. Operation noch nicht angewandt werden.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: unnumbered Satz, page 52 -->
+        <theorem xml:id="dingler-1918-satz-26">
+            <statement>
+                <p>
+                    Die konstruktiven <m>W</m>-Reihen fallen mit den <m>W</m>-Reihen der Cantorschen zweiten Zahlenklasse zusammen.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Die konstruktiven <m>W</m>-Reihen werden durch die für die <m>Z(\mathrm{II})</m> charakteristischen beiden Erzeugungsprinzipien aufgebaut. Außerdem hat jeder Limes derselben eine definierende Fundamentalreihe.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: unnumbered Satz, page 52 -->
+        <theorem xml:id="dingler-1918-satz-27">
+            <statement>
+                <p>
+                    Haben wir eine gegebene konstruktive <m>W</m>-Reihe <m>K</m> (die also eine endliche Abbruchreihe hat) und stellen ein neues Element <m>\Omega</m> her, mit der Bestimmung, daß <m>\Omega</m> das erste Element sei, das einen Abschnitt mit nicht endlich vielen Abbruchelementen bestimmt, so können die Elemente einer solchen <m>W</m>-Reihe niemals sämtlich bestimmt sein, die <m>W</m>-Reihe kann nicht gegeben sein.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Setzen wir <m>K</m> fort bis zum nächsten höchsten Limes, bzw. denken wir uns es soweit fortgesetzt, so ist das auf diesen folgende Element nicht bestimmt (nach Früherem). Also auch die Fundamentalreihe nicht gegeben oder wohlbestimmt, in der dieses Element Basiselement ist usw. Da dieses Element einer kanonischen Basisgruppe von Bestimmungen der fortgesetzten <m>W</m>-Reihe angehören würde, aber nicht bestimmt ist, so ist die <m>W</m>-Reihe nicht gegeben.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: unnumbered Corrolar, pages 52-53 -->
+        <corollary xml:id="dingler-1918-cor-4">
+            <statement>
+                <p>
+                    Das in diesem Falle hergestellte Element <m>\Omega</m> ist also nicht unterscheidbar von dem nächsten, auf den höchsten Limes der konstruktiven
+                    <!-- page 53 (PDF 57) -->
+                    <m>W</m>-Reihe, wenn diese eventuell soweit fortgesetzt gedacht wird, folgenden und gemäß der 3. Operation hergestellten Element.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: unnumbered Satz, page 53 -->
+        <theorem xml:id="dingler-1918-satz-28">
+            <statement>
+                <p>
+                    Die zwischen einer gegebenen konstruktiven <m>W</m>-Reihe <m>K</m> und dem neu hergestellten Elemente <m>\Omega</m> des vorigen Satzes liegenden Elemente bestehen nicht.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Sie sind weder wohlbestimmt noch hergestellt.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: unnumbered Satz, page 53 -->
+        <theorem xml:id="dingler-1918-satz-29">
+            <statement>
+                <p>
+                    <m>W</m>-Reihen von höherer Mächtigkeit als der abzählbaren können niemals durch Fortsetzung des konstruktiven Limesaufbaues, d. h. durch Herstellung einer Basisgruppe von bestimmenden Elementen gegeben sein.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Weil die Abbruchreihe immer endlich sein muß und nur Zahlen der <m>Z(\mathrm{II})</m> auf diese Weise gegeben werden können.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: unnumbered NB., page 53 -->
+        <note xml:id="dingler-1918-nb-7">
+            <p>
+                Man kann unschwer durch Hinzufügung einiger noch abstrakterer Begriffsbestimmungen zu den vorstehenden Formulierungen dann auch noch beweisen, daß <m>W</m>-Reihen höherer Mächtigkeiten auch nicht auf anderen Wegen als durch Herstellung einer Basisgruppe von bestimmenden Elementen, d. h. also überhaupt nicht-gegeben sein können. Wir begnügen uns für diesmal mit dem Vorstehenden. Die dazu nötigen, etwas ungewohnten Formulierungen werden einer breiteren Basis bedürfen.
+            </p>
+        </note>
+
+        <!-- Original: unnumbered Satz, page 53 -->
+        <theorem xml:id="dingler-1918-satz-30">
+            <statement>
+                <p>
+                    Es kann niemals eine Wohlordnung des Kontinuums durch Herstellung von Elementen gegeben sein.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: III. -->
+    <section xml:id="dingler-1918-part-3">
+        <title/>
+
+        <p>
+            Ich füge noch einige Bemerkungen hinzu. Ich habe zuerst in Weiterführung der in meiner Habilitationsschrift gegebenen Überlegungen im Vorstehenden einige Sätze über den allgemeinen Limescharakter der <m>W</m>-Reihen aufgestellt. Es wird dann der Beweis, daß jeder Limes eine definierende Fundamentalreihe hat, zum Teil durchgeführt. Es bleibt zu untersuchen, wie weit dieser Satz Geltung hat. Diese Überlegung läßt sich offenbar (siehe auch l. c. VI. 32<!-- XREF: outside this book (Dingler, Habilitationsschrift, München 1912, VI. 32) -->) mit den allgemeinen formalen Überlegungen über <m>W</m>-Reihen allein nicht durchführen. Es kommen vielmehr hier <q><em>Existenzbetrachtungen</em></q> in Frage. Solche sind uns etwas Ungewohntes in diesen Teilen der Mathematik, während sie in der Geometrie der Griechen und auch in unserer Analysis eine große Rolle spielen. Diese wichtigen Dinge sind hier bisher völlig unsystematisch und nebenbei behandelt worden und außer einigen kritischen Betrachtungen G. Freges ist wenig darüber gesagt worden. (Auch wo diese Fragen eine Rolle spielen, z. B. in der Analysis, liegt ihre systematische Behandlung sehr im Argen).
+        </p>
+
+        <p>
+            Es geschieht hier, soviel ich weiß, zum ersten Male, daß diese sehr abstrakten Begriffe des <q>bestimmt, gegeben, hergestellt</q>, deren Behandlung bisher fast ausschließlich der Philosophie überlassen war, und die
+            <!-- page 54 (PDF 58) -->
+            auch in der Mathematik nur sozusagen zwischen den Zeilen ein gänzlich gesetzloses, quallenhaftes (Pringsheim) Dasein führten, in konziser axiomatischer Fassung auftreten. Was ich an Axiomen und Definitionen darüber gebe, ist lediglich ein für den vorliegenden Zweck angepaßter Teil eines ausgedehnten und überaus wichtigen und fundamentalen Untersuchungsgebietes der Axiomatik, das ich als <q><em>Dinglehre</em></q> bezeichne, und über das ich demnächst ausführlicher berichten werde.
+        </p>
+
+        <p>
+            Teil <xref ref="dingler-1918-part-2" text="custom">II</xref> der vorstehenden Untersuchung stellt sozusagen eine Axiomatisierung desjenigen Teiles der Cantorschen Forschungen dar, welcher sich auf die Aufstellung der Ordnungszahlen bezieht, speziell in Richtung auf die <q>Existenz</q>. Cantor hat diese Untersuchung im wesentlichen an die Aufstellung einer speziellen Bezeichnung dieser Zahlen angeschlossen, und ist dabei zu weitgehenden Konsequenzen gelangt, die natürlich nicht als endgültig gesichert betrachtet werden konnten, solange die Existenzfrage nicht geklärt war.
+        </p>
+
+        <p>
+            Es ist klar, daß mit den genannten Existenzbetrachtungen der Gesichtspunkt der <q><em>Bezeichnung</em></q> eng zusammenhängt. Hessenberg hatte bemerkt, daß zur Aufstellung der Zahlen der <m>Z(\mathrm{II})</m> in Cantorscher Bezeichnung die Einführung immer neuer Zeichen notwendig sei. Ich selbst habe l. c. den Nachweis geführt, daß dies bei <em>jeder</em> möglichen Bezeichnung zutreffe.
+        </p>
+
+        <p>
+            Wollen wir eine Bezeichnung der <m>W</m>-Reihen von Anfang an festsetzen, so geschieht dies, indem wir die <em>Regeln</em> angeben, nach denen die Bezeichnung aufgestellt wird. Dann sind aber <mdash/> vom allgemeinen Standpunkt betrachtet <mdash/> diese Regeln nichts anderes als Operationen zur Erzeugung von Limites, und damit ist schon gesagt, daß sie sich erschöpfen müssen, und stets neue Regeln notwendig machen. Es ist dies in vollkommener Analogie zur Herstellung von Basiselementen von immer neuen benutzten Fundamentalreihen in unserem Limesaufbau.
+        </p>
+
+        <p>
+            Ich verweise für die Frage der Bezeichnung auf den zweiten Teil (B)<!-- XREF: outside this book (Dingler, Habilitationsschrift, München 1912, Teil B) --> meiner Habilitationsschrift.
+        </p>
+
+        <p>
+            Man hat sich in der Lehre von den wohlgeordneten Mengen bisher vielfach mit demjenigen Teile begnügt, den man den <q>formalen</q> nennen könnte, d. h. man hat weitergearbeitet ohne die Fragen der Existenz in nähere Berücksichtigung zu ziehen. Man ist in der Mathematik in ähnlichen Fällen schon mehrfach zu Folgerungen gelangt, welche sich nachher nicht völlig aufrecht erhalten ließen. Vor derartigen Folgerungen wäre man nur durch eine absolut reinliche Scheidung zwischen formalen und existenzmäßigen Überlegungen bewahrt geblieben, doch waren die Mittel dazu noch nicht vorhanden. Bekannt ist die formelle, d. h. unreinlich formelle Behandlung der divergenten Reihen, welche derartige Konse<!-- page 55 (PDF 59) -->quenzen nach sich zog, ebenso gewisse Anschauungen über den Kurvenbegriff usw.<!-- Original: footnote *), page 55 --><fn xml:id="dingler-1918-fn-3">Ich habe kürzlich ausführlicher zu zeigen begonnen, wie eine reinliche (axiomatische) Scheidung des Formalen etwa auszuführen wäre, um derartige Fälle von dieser Seite her allgemein zu klären. (Siehe: <q><pubtitle>Das Prinzip der logischen Unabhängigkeit in der Mathematik, zugleich als Einführung in die Axiomatik</pubtitle></q>, München 1915.)</fn>
+        </p>
+
+        <p>
+            Zuletzt aber möge noch der Umstand hervorgehoben sein, daß die Mengenlehre, auf deren Bahnen Georg Cantor uns führte, immer neue und immer weitergreifende Anregungen und Entwickelunganstöße bringt und bringen wird, zumal, wo sie mit der Axiomatik zusammenfließt (besonders auch in methodologischer Hinsicht).
+        </p>
+
+        <p>
+            Augsburg, Dezember 1917.
+        </p>
+    </section>
 </chapter>
