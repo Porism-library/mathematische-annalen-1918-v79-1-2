@@ -85,4 +85,410 @@ decisions:
     verdict: fixed
     cause: dropped
     note: "The subscript is printed ν′k, matching F̆_{kν′} on the right; the prime is added."
+  - pdf_page: 83
+    where: 'p. 79, the third line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\underset{\mathfrak{N},\mathfrak{M}}{F_{ik}^{(h+1)}}(z, x)'
+    corrected: '\underset{\breve{\mathfrak{N}},\breve{\mathfrak{M}}}{F_{ik}^{(h+1)}}(z, x)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 84
+    where: 'p. 80'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Entwicklungkoeffizienten'
+    corrected: 'Entwicklungskoeffizienten'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 87
+    where: 'p. 83, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\alpha_1'' + i_1\alpha'''''
+    corrected: '\alpha_1'' + i\alpha_1'''''
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 94
+    where: 'p. 90'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'folgendermaßer'
+    corrected: 'folgendermaßen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 96
+    where: 'p. 92, footnote'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'der zunächst folgenden Textes'
+    corrected: 'des zunächst folgenden Textes'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 97
+    where: 'p. 93, (24)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{d\mathfrak{F}_j^{(h)}\bigl(\overset{a}{z}_t, \mathfrak{a}_j\bigr)}{dt}'
+    corrected: '\frac{d\overset{a}{\mathfrak{F}}{}_j^{(h)}\bigl(\overset{a}{z}_t, \mathfrak{a}_j\bigr)}{dt}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 101
+    where: 'p. 97, item 1'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum_{\gamma=1}^{\infty} \underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(\gamma+1)}}(z, \mathfrak{d}_\delta)'
+    corrected: '\sum_{\gamma=0}^{\infty} \underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(\gamma+1)}}(z, \mathfrak{d}_\delta)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 105
+    where: 'p. 101, (38)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\mathfrak{E}_i^{(h+1)}}(x, \breve{\mathfrak{n}}_{\breve{\nu}})'
+    corrected: '\underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(h+1)}}(z, \breve{\mathfrak{n}}_{\breve{\nu}})'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 105
+    where: 'p. 101'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'festem <m>k</m> und und <m>x</m>'
+    corrected: 'festem <m>k</m> und <m>x</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 108
+    where: 'p. 104, item 5'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\breve{F}_{ki}^{(1)}}\bigl(x_\tau, \overset{\infty}{z}_t\bigr)'
+    corrected: '\breve{F}_{kj}^{(1)}}\bigl(x_\tau, \overset{\infty}{z}_t\bigr)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 109
+    where: 'p. 105, item 3'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum_{\gamma=h}^{\infty}\frac{d\breve{\mathfrak{F}}_k^{(\gamma+1)}(x, \mathfrak{m}_\mu)}{dx}'
+    corrected: '\sum_{\gamma=h}^{\infty}\binom{\gamma}{h}\frac{d\breve{\mathfrak{F}}_k^{(\gamma+1)}(x, \mathfrak{m}_\mu)}{dx}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 109
+    where: 'p. 105, (46)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\breve{F}}{}_{kj}^{(\gamma+1)}'
+    corrected: '\breve{F}}{}_{kj}^{(h+1)}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 112
+    where: 'p. 108'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>h = j</m>'
+    corrected: '<m>k = j</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 115
+    where: 'p. 111'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{\tau^{\varepsilon_j}}\left\{\underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(1)}}(z, \mathfrak{a}_j) \cdot \frac{1}{\tau} + \cdots\right\}'
+    corrected: '\frac{1}{\tau^{\varepsilon_j}}\left\{\underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(1)}}(z, \mathfrak{a}_j) + \cdots\right\}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 116
+    where: 'p. 112, the last sum'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum_{i=1,\ \varepsilon_j \neq 0}^{n}'
+    corrected: '\sum_{j=1,\ \varepsilon_j \neq 0}^{n}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 117
+    where: 'p. 113, (54c)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\genfrac{[}{]}{0pt}{}{-\beta}{r, r-3}'
+    corrected: '\genfrac{[}{]}{0pt}{}{-\beta+1}{r, r-3}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 119
+    where: 'p. 115, the last line of the first form'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_k^{(1)}}(z, \mathfrak{a}_j)}{dx}'
+    corrected: '\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_k^{(1)}}(x, \mathfrak{a}_j)}{dx}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 119
+    where: 'p. 115, the second term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{d\underset{\mathfrak{N},\mathfrak{M};\breve{\mathfrak{N}},\breve{\mathfrak{M}}}{\breve{\mathsf{F}}_{ki}^{(2)}}(x, z)}{dz}'
+    corrected: '\frac{d\underset{\mathfrak{N},\mathfrak{M};\breve{\mathfrak{N}},\breve{\mathfrak{M}}}{\breve{\mathsf{F}}_{ki}^{(2)}}(x, z)}{dx}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 121
+    where: 'p. 117, item 5'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'y_{\infty j}'
+    corrected: '\mathfrak{p}_{\infty j}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 121
+    where: 'p. 117'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '§ 10</xref>, wonach'
+    corrected: '§ 7</xref>, wonach'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 123
+    where: 'p. 119, the last line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '- \sum_{(\mathfrak{A})}\sum_{j=1,\ \varepsilon_j \neq 0}^{n}\left['
+    corrected: '+ \sum_{(\mathfrak{A})}\sum_{j=1,\ \varepsilon_j \neq 0}^{n}\left['
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 123
+    where: 'p. 119, (56), third line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '- \sum_{(\mathfrak{A})}\sum_{j=1,\ \varepsilon_j=0}^{n} -\alpha_j'
+    corrected: '+ \sum_{(\mathfrak{A})}\sum_{j=1,\ \varepsilon_j=0}^{n} -\alpha_j'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 123
+    where: 'p. 119, (56), fourth line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '- \sum_{(\mathfrak{A})}\sum_{j=1,\ \varepsilon_j=1}^{n}(-\alpha_j + 1)'
+    corrected: '+ \sum_{(\mathfrak{A})}\sum_{j=1,\ \varepsilon_j=1}^{n}(-\alpha_j + 1)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 124
+    where: 'p. 120, item 3'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\right]_{\tau^2} \cdot'
+    corrected: '\right]_{\tau^{-2}} \cdot'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 124
+    where: 'p. 120, the term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left[\breve{\mathfrak{E}}_{j''}^{(1)}\bigl(\overset{a''}{x}_\tau, \mathfrak{a}_{j''}''\bigr)\right]_{\tau^{-1}}'
+    corrected: '\left[\frac{1}{\tau^{\breve{\alpha}_{j''}''}}\,\overset{\breve{a}''}{\breve{\mathfrak{E}}}{}_{j''}^{(1)}\bigl(\overset{a''}{x}_\tau, \mathfrak{a}_{j''}''\bigr)\right]_{\tau^{-1}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 124
+    where: 'p. 120, (58), second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\overset{\breve{a}''}{\breve{\mathfrak{E}}}{}_{j''}}\bigl(\overset{a''}{x}_\tau, \mathfrak{n}_\nu\bigr)'
+    corrected: '\overset{\breve{a}''}{\breve{\mathfrak{E}}}{}_{j''}^{(2)}}\bigl(\overset{a''}{x}_\tau, \mathfrak{n}_\nu\bigr)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 125
+    where: 'p. 121, the second term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathfrak{E}_i^{(2)}(z, \mathfrak{a}_{j''}'')\right.'
+    corrected: '\mathfrak{E}_i^{(2)}(z, \mathfrak{a}_{j''}'') \cdot \tau\right.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 125
+    where: 'p. 121, the third term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathfrak{E}_i^{(3)}(z, \mathfrak{a}_{j''}'') + \cdots'
+    corrected: '\mathfrak{E}_i^{(3)}(z, \mathfrak{a}_{j''}'') \cdot \tau^2 + \cdots'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 126
+    where: 'p. 122'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathrm{II}_{h+3}'
+    corrected: '\mathrm{II}_{h+1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 127
+    where: 'p. 123'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Sei wieder <m>\mathfrak{d}_\delta \neq \mathfrak{M}, \mathfrak{N}, \{\mathfrak{A}\}, \{\mathfrak{P}_\infty\}</m>; dann folgt für <m>s = 0'
+    corrected: 'Sei wieder <m>\mathfrak{d}_\delta \neq \mathfrak{M}, \mathfrak{N}, \{\mathfrak{A}\}, \{\mathfrak{P}_\infty\}</m>; dann folgt für <m>r = 0'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 128
+    where: 'p. 124, (62)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\breve{F}}_{kj''}\bigl('
+    corrected: '\breve{F}}_{kj''}^{(2)}\bigl('
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 128
+    where: 'p. 124, the term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{d\mathfrak{F}_{j''}^{(1)}\bigl(\overset{a''}{z}_t, \mathfrak{a}_{j''}''\bigr)}{dt}'
+    corrected: '\frac{d\overset{a''}{\mathfrak{F}}{}_{j''}^{(1)}\bigl(\overset{a''}{z}_t, \mathfrak{a}_{j''}''\bigr)}{dt}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 129
+    where: 'p. 125, item 5'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\breve{F}_{ki}^{(2)}\bigl(x_\tau, \overset{\infty}{z}_t\bigr)'
+    corrected: '\breve{F}_{kj}^{(2)}\bigl(x_\tau, \overset{\infty}{z}_t\bigr)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 129
+    where: 'p. 125, item 5'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum_{\delta=1}^{\infty}\gamma\,'
+    corrected: '\sum_{\delta=1}^{\infty}\delta\,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 130
+    where: 'p. 126, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathfrak{E}_\nu^{(s+1)}}\bigl(\overset{m}{z}_t, \mathfrak{d}_\delta\bigr)'
+    corrected: '\mathfrak{E}_\nu^{(s+1)}}\bigl(\overset{n}{z}_t, \mathfrak{d}_\delta\bigr)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 131
+    where: 'p. 127, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\breve{\mathfrak{F}}_\delta^{(s+1)}'
+    corrected: '\breve{\mathfrak{F}}_\delta^{(r+1)}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 131
+    where: 'p. 127'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'der Reihe eine von den Stellen'
+    corrected: 'der Reihe nach eine von den Stellen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 131
+    where: 'p. 127, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\overset{\breve{a}}{\breve{\psi}}_j}'
+    corrected: '\overset{\breve{a}}{\breve{\psi}}_j^{(\mathfrak{m})}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 131
+    where: 'p. 127, the third line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\breve{\mathfrak{F}}_\nu^{(s+1)}'
+    corrected: '\breve{\mathfrak{F}}_\nu^{(r+1)}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 131
+    where: 'p. 127, the fourth line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '= \left[\frac{1}{t^{\alpha_j}}\,\underset{\mathfrak{N}}{\overset{a}{\varphi}'
+    corrected: '= -\left[\frac{1}{t^{\alpha_j}}\,\underset{\mathfrak{N}}{\overset{a}{\varphi}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 131
+    where: 'p. 127, footnote'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(68)</xref> direkt'
+    corrected: '(69)</xref> direkt'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 133
+    where: 'p. 129, the middle term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{D_0^{(\mathfrak{n}_{\nu''}'')}}{t}'
+    corrected: '\frac{D_1^{(\mathfrak{n}_{\nu''}'')}}{t}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 135
+    where: 'p. 131'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\cdot \frac{1}{t} + \sum_{\gamma=0}^{\infty}'
+    corrected: '\cdot \frac{1}{t} - \sum_{\gamma=0}^{\infty}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 135
+    where: 'p. 131'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{d\breve{\psi}^{(\mathfrak{m}'')}(x)}{dx}'
+    corrected: '\frac{d\breve{\psi}_k^{(\mathfrak{m}'')}(x)}{dx}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 135
+    where: 'p. 131'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\overset{a,-}{E}{}_{j''k}^{(1)}'
+    corrected: '\overset{a'',-}{E}{}_{j''k}^{(1)}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Of 12 findings, 11 were real and are fixed: a breve on 𝔐̆ (PDF 130), the bar over A⁻¹ (PDF 81), three supplied subscripts or accents removed (PDF 95, 97, 128), a dash in (39), a prime in § 22 d), italic b_β in the Einleitung, a stray full stop, an italic phrase, and a comment on a blemish (PDF 83). The checks finding on 'Entwicklungstheorem' is rejected: the page spells it correctly."
+corrections: "2026-12-28: 45 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
