@@ -403,8 +403,8 @@
         </p>
 
         <p>
-            <!-- In the exponent of mu y_lambda the denominator's first letter is read tau; no bar of its own is visible apart from the fraction bar. "für s-bar = -sigma-bar mu y_lambda = nu d_lambda": no comma between the two equations on the page; kept. -->
-            In der Tat ist nach <xref ref="berliner-1918-eq-37"/> <m>\mu y_\lambda = x_\lambda \cdot e^{\frac{s}{\tau - z_\lambda}}</m> <m>(\lambda = 1, 2, 3)</m> die Parameterdarstellung der durch <m>P(x_\lambda)</m> gehenden <m>W</m>-Kurve, mithin ist nach <xref ref="berliner-1918-eq-42"/>, <xref ref="berliner-1918-eq-44"/>, <xref ref="berliner-1918-eq-45"/> für <m>\overline{s} = -\overline{\sigma}</m> <m>\mu y_\lambda = \nu d_\lambda</m> <m>(\lambda = 1, 2, 3)</m> und die <m>W</m>-Kurve geht also durch den Pol <m>(d_\lambda)</m>.
+            <!-- In the exponent of mu y_lambda the numerator is s-bar (its own short bar above the s); the denominator's first letter is read tau, with no bar of its own visible apart from the fraction bar. "für s-bar = -sigma-bar mu y_lambda = nu d_lambda": no comma between the two equations on the page; kept. -->
+            In der Tat ist nach <xref ref="berliner-1918-eq-37"/> <m>\mu y_\lambda = x_\lambda \cdot e^{\frac{\overline{s}}{\tau - z_\lambda}}</m> <m>(\lambda = 1, 2, 3)</m> die Parameterdarstellung der durch <m>P(x_\lambda)</m> gehenden <m>W</m>-Kurve, mithin ist nach <xref ref="berliner-1918-eq-42"/>, <xref ref="berliner-1918-eq-44"/>, <xref ref="berliner-1918-eq-45"/> für <m>\overline{s} = -\overline{\sigma}</m> <m>\mu y_\lambda = \nu d_\lambda</m> <m>(\lambda = 1, 2, 3)</m> und die <m>W</m>-Kurve geht also durch den Pol <m>(d_\lambda)</m>.
         </p>
 
         <p>
@@ -520,8 +520,9 @@
                 <mrow>\amp \quad = \bigl[\ln[\varphi(t) - z_\lambda] + \ln(z_{\lambda+1} - z_{\lambda+2})\bigr] \frac{d}{dt} \left[\frac{\psi(t)}{\varphi'(t)}\right], \qquad (\lambda = 1, 2, 3),</mrow>
             </md>
             wo die Hauptwerte der Logarithmen gemeint sind, da nach <xref ref="berliner-1918-eq-27"/>
+            <!-- In the second fraction the denominator is printed phi(t) - z_lambda with no bar over phi (same as in the first fraction); kept as printed, harmless since phi-bar(t) is identically phi(t) by (56). -->
             <md>
-                <mrow>\frac{dx_\lambda}{dt} : x_\lambda = \frac{\psi(t)}{\varphi(t) - z_\lambda} \quad\text{und}\quad \frac{d\overline{x}_\lambda}{dt} : \overline{x}_\lambda = \frac{\overline{\psi}(t)}{\overline{\varphi}(t) - z_\lambda} \qquad \text{ist, also:}</mrow>
+                <mrow>\frac{dx_\lambda}{dt} : x_\lambda = \frac{\psi(t)}{\varphi(t) - z_\lambda} \quad\text{und}\quad \frac{d\overline{x}_\lambda}{dt} : \overline{x}_\lambda = \frac{\overline{\psi}(t)}{\varphi(t) - z_\lambda} \qquad \text{ist, also:}</mrow>
             </md>
             <md>
                 <mrow>\ln[\overline{\varphi}(t) - z_\lambda] = \varrho(t) \ln[\varphi(t) - z_\lambda] + [\varrho(t) - 1] \ln(z_{\lambda+1} - z_{\lambda+2}), \qquad \text{wo}</mrow>

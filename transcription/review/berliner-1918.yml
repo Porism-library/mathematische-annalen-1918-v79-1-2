@@ -1,0 +1,24 @@
+entry: berliner-1918
+decisions:
+  - pdf_page: 35
+    where: "§ 6, paragraph 'In der Tat ist nach (37) ...', exponent of mu y_lambda"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["s", "\\overline{s}"]
+    note: "At 300 dpi the numerator of the exponent clearly has its own short bar above the s, separate from the fraction bar. That matches 'für s-bar = -sigma-bar' in the next line. Now set as \\overline{s}, and the comment is updated."
+  - pdf_page: 38
+    where: "§ 7, display (57), first line, second exponent"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "Close zoom shows bars over psi and phi' in the first exponent. The second exponent is too small and faint at 150 dpi to show bars either way. The first line is about C-bar, so its exponents must be psi-bar/phi-bar' (from (55), (56)), and both exponents of the line must be the same. The barred reading stays, and the existing comment already records the faintness."
+  - pdf_page: 39
+    where: "§ 7, unnumbered display after (58), second fraction's denominator"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "The denominator shows plain phi(t) - z_lambda. The gap under the fraction bar is the same as in the unbarred first fraction, and no bar is visible (the next line's phi-bar is clearly barred). Set as printed with a comment. It makes no difference mathematically, since phi-bar ≡ phi by (56)."
+summary: "Two of the three findings were real and are fixed: a bar dropped from s-bar on PDF 35, and a bar over phi on PDF 39 that the page does not print. The doubtful second exponent of (57) on PDF 38 keeps its bars, as the first exponent and the mathematics require."
