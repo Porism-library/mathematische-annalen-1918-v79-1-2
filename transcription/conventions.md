@@ -24,3 +24,13 @@ The places in the scan these rules were read from are pictured in the catalog: `
 ## References
 
 - **Places in works outside this book** (a page, section or formula of a cited memoir): keep the printed words and add after them `<!-- XREF: outside this book (what and where) -->`; no `xref`. A reference in words to another part of the same entry with no printed label ("du numéro précédent") stays as plain words. (see PDF 10, 14)
+
+## Corrected misprints
+
+- An apparent misprint is corrected in the text, with a footnote at the spot (`xml:id="…-corrected-k"`,
+  shown as "corrected") that gives what the original prints (the library's transcription policy). This is
+  done only where the page is clear, only one correction works, the surrounding text or mathematics forces
+  it and nothing else has to change, and only when a second reviewer who is not shown the correction
+  arrives at it too.
+- Everything else stays as printed, with a comment: unusual or inconsistent notation, old spelling, slips
+  of punctuation, and anything that may be an error of the author's mathematics rather than of the printing.

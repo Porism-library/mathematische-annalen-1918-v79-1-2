@@ -29,4 +29,14 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The curved cross is how this typeface prints the ordinary product sign ×. \\times is the same symbol, and the transcription is unchanged. If the project wants it recorded, the book-wide glyph rule is for a person to add to conventions.md."
+  - pdf_page: 179
+    where: 'p. 175'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Eigenschaft der äußeren Masse'
+    corrected: 'Eigenschaft der äußeren Maße'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One reviewer, four findings. Two are fixed: a handwritten marginal \"+ ε\" on PDF 167 is removed, and the comma after (10) on PDF 179 becomes a full stop. The full stops after (ζ), (η), (ϑ) were already in the file, and × for the curved product sign stands. The page images were read only at 150 dpi, because the shell (and so ./scan zoom) was not available in this session."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

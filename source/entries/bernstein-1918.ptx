@@ -74,7 +74,7 @@
         <lemma xml:id="bernstein-1918-lemma-preliminary">
             <statement>
                 <p>
-                    Si <m>f(x)</m> est une fonction continue sur <m>0\,1</m>, analytique<!-- Original: footnote *), page 2 --><fn xml:id="bernstein-1918-fn-quasi">On a évidemment une proposition analogue (mutatis mutandis) pour les fonctions quasi-analytiques.</fn> sur une partie <m>\left(\frac{1}{2} - c, \frac{1}{2} + c\right)</m> de ce segment, les polynomes interpolateurs <m>P_{n_k}(x)</m> correspondant à <m>(n_k+1)</m> nœuds équidistants, fournissent dans un intervalle fixe asses<!-- Misprint for "assez", kept as printed: the last letter has the shape of the s before it. --> petit <m>\left(\frac{1}{2} - \delta, \frac{1}{2} + \delta\right)</m> une approximation égale à <m>\varrho^{n_k}</m>, où <m>\varrho \lt 1</m>.
+                    Si <m>f(x)</m> est une fonction continue sur <m>0\,1</m>, analytique<!-- Original: footnote *), page 2 --><fn xml:id="bernstein-1918-fn-quasi">On a évidemment une proposition analogue (mutatis mutandis) pour les fonctions quasi-analytiques.</fn> sur une partie <m>\left(\frac{1}{2} - c, \frac{1}{2} + c\right)</m> de ce segment, les polynomes interpolateurs <m>P_{n_k}(x)</m> correspondant à <m>(n_k+1)</m> nœuds équidistants, fournissent dans un intervalle fixe assez petit <m>\left(\frac{1}{2} - \delta, \frac{1}{2} + \delta\right)</m> une approximation égale à <m>\varrho^{n_k}</m>, où <m>\varrho \lt 1</m>.
                 </p>
             </statement>
         </lemma>
@@ -205,8 +205,7 @@
                 <mrow>P_{2n}(x) \amp = -x</mrow>
                 <mrow>\amp + 2\sum_{i=1}^{i=n} \frac{(-1)^{i-1} n^{n+i}}{(n+i)(n+i-1) \cdot n!\,(i-1)!} \cdot (x+1)\cdots x\left(x - \frac{1}{n}\right)\cdots\left(x - \frac{i-1}{n}\right).</mrow>
             </md>
-            <!-- The page prints "pour.reconnaître", a speck between the words, and "| P_{2n}(x)," with no closing bar before the comma; the speck is left out, the missing bar kept as printed. -->
-            A cause de la symétrie de <m>|x|</m> nous pouvons nous borner à considérer les valeurs négatives de <m>x</m> et nous remarquons alors que tous les termes sous la somme sont de même signe. Donc, pour reconnaître que <m>|P_{2n}(x)</m>, croît au delà de toute limite dans tout intervalle, il suffit de constater que le seul terme
+            A cause de la symétrie de <m>|x|</m> nous pouvons nous borner à considérer les valeurs négatives de <m>x</m> et nous remarquons alors que tous les termes sous la somme sont de même signe. Donc, pour reconnaître que <m>|P_{2n}(x)|</m>,<fn xml:id="bernstein-1918-corrected-1">The original prints <m>P_{2n}(x)</m> with only the first of its two bars, an apparent misprint.</fn> croît au delà de toute limite dans tout intervalle, il suffit de constater que le seul terme
             <md>
                 <mrow>I_n(x) = \frac{2n^{2n}(x+1)\cdots x\left(x - \frac{1}{n}\right)\cdots\left(x - \frac{n-1}{n}\right)}{2n(2n-1)\, n!\,(n-1)!}</mrow>
             </md>
@@ -371,7 +370,7 @@
             <md>
                 <mrow>\cos\frac{k\pi}{2^{n+1}},\ \cos\frac{(k+1)\pi}{2^{n+1}},\ \cdots,\ \cos\frac{k+2^n-1}{2^{n+1}}\pi</mrow>
             </md>
-            du segment <m>\left(\cos\frac{k\pi}{2^{n+1}}, \sin\frac{(k-1)\pi}{2^{n+1}}\right)</m> qui, quel que soit <m>k</m>, n'occupe qu'une partie du segment <m>(-1, +1)</m>. Parmi les exemples de fonctions extrapolables nous pourrions indiquer aussi la fonction de Weierstrass<!-- Original: footnote *), page 9 --><fn xml:id="bernstein-1918-fn-weierstrass">Voir le § 7 de mon article <q>Sur la valeur asymptotique de la meilleure approximation des fonctions analytiques</q> (en russe). <pubtitle>Communications de la Soc. Math. de Kharkow</pubtitle>, t. 13.<!-- XREF: outside this book (Communications de la Société Mathématique de Kharkow, t. 13) --></fn> sans dérivée. Mais il sera impossible, en général, de faire tendre vers <m>0</m> la partie du segment où se trouvent tous les nœuds donnés. En effet, si le polynome de Lagrange de degré donné <m>n_k</m> tendait dans ce cas vers un polynome limite, ce serait nécessairement le polynome de Taylor, et la fonction serait analytique (en admettant que les degrés de ces polynomes <m>n_k</m> soint tels que <m>\frac{n_{k+1}}{n_k}</m> reste borné) ou tout au moins indéfiniment dérivable et développable en série de Taylor, dont la sommation pourrait être faite par groupement de termes.
+            du segment <m>\left(\cos\frac{k\pi}{2^{n+1}}, \sin\frac{(k-1)\pi}{2^{n+1}}\right)</m> qui, quel que soit <m>k</m>, n'occupe qu'une partie du segment <m>(-1, +1)</m>. Parmi les exemples de fonctions extrapolables nous pourrions indiquer aussi la fonction de Weierstrass<!-- Original: footnote *), page 9 --><fn xml:id="bernstein-1918-fn-weierstrass">Voir le § 7 de mon article <q>Sur la valeur asymptotique de la meilleure approximation des fonctions analytiques</q> (en russe). <pubtitle>Communications de la Soc. Math. de Kharkow</pubtitle>, t. 13.<!-- XREF: outside this book (Communications de la Société Mathématique de Kharkow, t. 13) --></fn> sans dérivée. Mais il sera impossible, en général, de faire tendre vers <m>0</m> la partie du segment où se trouvent tous les nœuds donnés. En effet, si le polynome de Lagrange de degré donné <m>n_k</m> tendait dans ce cas vers un polynome limite, ce serait nécessairement le polynome de Taylor, et la fonction serait analytique (en admettant que les degrés de ces polynomes <m>n_k</m> soient tels<fn xml:id="bernstein-1918-corrected-2">The original prints <q>soint</q>, an apparent typo.</fn> que <m>\frac{n_{k+1}}{n_k}</m> reste borné) ou tout au moins indéfiniment dérivable et développable en série de Taylor, dont la sommation pourrait être faite par groupement de termes.
         </p>
     </section>
 
@@ -385,7 +384,7 @@
             <md>
                 <mrow>I = \int_a^b f(x)\, dx</mrow>
             </md>
-            l'intégrale à calculer, où <m>f(x)</m> est une fonction continue, et soit <m>E_n f(x)</m> la meilleure approximation de <m>f(x)</m> au moyen d'un polynome de degré <m>n</m> sur <m>ab</m>. Ecrivons <m>f(x) = P_{2n+1}(x) + [f(x) - P_{2n+1}(x)]</m>, ou <m>P_{2n+1}(x)</m> est le polynome d'approximation de degré <m>(2n+1)</m> de <m>f(x)</m>. Ceci posé, pour calculer
+            l'intégrale à calculer, où <m>f(x)</m> est une fonction continue, et soit <m>E_n f(x)</m> la meilleure approximation de <m>f(x)</m> au moyen d'un polynome de degré <m>n</m> sur <m>ab</m>. Ecrivons <m>f(x) = P_{2n+1}(x) + [f(x) - P_{2n+1}(x)]</m>, où <m>P_{2n+1}(x)</m><fn xml:id="bernstein-1918-corrected-3">The original prints <q>ou</q>, an apparent typo.</fn> est le polynome d'approximation de degré <m>(2n+1)</m> de <m>f(x)</m>. Ceci posé, pour calculer
             <!-- page 10 (PDF 14) -->
             l'intégrale <m>I</m>, appliquons le procédé de Gauss, en désignant par <m>I_{n+1}</m> la valeur approchée
             <md>
@@ -395,9 +394,9 @@
             <md>
                 <mrow>\sum_{i=0}^{i=n} A_i a_i^k = \frac{b^{k+1} - a^{k+1}}{k+1} \qquad (\text{si } 0 \leqq k \leqq 2n+1).</mrow>
             </md>
-            Donc,
+            Donc,<fn xml:id="bernstein-1918-corrected-4">The original prints <m>n+1</m> as the upper limit, an apparent misprint. The sums before and after it end with <m>n</m>.</fn>
             <md>
-                <mrow>\sum_{i=0}^{i=n+1} A_i P_{2n+1}(a_i) = \int_a^b P_{2n+1}(x)\, dx,</mrow>
+                <mrow>\sum_{i=0}^{i=n} A_i P_{2n+1}(a_i) = \int_a^b P_{2n+1}(x)\, dx,</mrow>
             </md>
             et par conséquent
             <md>
@@ -502,8 +501,7 @@
             <md>
                 <mrow>\int_{-1}^{+1} \frac{dx}{3-x} = \int_0^1 \frac{dx}{1+x} = \log 2,</mrow>
             </md>
-            <!-- Misprint kept as printed: the first denominator prints "5" (flat top bar, like the 5 in "n = 1, 2, ..., 9" above), where the equality and E_n = 1/(8(3+2√2)^n) need 3, as in the second fraction. -->
-            on commet une erreur inférieure à <m>\frac{4}{8[5+2\sqrt{2}]^9} = \frac{1}{2(3+2\sqrt{2})^9} \lt \frac{1}{10^7}</m>.
+            on commet une erreur inférieure à <m>\frac{4}{8[3+2\sqrt{2}]^9} = \frac{1}{2(3+2\sqrt{2})^9} \lt \frac{1}{10^7}</m>.
         </p>
 
         <p>

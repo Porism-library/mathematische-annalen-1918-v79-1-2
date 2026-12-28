@@ -18,4 +18,14 @@ decisions:
     severity: minor
     verdict: fixed
     note: "The lower bars of the two signs around ξ_1 are faint, but traces show. The same interval is printed clearly with ≦ two lines below, and the closed triangle needs ≦. Kept \\leqq and added a source comment."
+  - pdf_page: 159
+    where: 'p. 155'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'im Primfaktoren'
+    corrected: 'in Primfaktoren'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "All three findings are marks that failed to print on PDF 148–149: two absolute-value bars and the lower bars of a pair of ≦ signs. The sense and the same formulas printed nearby settle each one. The transcription's readings are kept, and source comments now record what the page shows. No other changes."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -14,4 +14,23 @@ decisions:
     verdict: fixed
     cause: mended
     note: "The page prints the misprint 'letstes' (clear in the zoom). The transcription had silently corrected it to 'letztes'. It is now kept as printed, with an XML comment."
+  - pdf_page: 56
+    where: 'p. 52'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'ein endliche Abbruchreihe'
+    corrected: 'eine endliche Abbruchreihe'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 59
+    where: 'p. 55'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Entwickelunganstöße'
+    corrected: 'Entwickelungsanstöße'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One real error: the misprint 'letstes' on PDF 46 had been silently corrected, and it is now kept as printed with a comment. The \\prec check is rejected because the page plainly shows ≺, which is distinct from the plain < used elsewhere in the article."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
