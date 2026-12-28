@@ -370,7 +370,7 @@
         </p>
 
         <p>
-            Es ist einerseits bei jeder Einschließung von <m>A</m> in Kugeln die Summe ihrer Volumina <m>\geqq m(A)</m>, also <m>L_q(A) \geqq m(A)</m>. Andererseits kann man nach bekannten Überdeckungssätzen von Vitali und Lebesgue <m>A</m> in Kugeln von beliebig kleinen Durchmessern so einschließen, daß die Summe ihrer Volumina <m>m(A)</m> beliebig wenig übertrifft, also ist stets <m>L_{q\varrho}(A) \leqq m(A) + \varepsilon</m><!-- "+ ε" stands a little beyond the right edge of the type area, lighter than the rest of the line, but it is printed. --> und <m>L_q(A) \leqq m(A)</m>.
+            Es ist einerseits bei jeder Einschließung von <m>A</m> in Kugeln die Summe ihrer Volumina <m>\geqq m(A)</m>, also <m>L_q(A) \geqq m(A)</m>. Andererseits kann man nach bekannten Überdeckungssätzen von Vitali und Lebesgue <m>A</m> in Kugeln von beliebig kleinen Durchmessern so einschließen, daß die Summe ihrer Volumina <m>m(A)</m> beliebig wenig übertrifft, also ist stets <m>L_{q\varrho}(A) \leqq m(A)</m><!-- The scan shows "+ ∈" after "m(A)", beyond the right edge of the type area, lighter and in shapes unlike the article's type (a small + and a ∈-shaped epsilon): a reader's handwritten addition, left out. --> und <m>L_q(A) \leqq m(A)</m>.
         </p>
 
         <!-- page 164 (PDF 168) -->
@@ -885,7 +885,8 @@
             Die Funktion <xref ref="hausdorff-1918-eq-9"/> läßt sich unter allgemeineren Voraussetzungen betrachten.<!-- Original: footnote *), page 175 --><fn xml:id="hausdorff-1918-fn-radon"><m>f(X) = L(AX)</m> ist für die bezüglich <m>L</m> meßbaren Mengen <m>X</m> eine absolut additive Mengenfunktion, <m>\varphi(x)</m> die zugeordnete Punktfunktion. Vgl. die Schrift von J. Radon, <articletitle>Theorie und Anwendungen der absolut additiven Mengenfunktionen</articletitle> (<pubtitle>Wiener Akad. Ber.</pubtitle> 122 (1913), S. 1295<ndash/>1438)<!-- The last digit of the year is blurred; it reads as 3 (compare the 3 and the 8 of "1438"), not 8 as the OCR has it. -->, die für die Behandlung Carathéodoryscher Maße noch mancherlei Stoff bietet. Statt der Abbildung <m>x^* = \varphi(x)</m> (vgl. dazu Radon, S. 1343<!-- The digits of "1343" are blurred; the second reads as 3, within the range 1295–1438. --><!-- XREF: outside this book (Radon, Theorie und Anwendungen der absolut additiven Mengenfunktionen, Wiener Akad. Ber. 122 (1913), S. 1343) -->) könnte man auch die eineindeutige Abbildung <m>x^* = x + \varphi(x)</m> heranziehen, auf die mich Herr Carathéodory brieflich aufmerksam machte.</fn> Das äußere Maß <m>L</m> möge für einzelne Punkte verschwinden, und es gebe über jeder Menge eine maßgleiche Borelsche Menge; <m>A</m> liege im Intervall <m>J_0^a</m> und habe positives (endliches) <m>L(A) = L</m>. <m>\varphi(x)</m> geht monoton von <m>0</m> bis <m>L</m>, wenn <m>x</m> von <m>0</m> bis <m>a</m> geht. Wegen der Meßbarkeit der Intervalle ist
             <md>
                 <!-- Original: (10) -->
-                <mrow xml:id="hausdorff-1918-eq-10" number="yes">\varphi(\xi) - \varphi(x) = L(A_x^\xi) \qquad (x \lt \xi),</mrow>
+                <mrow xml:id="hausdorff-1918-eq-10" number="yes">\varphi(\xi) - \varphi(x) = L(A_x^\xi) \qquad (x \lt \xi).</mrow>
+                <!-- The mark after "(x < ξ)" is small and soft; it reads as a full stop, not a comma. -->
             </md>
             insbesondere
             <md>
