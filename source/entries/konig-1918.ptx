@@ -53,13 +53,12 @@
         </p>
 
         <p>
-            In einem IV. Abschnitt wird der <em>Zusammenhang zwischen allen Elementarfunktionen und -Differentialen von zwei Variabeln und gleicher Ordnung untereinander</em>, d. i. im wesentlichen der Zusammenhang zwischen (s. <xref ref="konig-1918-sec-12" text="custom">§ 12</xref>).
-            <!-- The left-hand subscripts under F in the third line print without visible breves here (on PDF 82 the same differential has them); kept as the page shows (see notes). -->
+            In einem IV. Abschnitt wird der <em>Zusammenhang zwischen allen Elementarfunktionen und -Differentialen von zwei Variabeln und gleicher Ordnung untereinander</em>, d. i. im wesentlichen der Zusammenhang zwischen (s. <xref ref="konig-1918-sec-12" text="custom">§ 12</xref>).<fn xml:id="konig-1918-corrected-1">The original prints <m>\mathfrak{N}, \mathfrak{M}</m> under <m>F</m> in the third line, without breves, an apparent misprint. The differentials of <m>(K)</m> belong to <m>\breve{\mathfrak{N}}, \breve{\mathfrak{M}}</m> throughout.</fn>
             <!-- In the third line a small tick stands over the top right of z in (z, x) and looks like a prime; the argument is (z, x) as in the lines above, so it is read as a blemish. -->
             <md>
                 <mrow>\amp \underset{\mathfrak{M},\mathfrak{N}}{E_{ik}^{(h+1)}}(z, x) \amp\amp \text{und} \amp\amp \frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{F}_{ki}^{(h+1)}}(x, z)}{dx},</mrow>
                 <mrow>\amp \underset{\mathfrak{M},\mathfrak{N}}{E_{ik}^{(h+1)}}(z, x) \amp\amp \text{und} \amp\amp \underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\breve{E}_{ki}^{(h+1)}}(x, z),</mrow>
-                <mrow>\amp \frac{d\underset{\mathfrak{N},\mathfrak{M}}{F_{ik}^{(h+1)}}(z, x)}{dz} \amp\amp \text{und} \amp\amp \frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{F}_{ki}^{(h+1)}}(x, z)}{dx}</mrow>
+                <mrow>\amp \frac{d\underset{\breve{\mathfrak{N}},\breve{\mathfrak{M}}}{F_{ik}^{(h+1)}}(z, x)}{dz} \amp\amp \text{und} \amp\amp \frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{F}_{ki}^{(h+1)}}(x, z)}{dx}</mrow>
             </md>
             gegeben durch die drei Reihen von <term>Vertauschungstheoremen 1., 2., 3. Art</term>, <m>\mathrm{I}_{h+1}</m>, <m>\mathrm{II}_{h+1}</m>, <m>\mathrm{III}_{h+1}</m> <m>(h = 0, 1, 2, \cdots)</m> bzw. zwischen den Funktionen und Differentialen, Funktionen und Funktionen, Differentialen und Differentialen. Vert. <m>\mathrm{I}_1</m> sagt insbesondere: es ist
             <md>
@@ -75,7 +74,7 @@
         <p>
             In einem VI. Abschnitt suche ich den Koeffizienten von <m>t^r \tau^s</m> und gelange dadurch zu den <term>Reziprozitätstheoremen 1., 2., 3. Art</term> <m>\mathrm{I}_{h+1}</m>,
             <!-- page 80 (PDF 84) -->
-            <m>\mathrm{II}_{h+1}</m>, <m>\mathrm{III}_{h+1}</m>, welche die <em>Zusammenhänge zwischen den Entwicklungkoeffizienten der Elementarfunktionen und -Differentiale</em> liefern. Das Theorem <m>\mathrm{I}_1</m> besagt insbesondere: Der <m>r^{\text{te}}</m> Entwicklungskoeffizient der zur Stelle <m>\mathfrak{d}_\delta</m> gehörigen Elementarfunktion <m>(s+1)^{\text{ter}}</m> Ordnung an der Stelle <m>b_\beta</m> ist entgegengesetzt gleich dem <m>s^{\text{ten}}</m> Entwicklungskoeffizienten des zu <m>b_\beta</m> gehörigen Elementardifferentials <m>(r+1)^{\text{ter}}</m> Ordnung an der Stelle <m>\mathfrak{d}_\delta</m>. Bemerkenswert ist dazu das Korollar <m>\mathrm{I}_1^*</m>.
+            <m>\mathrm{II}_{h+1}</m>, <m>\mathrm{III}_{h+1}</m>, welche die <em>Zusammenhänge zwischen den Entwicklungskoeffizienten der Elementarfunktionen und -Differentiale</em><fn xml:id="konig-1918-corrected-2">The original prints <q>Entwicklungkoeffizienten</q>, an apparent typo.</fn> liefern. Das Theorem <m>\mathrm{I}_1</m> besagt insbesondere: Der <m>r^{\text{te}}</m> Entwicklungskoeffizient der zur Stelle <m>\mathfrak{d}_\delta</m> gehörigen Elementarfunktion <m>(s+1)^{\text{ter}}</m> Ordnung an der Stelle <m>b_\beta</m> ist entgegengesetzt gleich dem <m>s^{\text{ten}}</m> Entwicklungskoeffizienten des zu <m>b_\beta</m> gehörigen Elementardifferentials <m>(r+1)^{\text{ter}}</m> Ordnung an der Stelle <m>\mathfrak{d}_\delta</m>. Bemerkenswert ist dazu das Korollar <m>\mathrm{I}_1^*</m>.
         </p>
 
         <p>
@@ -151,10 +150,9 @@
             </figure>
 
             <p>
-                Die komplexe <m>z</m>-Ebene <m>E</m> sei in nebenstehender schematischer Weise zu <m>E'</m> zerschnitten. In <m>E'</m> seien <m>n</m> eindeutige analytische bis auf Pole reguläre Funktionen <m>y_i</m> <m>(i = 1, 2, \cdots, n)</m> gegeben, welche bei analytischer Fortsetzung über die von <m>O</m> nach den Punkten <m>a_1, a_2, \cdots, a_s</m> führenden Schnitte die linearen homogenen Substitutionen <m>A_1</m>, <m>A_2</m>, <m>\cdots</m>, <m>A_s</m> mit dem Produkt 1 erfahren: <m>y_i^* = Ay_i</m>. Alle derartigen Systeme <m>y_i</m> bilden eine <em>Klasse</em> <m>(K)</m>. Ich bedecke <m>E</m> mit <m>n</m> kongruenten Exemplaren <m>E_i'</m> und denke mir <m>y_i</m> auf <m>E_i'</m> ausgebreitet; die Stelle von <m>E_i'</m> mit dem Spurpunkt <m>\mathfrak{p}</m> <m>(z = p)</m> auf <m>E'</m> bezeichne ich mit <m>\mathfrak{p}_i'</m>. Es gehören dann zu jeder Stelle <m>\mathfrak{p}</m> von <m>E'</m> <m>n</m> Funktionselemente <m>y_i = P_i(t)</m>, wo <m>t</m> eine Ortsuniformisierende zu <m>\mathfrak{p}</m> ist.<!-- Original: footnote *), page 83 --><fn xml:id="konig-1918-fn-weierstrass-bez">Ich bediene mich dabei der Weierstraßschen Bezeichnungsweise, wonach <m>\mathfrak{P}(t)</m> bzw. <m>P(t)</m> das Zeichen für eine reguläre bzw. nur endlichviele negative Potenzen enthaltende Potenzreihe ist.</fn> Das gilt auch für die Randstellen von <m>E'</m> mit Ausnahme der Punkte <m>a</m>. Hier lege ich durch eine Substitution <m>L</m>, welche <m>A</m> in die Normalform
-                <!-- "i_1 α''" in the third line is as printed (the analogous line on PDF 88 has "i ᾰ_1''"); see notes. -->
+                Die komplexe <m>z</m>-Ebene <m>E</m> sei in nebenstehender schematischer Weise zu <m>E'</m> zerschnitten. In <m>E'</m> seien <m>n</m> eindeutige analytische bis auf Pole reguläre Funktionen <m>y_i</m> <m>(i = 1, 2, \cdots, n)</m> gegeben, welche bei analytischer Fortsetzung über die von <m>O</m> nach den Punkten <m>a_1, a_2, \cdots, a_s</m> führenden Schnitte die linearen homogenen Substitutionen <m>A_1</m>, <m>A_2</m>, <m>\cdots</m>, <m>A_s</m> mit dem Produkt 1 erfahren: <m>y_i^* = Ay_i</m>. Alle derartigen Systeme <m>y_i</m> bilden eine <em>Klasse</em> <m>(K)</m>. Ich bedecke <m>E</m> mit <m>n</m> kongruenten Exemplaren <m>E_i'</m> und denke mir <m>y_i</m> auf <m>E_i'</m> ausgebreitet; die Stelle von <m>E_i'</m> mit dem Spurpunkt <m>\mathfrak{p}</m> <m>(z = p)</m> auf <m>E'</m> bezeichne ich mit <m>\mathfrak{p}_i'</m>. Es gehören dann zu jeder Stelle <m>\mathfrak{p}</m> von <m>E'</m> <m>n</m> Funktionselemente <m>y_i = P_i(t)</m>, wo <m>t</m> eine Ortsuniformisierende zu <m>\mathfrak{p}</m> ist.<!-- Original: footnote *), page 83 --><fn xml:id="konig-1918-fn-weierstrass-bez">Ich bediene mich dabei der Weierstraßschen Bezeichnungsweise, wonach <m>\mathfrak{P}(t)</m> bzw. <m>P(t)</m> das Zeichen für eine reguläre bzw. nur endlichviele negative Potenzen enthaltende Potenzreihe ist.</fn> Das gilt auch für die Randstellen von <m>E'</m> mit Ausnahme der Punkte <m>a</m>. Hier lege ich durch eine Substitution <m>L</m>, welche <m>A</m> in die Normalform<fn xml:id="konig-1918-corrected-3">The original prints <m>i_1\alpha''</m> in the second line, an apparent misprint. The suffix belongs to the exponent.</fn>
                 <md>
-                    <mrow>B = \begin{pmatrix} e_1 \amp \amp \amp \\ \amp e_2 \amp \amp \\ \amp \amp \ddots \amp \\ \amp \amp \amp e_n \end{pmatrix} \qquad \begin{aligned} \amp e_1 = e^{2i\pi\alpha_1}, \ \cdots \\ \amp \alpha_1 = \alpha_1' + i_1\alpha'', \ \cdots \\ \amp 0 \leqq \alpha_1' \lt 1, \ \cdots \end{aligned}</mrow>
+                    <mrow>B = \begin{pmatrix} e_1 \amp \amp \amp \\ \amp e_2 \amp \amp \\ \amp \amp \ddots \amp \\ \amp \amp \amp e_n \end{pmatrix} \qquad \begin{aligned} \amp e_1 = e^{2i\pi\alpha_1}, \ \cdots \\ \amp \alpha_1 = \alpha_1' + i\alpha_1'', \ \cdots \\ \amp 0 \leqq \alpha_1' \lt 1, \ \cdots \end{aligned}</mrow>
                 </md>
                 überführt <mdash/> <m>B = L^{-1}AL</m> <mdash/> <m>n</m> Funktionselemente
                 <md>
@@ -393,7 +391,7 @@
                 <md>
                     <mrow>\underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(h)}}(z, \mathfrak{p}_{\infty j})</mrow>
                 </md>
-                wobei <m>\mathfrak{E}^{(h)}</m> folgendermaßer charakterisiert ist: abgesehen von <m>\mathfrak{M}</m> und <m>\mathfrak{p}_{\infty j}</m> ist es überall regulär; bei <m>\mathfrak{M}</m> hat es höchstens Pole 1. Ordnung, bei <m>\mathfrak{N}</m> mindestens Nullstellen 1. Ordnung und bei <m>\mathfrak{p}_{\infty j}</m> eine Entwicklung der Form:
+                wobei <m>\mathfrak{E}^{(h)}</m> folgendermaßen<fn xml:id="konig-1918-corrected-4">The original prints <q>folgendermaßer</q>, an apparent typo.</fn> charakterisiert ist: abgesehen von <m>\mathfrak{M}</m> und <m>\mathfrak{p}_{\infty j}</m> ist es überall regulär; bei <m>\mathfrak{M}</m> hat es höchstens Pole 1. Ordnung, bei <m>\mathfrak{N}</m> mindestens Nullstellen 1. Ordnung und bei <m>\mathfrak{p}_{\infty j}</m> eine Entwicklung der Form:
                 <md>
                     <mrow xml:id="konig-1918-eq-15" number="yes">\overset{\infty}{z}_t = \frac{1}{t}\colon \qquad \mathfrak{E}_j^{(h)}\bigl(\overset{\infty}{z}_t, \mathfrak{p}_{\infty j}\bigr) = \frac{1}{t^h} + \mathfrak{P}(t); \qquad h = 1, 2, \cdots.</mrow>
                 </md>
@@ -514,7 +512,7 @@
                     <mrow>d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_k^{(h)}}(x, \mathfrak{m}_\mu),</mrow>
                 </md>
                 <!-- page 92 (PDF 96) -->
-                wobei<!-- Original: footnote *), page 92; the same mark stands three times on this page, after each "wobei", with one footnote --><fn xml:id="konig-1918-fn-ergaenzung-2">Die Ergänzung der zunächst folgenden Textes wie bei 2. überlasse ich dem Leser.</fn> . . . . . . bei <m>\mathfrak{m}_\mu</m> die Entwicklung lautet:
+                wobei<!-- Original: footnote *), page 92; the same mark stands three times on this page, after each "wobei", with one footnote --><fn xml:id="konig-1918-fn-ergaenzung-2">Die Ergänzung des zunächst folgenden Textes wie bei 2. überlasse ich dem Leser.</fn><fn xml:id="konig-1918-corrected-5">The original prints <q>der</q>, an apparent typo. The same footnote on the page before has <q>des</q>.</fn> . . . . . . bei <m>\mathfrak{m}_\mu</m> die Entwicklung lautet:
                 <md>
                     <mrow xml:id="konig-1918-eq-20" number="yes">\overset{m}{x}_\tau = m + \tau\colon \qquad \frac{d\breve{\mathfrak{F}}_\mu^{(h)}\bigl(\overset{m}{x}_\tau, \mathfrak{m}_\mu\bigr)}{d\tau} = \frac{1}{\tau^h} + \tau\,\mathfrak{P}(\tau), \qquad h = 1, 2, \cdots;</mrow>
                 </md>
@@ -594,10 +592,9 @@
                 <md>
                     <mrow>d\underset{\breve{\mathfrak{N}},\breve{\mathfrak{M}}}{\mathfrak{F}_i^{(h)}}(z, \mathfrak{a}_j), \qquad h = 1, 2, \cdots,</mrow>
                 </md>
-                wobei für <m>\mathfrak{a}_j</m> die Entwicklung lautet:
-                <!-- No "a" is visible over the F in the numerator of (24), unlike (22); kept as the page shows (see notes). -->
+                wobei für <m>\mathfrak{a}_j</m> die Entwicklung lautet:<fn xml:id="konig-1918-corrected-6">The original prints <m>\mathfrak{F}</m> without the <m>a</m> above it in (24), an apparent misprint. Compare (22).</fn>
                 <md>
-                    <mrow xml:id="konig-1918-eq-24" number="yes">\overset{a}{z}_t = a + t\colon \qquad \frac{1}{t^{\alpha_j}}\,\frac{d\mathfrak{F}_j^{(h)}\bigl(\overset{a}{z}_t, \mathfrak{a}_j\bigr)}{dt} = \frac{1}{t^{\varepsilon_j}}\left\{\frac{1}{t^h} + \mathfrak{P}(t)\right\},</mrow>
+                    <mrow xml:id="konig-1918-eq-24" number="yes">\overset{a}{z}_t = a + t\colon \qquad \frac{1}{t^{\alpha_j}}\,\frac{d\overset{a}{\mathfrak{F}}{}_j^{(h)}\bigl(\overset{a}{z}_t, \mathfrak{a}_j\bigr)}{dt} = \frac{1}{t^{\varepsilon_j}}\left\{\frac{1}{t^h} + \mathfrak{P}(t)\right\},</mrow>
                 </md>
             </p>
 
@@ -782,11 +779,11 @@
             </p>
 
             <!-- The label "Entw. I_1:" stands in bold at the left margin, level with item 3. -->
-            <!-- Items 1. and 2. print the lower limit γ = 1 of the sum, items 4. and 5. γ = 0; kept as printed (see notes). The sign in the line under item 1. is the old not-equal sign (=|=), written \neq. -->
+            <!-- The sign in the line under item 1. is the old not-equal sign (=|=), written \neq. -->
             <p>
-                <term>Entw. <m>\mathrm{I}_1</m>:</term>
+                <term>Entw. <m>\mathrm{I}_1</m>:</term><fn xml:id="konig-1918-corrected-7">The original prints the lower limit <m>\gamma=1</m> in item 1, an apparent misprint. At an ordinary point the expansion begins with <m>\mathfrak{E}_i^{(1)}(z, \mathfrak{d}_\delta)</m>.</fn>
                 <md>
-                    <mrow xml:id="konig-1918-entw-I1">1.\ (\mathfrak{d}_\delta)\colon \overset{d}{x}_\tau = d + \tau\colon \quad \underset{\mathfrak{M},\mathfrak{N}}{E_{i\delta}^{(1)}}\bigl(z_t, \overset{d}{x}_\tau\bigr)\frac{d\overset{d}{x}_\tau}{d\tau} = \sum_{\gamma=1}^{\infty} \underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(\gamma+1)}}(z, \mathfrak{d}_\delta)\tau^\gamma,</mrow>
+                    <mrow xml:id="konig-1918-entw-I1">1.\ (\mathfrak{d}_\delta)\colon \overset{d}{x}_\tau = d + \tau\colon \quad \underset{\mathfrak{M},\mathfrak{N}}{E_{i\delta}^{(1)}}\bigl(z_t, \overset{d}{x}_\tau\bigr)\frac{d\overset{d}{x}_\tau}{d\tau} = \sum_{\gamma=0}^{\infty} \underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(\gamma+1)}}(z, \mathfrak{d}_\delta)\tau^\gamma,</mrow>
                     <mrow>\mathfrak{d}_\delta \neq \mathfrak{M}, \mathfrak{N}, \{\mathfrak{A}\}, \{\mathfrak{P}_\infty\},</mrow>
                     <mrow>2.\ (\mathfrak{m}_\mu)\colon \overset{m}{x}_\tau = m + \tau\colon \quad \underset{\mathfrak{M},\mathfrak{N}}{E_{i\mu}^{(1)}}\bigl(z_t, \overset{m}{x}_\tau\bigr)\frac{d\overset{m}{x}_\tau}{d\tau} = \sum_{\gamma=1}^{\infty} \underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(\gamma+1)}}(z, \mathfrak{m}_\mu)\tau^\gamma,</mrow>
                     <mrow>3.\ (\mathfrak{n}_\nu)\colon \overset{n}{x}_\tau = n + \tau\colon \quad \underset{\mathfrak{M},\mathfrak{N}}{E_{i\nu}^{(1)}}\bigl(z_t, \overset{n}{x}_\tau\bigr)\frac{d\overset{n}{x}_\tau}{d\tau} = \sum_{\gamma=-1}^{\infty} \underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(\gamma+1)}}(z, \mathfrak{n}_\nu)\tau^\gamma,</mrow>
@@ -931,10 +928,10 @@
                 Statt von der quadratischen Matrix <m>E_{ik}^{(h+1)}(z, x)</m> spreche ich hier und im folgenden kurz von <q>der Elementarfunktion</q> <m>(h+1)^{\text{ter}}</m> Ordnung der Klasse <m>(K)</m> mit dem Argument <m>z</m> und Parameter <m>x</m>. <m>\overset{a,-}{E}{}^{(h+1)}</m>, <m>\overset{-,\breve{a}}{E}{}^{(h+1)}</m>, <m>\overset{a,\breve{a}}{E}{}^{(h+1)}</m> sind wie für <m>h = 0</m> zu definieren und schließlich für die Klasse <m>(\breve{K})</m> die analogen Funktionen
                 <md>
                     <mrow>\underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\breve{E}_{ki}^{(h+1)}}(x, z) \qquad \text{und}</mrow>
-                </md>
+                </md><fn xml:id="konig-1918-corrected-8">The original prints <m>\mathfrak{E}_i^{(h+1)}(x, \breve{\mathfrak{n}}_{\breve{\nu}})</m> with <m>\breve{\mathfrak{M}}, \breve{\mathfrak{N}}</m> under it in (38), an apparent misprint. It is a function of <m>(K)</m> with the argument <m>z</m>; compare (37).</fn>
                 <!-- page 101 (PDF 105) -->
                 <md>
-                    <mrow xml:id="konig-1918-eq-38" number="yes">\underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}};\mathfrak{M},\mathfrak{N}}{\breve{\mathsf{E}}_{ki}^{(h+1)}}(x, z) = \underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\breve{E}_{ki}^{(h+1)}}(x, z) + (-1)^{h+1}\sum_{(\breve{\mathfrak{N}})}\underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\mathfrak{E}_i^{(h+1)}}(x, \breve{\mathfrak{n}}_{\breve{\nu}})\,\underset{\breve{\mathfrak{N}}}{\breve{\varphi}_k^{(\breve{\mathfrak{n}})}}(x),</mrow>
+                    <mrow xml:id="konig-1918-eq-38" number="yes">\underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}};\mathfrak{M},\mathfrak{N}}{\breve{\mathsf{E}}_{ki}^{(h+1)}}(x, z) = \underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\breve{E}_{ki}^{(h+1)}}(x, z) + (-1)^{h+1}\sum_{(\breve{\mathfrak{N}})}\underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(h+1)}}(z, \breve{\mathfrak{n}}_{\breve{\nu}})\,\underset{\breve{\mathfrak{N}}}{\breve{\varphi}_k^{(\breve{\mathfrak{n}})}}(x),</mrow>
                 </md>
                 sowie die entsprechenden Sätze aufzustellen.
             </p>
@@ -953,7 +950,7 @@
                 <md>
                     <mrow>\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{F}_{ki}^{(h)}}(x, z)}{dx} \qquad i, k = 1, 2, \cdots, n</mrow>
                 </md>
-                eine quadratische Matrix von Funktionen zweier in <m>E'</m> veränderlichen Größen <m>x</m>, <m>z</m>, welche folgende Eigenschaften besitzt: Bei festem <m>i</m> und <m>z</m> ist die Spalte <m>\frac{d\breve{F}_{ki}^{(h)}}{dx}\,\frac{dx}{d\tau}</m> ein Differential der Klasse <m>(\breve{K})</m>; bei festem <m>k</m> und und <m>x</m> ist die Zeile <m>\frac{d\breve{F}_{ki}^{(h)}}{dx}</m> eine Funktion der Klasse <m>(K)</m>. In ersterer Abhängigkeit betrachtet (für jedes beliebige <m>i</m> und jede beliebige, von Spurpunkten der in <m>\mathfrak{N}</m>, <m>\mathfrak{M}</m>, <m>\{\mathfrak{A}\}</m>, <m>\{\mathfrak{P}_\infty\}</m> enthaltenen Punkte verschiedene Stelle <m>z</m> von <m>E'</m>) verhalte sich das Differential von <m>(\breve{K})</m>
+                eine quadratische Matrix von Funktionen zweier in <m>E'</m> veränderlichen Größen <m>x</m>, <m>z</m>, welche folgende Eigenschaften besitzt: Bei festem <m>i</m> und <m>z</m> ist die Spalte <m>\frac{d\breve{F}_{ki}^{(h)}}{dx}\,\frac{dx}{d\tau}</m> ein Differential der Klasse <m>(\breve{K})</m>; bei festem <m>k</m> und <m>x</m><fn xml:id="konig-1918-corrected-9">The original prints <q>und</q> twice, an apparent typo.</fn> ist die Zeile <m>\frac{d\breve{F}_{ki}^{(h)}}{dx}</m> eine Funktion der Klasse <m>(K)</m>. In ersterer Abhängigkeit betrachtet (für jedes beliebige <m>i</m> und jede beliebige, von Spurpunkten der in <m>\mathfrak{N}</m>, <m>\mathfrak{M}</m>, <m>\{\mathfrak{A}\}</m>, <m>\{\mathfrak{P}_\infty\}</m> enthaltenen Punkte verschiedene Stelle <m>z</m> von <m>E'</m>) verhalte sich das Differential von <m>(\breve{K})</m>
                 <!-- The marks over F in (39), (41)-(43) and § 10 are set over a wide arc under-brace spanning "dF"; written here with \overset over \breve. -->
                 <!-- In (39) a dash, printed like the separating dashes in § 5, stands between the closing brace and the definition of dF at the right; kept as "-". -->
                 <md>
@@ -1050,14 +1047,14 @@
             <!-- page 104 (PDF 108) -->
             <!-- The label "Entw. II_1:" stands in bold at the left margin, level with item 3. The sign under item 1. is the old not-equal sign (=|=), written \neq. Item 1. prints the lower limit γ = 0, item 2. γ = 1, item 3. γ = −1 (kept as printed). -->
             <p>
-                <term>Entw. <m>\mathrm{II}_1</m>:</term>
+                <term>Entw. <m>\mathrm{II}_1</m>:</term><fn xml:id="konig-1918-corrected-10">The original prints <m>\breve{F}_{ki}^{(1)}</m> in item 5, an apparent misprint. The point is <m>\mathfrak{p}_{\infty j}</m>; compare (48).</fn>
                 <md>
                     <mrow xml:id="konig-1918-entw-II1">1.\ \mathfrak{d}_\delta,\ \overset{d}{z}_t = d + t\colon \quad \frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{F}_{k\delta}^{(1)}}\bigl(x_\tau, \overset{d}{z}_t\bigr)}{d\tau} = \sum_{\gamma=0}^{\infty}\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_k^{(\gamma+1)}}(x_\tau, \mathfrak{d}_\delta)}{d\tau} \cdot t^\gamma,</mrow>
                     <mrow>\mathfrak{d}_\delta \neq \mathfrak{N}, \mathfrak{M}, \{\mathfrak{A}\}, \{\mathfrak{P}_\infty\},</mrow>
                     <mrow>2.\ \mathfrak{n}_\nu,\ \overset{n}{z}_t = n + t\colon \quad \frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{F}_{k\nu}^{(1)}}\bigl(x_\tau, \overset{n}{z}_t\bigr)}{d\tau} = \sum_{\gamma=1}^{\infty}\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_k^{(\gamma+1)}}(x_\tau, \mathfrak{n}_\nu)}{d\tau} \cdot t^\gamma,</mrow>
                     <mrow>3.\ \mathfrak{m}_\mu,\ \overset{m}{z}_t = m + t\colon \quad \frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{F}_{k\mu}^{(1)}}\bigl(x_\tau, \overset{m}{z}_t\bigr)}{d\tau} = \sum_{\gamma=-1}^{\infty}\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_k^{(\gamma+1)}}(x_\tau, \mathfrak{m}_\mu)}{d\tau} \cdot t^\gamma,</mrow>
                     <mrow>4.\ \mathfrak{a}_j,\ \overset{a}{z}_t = a + t\colon \quad \frac{1}{t^{\alpha_j}}\,\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\overset{-,a}{\breve{F}}{}_{k,j}^{(1)}}\bigl(x_\tau, \overset{a}{z}_t\bigr)}{d\tau} = \sum_{\gamma=0}^{\infty}\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_k^{(\gamma+1)}}(x_\tau, \mathfrak{a}_j)}{d\tau} \cdot t^\gamma,</mrow>
-                    <mrow>5.\ \mathfrak{p}_{\infty j},\ \overset{\infty}{z}_t = \frac{1}{t}\colon \quad \frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{F}_{ki}^{(1)}}\bigl(x_\tau, \overset{\infty}{z}_t\bigr)}{d\tau} = \sum_{\gamma=0}^{\infty}\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_k^{(\gamma+1)}}(x_\tau, \mathfrak{p}_{\infty j})}{d\tau} \cdot t^\gamma.</mrow>
+                    <mrow>5.\ \mathfrak{p}_{\infty j},\ \overset{\infty}{z}_t = \frac{1}{t}\colon \quad \frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{F}_{kj}^{(1)}}\bigl(x_\tau, \overset{\infty}{z}_t\bigr)}{d\tau} = \sum_{\gamma=0}^{\infty}\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_k^{(\gamma+1)}}(x_\tau, \mathfrak{p}_{\infty j})}{d\tau} \cdot t^\gamma.</mrow>
                 </md>
             </p>
 
@@ -1108,14 +1105,13 @@
             <theorem xml:id="konig-1918-thm-entw-IIh1">
                 <title>Entwicklungstheorem <m>\mathrm{II}_{h+1}</m></title>
                 <statement>
-                    <p>
+                    <p><fn xml:id="konig-1918-corrected-11">The original prints the sum without <m>\binom{\gamma}{h}</m> in item 3, an apparent misprint. It is the <m>h</m>-fold derivative, as in items 1 and 2.</fn>
                         <md>
                             <mrow>1.\quad \mathfrak{d}_\delta,\ \overset{d}{z}_t = d + t\colon \quad \frac{d\breve{F}_{k\delta}^{(h+1)}\bigl(x_\tau, \overset{d}{z}_t\bigr)}{dx} = \sum_{\gamma=h}^{\infty}\binom{\gamma}{h}\frac{d\breve{\mathfrak{F}}_k^{(\gamma+1)}(x, \mathfrak{d}_\delta)}{dx}\,t^{\gamma-h},</mrow>
                             <mrow>2.\quad \mathfrak{n}_\nu,\ \overset{n}{z}_t = n + t\colon \quad \frac{d\breve{F}_{k\nu}^{(h+1)}\bigl(x_\tau, \overset{n}{z}_t\bigr)}{dx} = \sum_{\gamma=h}^{\infty}\binom{\gamma}{h}\frac{d\breve{\mathfrak{F}}_k^{(\gamma+1)}(x, \mathfrak{n}_\nu)}{dx}\,t^{\gamma-h},</mrow>
                             <mrow>3.\quad \mathfrak{m}_\mu,\ \overset{m}{z}_t = m + t\colon \quad \frac{d\breve{F}_{k\mu}^{(h+1)}\bigl(x_\tau, \overset{m}{z}_t\bigr)}{dx} = \frac{(-1)^h}{t^{h+1}}\,\frac{d\breve{\psi}_k^{(\mathfrak{m})}(x)}{dx}</mrow>
-                            <mrow>\hphantom{3.\quad \mathfrak{m}_\mu,\ \overset{m}{z}_t = m + t\colon \quad} + \sum_{\gamma=h}^{\infty}\frac{d\breve{\mathfrak{F}}_k^{(\gamma+1)}(x, \mathfrak{m}_\mu)}{dx}\,t^{\gamma-h},</mrow>
+                            <mrow>\hphantom{3.\quad \mathfrak{m}_\mu,\ \overset{m}{z}_t = m + t\colon \quad} + \sum_{\gamma=h}^{\infty}\binom{\gamma}{h}\frac{d\breve{\mathfrak{F}}_k^{(\gamma+1)}(x, \mathfrak{m}_\mu)}{dx}\,t^{\gamma-h},</mrow>
                         </md>
-                        <!-- In item 3. the second sum prints no binomial coefficient, unlike items 1., 2. and the analogous item 3. of Entw. I_{h+1}; kept as printed (see notes). -->
                     </p>
                     <p>
                         4. <m>\mathfrak{a}_j,\ \overset{a}{z}_t = a + t</m>: hier ist
@@ -1123,10 +1119,9 @@
                             <mrow>\frac{d\overset{-,a}{\breve{F}}{}_{kj}^{(1)}\bigl(x_\tau, \overset{a}{z}_t\bigr)}{dx} = t^{\alpha_j}\sum_{\gamma=0}^{\infty}\frac{d\breve{\mathfrak{F}}_k^{(\gamma+1)}(x, \mathfrak{a}_j)}{dx}\,t^\gamma = t^{\alpha_j} \cdot \breve{\mathfrak{Q}}(t),</mrow>
                             <mrow>\frac{d^h}{dz^h}\bigl(\quad\bigr) = t^{\alpha_j - h}\left\{\genfrac{[}{]}{0pt}{}{\alpha_j}{h}\breve{\mathfrak{Q}}(t) + \binom{h}{1}\genfrac{[}{]}{0pt}{}{\alpha_j}{h-1}\breve{\mathfrak{Q}}^{(1)}(t) \cdot t + \cdots + \binom{h}{h}\genfrac{[}{]}{0pt}{}{\alpha_j}{0}\breve{\mathfrak{Q}}^{(h)}(t) \cdot t^h\right\}</mrow>
                         </md>
-                        und daher
-                        <!-- The superscript of F in (46) prints (γ+1), where (h+1) is expected; kept as printed (see notes). -->
+                        und daher<fn xml:id="konig-1918-corrected-12">The original prints the superscript <m>(\gamma+1)</m> in (46), an apparent misprint. There is no <m>\gamma</m> here; compare the right-hand side.</fn>
                         <md>
-                            <mrow xml:id="konig-1918-eq-46" number="yes">4. \qquad \frac{1}{t^{\alpha_j}}\,\frac{d\overset{-,a}{\breve{F}}{}_{kj}^{(\gamma+1)}\bigl(x_\tau, \overset{a}{z}_t\bigr)}{dx} = \frac{1}{h!}\,\frac{1}{t^h}\left\{\qquad\right\}.</mrow>
+                            <mrow xml:id="konig-1918-eq-46" number="yes">4. \qquad \frac{1}{t^{\alpha_j}}\,\frac{d\overset{-,a}{\breve{F}}{}_{kj}^{(h+1)}\bigl(x_\tau, \overset{a}{z}_t\bigr)}{dx} = \frac{1}{h!}\,\frac{1}{t^h}\left\{\qquad\right\}.</mrow>
                         </md>
                         Hierbei ist für <m>s \geqq 0</m>:
                         <md>
@@ -1244,7 +1239,7 @@
             </theorem>
 
             <p>
-                Diese Gleichung gilt zunächst unter der Voraussetzung, die ihrer Ableitung zugrunde lag, d. h. für jedes beliebige <m>i</m> und jede beliebige, von den Spurpunkten von <m>\mathfrak{N}</m>, <m>\mathfrak{M}</m>, <m>\{\mathfrak{A}\}</m>, <m>\{\mathfrak{P}_\infty\}</m> verschiedene Stelle <m>z</m> von <m>E'</m> (s. <xref ref="konig-1918-sec-9" text="custom">§ 9</xref>). Da sie aber eine Identität in <m>z</m> (und <m>x</m>) darstellt, gilt sie, so lange beide Seiten einen Sinn behalten, d. h. auch noch für die ausgeschlossenen Stellen.<!-- Original: footnote *), page 108 --><fn xml:id="konig-1918-fn-letztere">Das letztere gilt auch für alle andern Vertauschungstheoreme, wo ich es jedoch der Kürze halber eigens zu erwähnen unterlasse.</fn> Dabei tritt übrigens, wenn <m>\overset{a}{x}_\tau</m> ein Funktionselement mit dem Mittelpunkt <m>a</m> vorstellt und <m>h = j</m> ist, die Gleichung
+                Diese Gleichung gilt zunächst unter der Voraussetzung, die ihrer Ableitung zugrunde lag, d. h. für jedes beliebige <m>i</m> und jede beliebige, von den Spurpunkten von <m>\mathfrak{N}</m>, <m>\mathfrak{M}</m>, <m>\{\mathfrak{A}\}</m>, <m>\{\mathfrak{P}_\infty\}</m> verschiedene Stelle <m>z</m> von <m>E'</m> (s. <xref ref="konig-1918-sec-9" text="custom">§ 9</xref>). Da sie aber eine Identität in <m>z</m> (und <m>x</m>) darstellt, gilt sie, so lange beide Seiten einen Sinn behalten, d. h. auch noch für die ausgeschlossenen Stellen.<!-- Original: footnote *), page 108 --><fn xml:id="konig-1918-fn-letztere">Das letztere gilt auch für alle andern Vertauschungstheoreme, wo ich es jedoch der Kürze halber eigens zu erwähnen unterlasse.</fn> Dabei tritt übrigens, wenn <m>\overset{a}{x}_\tau</m> ein Funktionselement mit dem Mittelpunkt <m>a</m> vorstellt und <m>k = j</m><fn xml:id="konig-1918-corrected-13">The original prints <m>h = j</m>, an apparent misprint. The formula that follows is the one above with <m>k = j</m>.</fn> ist, die Gleichung
                 <md>
                     <mrow>\frac{1}{\tau^{\breve{\alpha}_j}}\,\overset{-,\breve{a}}{E}{}_{ij}^{(1)}\bigl(z, \overset{a}{x}_\tau\bigr)\frac{d\overset{a}{x}_\tau}{d\tau} = -\frac{1}{\tau^{\breve{\alpha}_j}}\,\frac{d\overset{\breve{a},-}{\breve{F}}{}_{ji}^{(1)}\bigl(\overset{a}{x}_\tau, z\bigr)}{d\tau}</mrow>
                 </md>
@@ -1372,9 +1367,9 @@
                 <md>
                     <mrow>A - \sum_{(\mathfrak{N})}\underset{\mathfrak{N}}{\varphi_i^{(\mathfrak{n})}}(z) \cdot \underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\breve{\mathfrak{E}}_k^{(1)}}(x, \mathfrak{n}_\nu) = B</mrow>
                 </md>
-                bei <m>\mathfrak{N}</m> regulär. Bei <m>\mathfrak{a}_j</m> ist <m>\breve{E}</m>, d. h. <m>\frac{1}{\tau^{\breve{\alpha}_j}}\,\overset{\breve{a},-}{\breve{E}}_{ji}\bigl(\overset{a}{x}_\tau, z\bigr)</m> regulär, während <m>E</m>, d. h.
+                bei <m>\mathfrak{N}</m> regulär. Bei <m>\mathfrak{a}_j</m> ist <m>\breve{E}</m>, d. h. <m>\frac{1}{\tau^{\breve{\alpha}_j}}\,\overset{\breve{a},-}{\breve{E}}_{ji}\bigl(\overset{a}{x}_\tau, z\bigr)</m> regulär, während <m>E</m>, d. h.<fn xml:id="konig-1918-corrected-14">The original prints the factor <m>\frac{1}{\tau}</m> after <m>\mathfrak{E}_i^{(1)}(z, \mathfrak{a}_j)</m>, an apparent misprint. There is a pole only when <m>\varepsilon_j \neq 0</m>.</fn>
                 <md>
-                    <mrow>\frac{1}{\tau^{\breve{\alpha}_j}}\,\overset{-,\breve{a}}{E}_{ij}\bigl(z, \overset{a}{x}_\tau\bigr) = \frac{1}{\tau^{\varepsilon_j}}\left\{\underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(1)}}(z, \mathfrak{a}_j) \cdot \frac{1}{\tau} + \cdots\right\}</mrow>
+                    <mrow>\frac{1}{\tau^{\breve{\alpha}_j}}\,\overset{-,\breve{a}}{E}_{ij}\bigl(z, \overset{a}{x}_\tau\bigr) = \frac{1}{\tau^{\varepsilon_j}}\left\{\underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(1)}}(z, \mathfrak{a}_j) + \cdots\right\}</mrow>
                 </md>
                 dort einen Pol 1. Ordnung hat, wenn <m>\varepsilon_j \neq 0</m> ist (Entw.-S. <m>\mathrm{I}_1</m>, 4.).<!-- The sign is the old not-equal sign (=|=), written \neq; likewise in the sums below. --> Daher ist
                 <md>
@@ -1430,15 +1425,15 @@
                 Ganz analog erhält man das <em>Vertauschungstheorem 2. Stufe für die Funktionen</em> von <m>(K)</m> und <m>(\breve{K})</m>, welches so lautet:
             </p>
 
-            <!-- Bold heading "Vertauschungstheorem II_2:" on a line of its own. The first inner sum's index prints "ε_j = 0", the second "i = 1, ε_j ≠ 0" (i, not j; kept as printed). -->
+            <!-- Bold heading "Vertauschungstheorem II_2:" on a line of its own. The first inner sum's index prints "ε_j = 0", the second "ε_j ≠ 0". -->
             <theorem xml:id="konig-1918-thm-vert-II2">
                 <title>Vertauschungstheorem <m>\mathrm{II}_2</m></title>
                 <statement>
-                    <p>
+                    <p><fn xml:id="konig-1918-corrected-15">The original prints <m>i=1</m> under the sum sign in the last sum, an apparent misprint. The sum is over <m>j</m>.</fn>
                     <md>
                         <mrow>\underset{\mathfrak{M},\mathfrak{N}}{E_{ik}^{(2)}}(z, x) - \underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\breve{E}_{ki}^{(2)}}(x, z) + \sum_{(\mathfrak{N})}\underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\breve{\mathfrak{E}}_k^{(2)}}(x, \mathfrak{n}_\nu) \cdot \underset{\mathfrak{N}}{\varphi_i^{(\mathfrak{n})}}(z) - \sum_{(\breve{\mathfrak{N}})}\underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(2)}}(z, \breve{\mathfrak{n}}_{\breve{\nu}}) \cdot \underset{\breve{\mathfrak{N}}}{\breve{\varphi}_k^{(\breve{\mathfrak{n}})}}(x)</mrow>
                         <mrow>\qquad - \sum_{(\mathfrak{A})}\left\{\sum_{j=1;\ \varepsilon_j = 0}^{n} -\alpha_j \cdot \underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\breve{\mathfrak{E}}_k^{(1)}}(x, \mathfrak{a}_j)\,\underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(1)}}(z, \mathfrak{a}_j)\right.</mrow>
-                        <mrow>\qquad \left.+ \sum_{i=1,\ \varepsilon_j \neq 0}^{n}(-\alpha_j + 1)\,\underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\breve{\mathfrak{E}}_k^{(1)}}(x, \mathfrak{a}_j)\,\underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(2)}}(z, \mathfrak{a}_j) - \alpha_j\,\underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\breve{\mathfrak{E}}_k^{(2)}}(x, \mathfrak{a}_j)\,\underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(1)}}(z, \mathfrak{a}_j)\right\} = 0</mrow>
+                        <mrow>\qquad \left.+ \sum_{j=1,\ \varepsilon_j \neq 0}^{n}(-\alpha_j + 1)\,\underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\breve{\mathfrak{E}}_k^{(1)}}(x, \mathfrak{a}_j)\,\underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(2)}}(z, \mathfrak{a}_j) - \alpha_j\,\underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\breve{\mathfrak{E}}_k^{(2)}}(x, \mathfrak{a}_j)\,\underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(1)}}(z, \mathfrak{a}_j)\right\} = 0</mrow>
                     </md>
                         oder kürzer
                         <md>
@@ -1477,17 +1472,17 @@
             </theorem>
 
             <p>
-                Man erkennt: die linke Seite vorstehender Gleichung bleibt bis auf den Faktor <m>(-1)^h</m> ungeändert, wenn man darin <m>z</m> mit <m>x</m>, <m>i</m> mit <m>k</m> und alle sonstigen Größen mit ihren komplementären vertauscht. Denn die Symbole <m>\genfrac{[}{]}{0pt}{}{\beta}{r, s}</m>, wo <m>\beta</m> eine beliebige reelle oder komplexe Zahl, <m>r</m> eine natürliche Zahl <m>1, 2, \cdots</m> ist, haben die Eigenschaft, daß
+                Man erkennt: die linke Seite vorstehender Gleichung bleibt bis auf den Faktor <m>(-1)^h</m> ungeändert, wenn man darin <m>z</m> mit <m>x</m>, <m>i</m> mit <m>k</m> und alle sonstigen Größen mit ihren komplementären vertauscht. Denn die Symbole <m>\genfrac{[}{]}{0pt}{}{\beta}{r, s}</m>, wo <m>\beta</m> eine beliebige reelle oder komplexe Zahl, <m>r</m> eine natürliche Zahl <m>1, 2, \cdots</m> ist, haben die Eigenschaft, daß<fn xml:id="konig-1918-corrected-16">The original prints <m>-\beta</m> without the <m>+1</m> in the second bracket of (54c), an apparent misprint. The other brackets of (54c) have it.</fn>
                 <md>
                     <mrow xml:id="konig-1918-eq-54a">\amp \genfrac{[}{]}{0pt}{}{\beta}{r, 0} = (-1)^r\genfrac{[}{]}{0pt}{}{-\beta-1}{r, r}, \ \genfrac{[}{]}{0pt}{}{\beta}{r, 1} = (-1)^r\genfrac{[}{]}{0pt}{}{-\beta-1}{r, r-1}, \cdots, \tag{54a}</mrow>
                     <mrow>\amp \qquad \genfrac{[}{]}{0pt}{}{\beta}{r, r-2} = (-1)^r\genfrac{[}{]}{0pt}{}{-\beta-1}{r, 2}, \ \genfrac{[}{]}{0pt}{}{\beta}{r, r-1} = (-1)^r\genfrac{[}{]}{0pt}{}{-\beta-1}{r, 1}, \notag</mrow>
                     <mrow>\amp \genfrac{[}{]}{0pt}{}{\beta}{r, r} = (-1)^r\genfrac{[}{]}{0pt}{}{-\beta-1}{r, 0}; \notag</mrow>
                     <mrow xml:id="konig-1918-eq-54b">\amp \genfrac{[}{]}{0pt}{}{\beta}{r, 0} = (-1)^r\genfrac{[}{]}{0pt}{}{-\beta}{r, r-1}, \ \genfrac{[}{]}{0pt}{}{\beta}{r, 1} = (-1)^r\genfrac{[}{]}{0pt}{}{-\beta}{r, r-2}, \cdots, \tag{54b}</mrow>
                     <mrow>\amp \qquad \genfrac{[}{]}{0pt}{}{\beta}{r, r-2} = (-1)^r\genfrac{[}{]}{0pt}{}{-\beta}{r, 1}, \ \genfrac{[}{]}{0pt}{}{\beta}{r, r-1} = (-1)^r\genfrac{[}{]}{0pt}{}{-\beta}{r, 0}; \notag</mrow>
-                    <mrow xml:id="konig-1918-eq-54c">\amp \genfrac{[}{]}{0pt}{}{\beta}{r, 0} = (-1)^r\genfrac{[}{]}{0pt}{}{-\beta+1}{r, r-2}, \ \genfrac{[}{]}{0pt}{}{\beta}{r, 1} = (-1)^r\genfrac{[}{]}{0pt}{}{-\beta}{r, r-3}, \cdots, \tag{54c}</mrow>
+                    <mrow xml:id="konig-1918-eq-54c">\amp \genfrac{[}{]}{0pt}{}{\beta}{r, 0} = (-1)^r\genfrac{[}{]}{0pt}{}{-\beta+1}{r, r-2}, \ \genfrac{[}{]}{0pt}{}{\beta}{r, 1} = (-1)^r\genfrac{[}{]}{0pt}{}{-\beta+1}{r, r-3}, \cdots, \tag{54c}</mrow>
                     <mrow>\amp \qquad \genfrac{[}{]}{0pt}{}{\beta}{r, r-2} = (-1)^r\genfrac{[}{]}{0pt}{}{-\beta+1}{r, 0}. \notag</mrow>
                 </md>
-                <!-- In (54c) the first numerator's minus sign is broken in the print (only a fragment shows); read as −β+1, as in the last line of (54c). The second numerator prints −β (without +1); kept as printed. -->
+                <!-- In (54c) the first numerator's minus sign is broken in the print (only a fragment shows); read as −β+1, as in the last line of (54c). -->
                 Für <m>r = h</m> und <m>\beta = -\alpha_j</m> wird im Fall <m>\varepsilon_j = 0\colon -\beta = \alpha_j = -\breve{\alpha}_j</m>, im Fall
                 <md>
                     <mrow>\varepsilon_j = 1\colon -\beta - 1 = \alpha_j - 1 = -\breve{\alpha}_j.</mrow>
@@ -1527,15 +1522,15 @@
             </p>
 
             <!-- page 115 (PDF 119) -->
-            <!-- Bold heading "Vertauschungstheorem III_2:" on a line of its own. In the first line of the braced sum the first factor's argument prints (z, 𝔞_j), where the shortened form below prints (x, 𝔞_j); kept as printed (see notes). -->
+            <!-- Bold heading "Vertauschungstheorem III_2:" on a line of its own. -->
             <theorem xml:id="konig-1918-thm-vert-III2">
                 <title>Vertauschungstheorem <m>\mathrm{III}_2</m></title>
                 <statement>
-                    <p>
+                    <p><fn xml:id="konig-1918-corrected-17">The original prints <m>\breve{\mathfrak{F}}_k^{(1)}(z, \mathfrak{a}_j)</m> in the last line of the first form, an apparent misprint. The shorter form below has <m>x</m>.</fn>
                         <md>
                             <mrow>\frac{d\underset{\breve{\mathfrak{N}},\breve{\mathfrak{M}}}{F_{ik}^{(2)}}(z, x)}{dz} - \frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{F}_{ki}^{(2)}}(x, z)}{dx}</mrow>
                             <mrow>+ \sum_{(\breve{\mathfrak{M}})}\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_k^{(2)}}(x, \breve{\mathfrak{m}}_{\breve{\mu}})}{dx}\,\frac{d\underset{\breve{\mathfrak{M}}}{\psi_i^{(\breve{\mathfrak{m}})}}(z)}{dz} - \sum_{(\mathfrak{M})}\frac{d\underset{\breve{\mathfrak{N}},\breve{\mathfrak{M}}}{\mathfrak{F}_i^{(2)}}(z, \mathfrak{m}_\mu)}{dz}\,\frac{d\underset{\mathfrak{M}}{\breve{\psi}_k^{(\mathfrak{m})}}(x)}{dx}</mrow>
-                            <mrow>+ \sum_{(\mathfrak{A})}\left\{\sum_{j=1;\ \varepsilon_j=0}^{n}\alpha_j\,\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_k^{(1)}}(z, \mathfrak{a}_j)}{dx}\,\frac{d\underset{\breve{\mathfrak{N}},\breve{\mathfrak{M}}}{\mathfrak{F}_i^{(1)}}(z, \mathfrak{a}_j)}{dz}\right\} = 0</mrow>
+                            <mrow>+ \sum_{(\mathfrak{A})}\left\{\sum_{j=1;\ \varepsilon_j=0}^{n}\alpha_j\,\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_k^{(1)}}(x, \mathfrak{a}_j)}{dx}\,\frac{d\underset{\breve{\mathfrak{N}},\breve{\mathfrak{M}}}{\mathfrak{F}_i^{(1)}}(z, \mathfrak{a}_j)}{dz}\right\} = 0</mrow>
                         </md>
                         oder bei Einführung der Bezeichnung <xref ref="konig-1918-eq-49"/> kürzer:
                         <md>
@@ -1550,13 +1545,13 @@
                 Ein besonders einfacher und wichtiger Spezialfall liegt vor, wenn bei sämtlichen Stellen <m>\mathfrak{a}</m> kein rein imaginärer Exponent <m>\alpha_j = i\alpha_j''</m> <m>(\alpha_j'' \neq 0)</m>, <m>(j = 1, 2, \cdots, n)</m> vorkommt, in welchem Falle alle <m>\varepsilon_j \neq 0</m> sind oder <m>\varepsilon_j = 0</m> und <m>\alpha_j = \breve{\alpha}_j = 0</m> ist.<!-- The signs are the old not-equal sign (=|=), written \neq. --> Alsdann fällt die Summe über <m>(\mathfrak{A})</m> fort und man hat das <term>Korollar:</term>
             </p>
 
-            <!-- Bold heading "Vertauschungstheorem III_2^*:" on a line of its own. The second denominator prints "dz" (not dx); kept as printed. -->
+            <!-- Bold heading "Vertauschungstheorem III_2^*:" on a line of its own. -->
             <corollary xml:id="konig-1918-thm-vert-III2-star">
                 <title>Vertauschungstheorem <m>\mathrm{III}_2^*</m></title>
                 <statement>
-                    <p>
+                    <p><fn xml:id="konig-1918-corrected-18">The original prints <m>dz</m> as the denominator in the second term, an apparent misprint. Compare the theorem.</fn>
                         <md>
-                            <mrow>\frac{d\underset{\breve{\mathfrak{N}},\breve{\mathfrak{M}};\mathfrak{N},\mathfrak{M}}{\mathsf{F}_{ik}^{(2)}}(z, x)}{dz} - \frac{d\underset{\mathfrak{N},\mathfrak{M};\breve{\mathfrak{N}},\breve{\mathfrak{M}}}{\breve{\mathsf{F}}_{ki}^{(2)}}(x, z)}{dz} = 0.</mrow>
+                            <mrow>\frac{d\underset{\breve{\mathfrak{N}},\breve{\mathfrak{M}};\mathfrak{N},\mathfrak{M}}{\mathsf{F}_{ik}^{(2)}}(z, x)}{dz} - \frac{d\underset{\mathfrak{N},\mathfrak{M};\breve{\mathfrak{N}},\breve{\mathfrak{M}}}{\breve{\mathsf{F}}_{ki}^{(2)}}(x, z)}{dx} = 0.</mrow>
                         </md>
                     </p>
                 </statement>
@@ -1614,18 +1609,18 @@
                 Aus <m>\mathrm{I}_1</m> folgt zunächst, wenn wir darin den Koeffizienten von <m>\tau^s</m> aufsuchen:
             </p>
 
-            <!-- Bold heading "Reduktionstheorem I_1(τ^s):" on a line of its own. In item 5. the second argument prints "y_{∞j}" for 𝔭_{∞j}; kept as printed (see notes). -->
+            <!-- Bold heading "Reduktionstheorem I_1(τ^s):" on a line of its own. -->
             <theorem xml:id="konig-1918-thm-red-I1-tau">
                 <title>Reduktionstheorem <m>\mathrm{I}_1(\tau^s)</m></title>
                 <statement>
-                    <p>
+                    <p><fn xml:id="konig-1918-corrected-19">The original prints <m>y_{\infty j}</m> in item 5, an apparent misprint. The item is about this point.</fn>
                         <md>
                             <mrow>1.\ \text{für eine gewöhnliche Stelle } \mathfrak{d}_\delta\colon \quad \underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(s+1)}}(z, \mathfrak{d}_\delta) = -\left[\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{F}_{\delta i}^{(1)}}\bigl(\overset{d}{x}_\tau, z\bigr)}{d\tau}\right]_{\tau^s}</mrow>
                             <mrow>s = 0, 1, 2, \cdots,</mrow>
                             <mrow>2.\ \text{für } \mathfrak{m}_\mu\colon \quad \underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(s+1)}}(z, \mathfrak{m}_\mu) = -\left[\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{F}_{\mu i}^{(1)}}\bigl(\overset{m}{x}_\tau, z\bigr)}{d\tau}\right]_{\tau^s}, \qquad s = 1, 2, 3, \cdots,</mrow>
                             <mrow>3.\ \text{für } \mathfrak{n}_\nu\colon \quad \underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(s+1)}}(z, \mathfrak{n}_\nu) = -\left[\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{F}_{\nu i}^{(1)}}\bigl(\overset{n}{x}_\tau, z\bigr)}{d\tau}\right]_{\tau^s}, \qquad s = -1, 0, 1, 2, \cdots,</mrow>
                             <mrow>4.\ \text{für } \mathfrak{a}_j\colon \quad \underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(s+1)}}(z, \mathfrak{a}_j) = -\left[\frac{\tau^{\varepsilon_j}}{\tau^{\breve{\alpha}_j}}\,\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\overset{\breve{a},-}{\breve{F}}{}_{ji}^{(1)}}\bigl(\overset{a}{x}_\tau, z\bigr)}{d\tau}\right]_{\tau^s}, \qquad s = 0, 1, 2, \cdots,</mrow>
-                            <mrow>5.\ \text{für } \mathfrak{p}_{\infty j}\colon \quad \underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(s+1)}}(z, y_{\infty j}) = -\left[\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{F}_{ji}^{(1)}}\bigl(\overset{\infty}{x}_\tau, z\bigr)}{d\tau}\right]_{\tau^s}, \qquad s = 0, 1, 2, \cdots.</mrow>
+                            <mrow>5.\ \text{für } \mathfrak{p}_{\infty j}\colon \quad \underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(s+1)}}(z, \mathfrak{p}_{\infty j}) = -\left[\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{F}_{ji}^{(1)}}\bigl(\overset{\infty}{x}_\tau, z\bigr)}{d\tau}\right]_{\tau^s}, \qquad s = 0, 1, 2, \cdots.</mrow>
                         </md>
                     </p>
                 </statement>
@@ -1642,9 +1637,8 @@
             </theorem>
 
             <p>
-                Dieser Satz bildet das Gegenstück zu dem Entwicklungssatz <m>\mathrm{I}_1</m> von <xref ref="konig-1918-sec-10" text="custom">§ 10</xref>, wonach alle <m>\mathfrak{E}</m> als Entwicklungskoeffizienten von <m>E^{(1)}\frac{dx}{d\tau}</m> nach dem <em>Parameter</em> entspringen.
+                Dieser Satz bildet das Gegenstück zu dem Entwicklungssatz <m>\mathrm{I}_1</m> von <xref ref="konig-1918-sec-7" text="custom">§ 7</xref>, wonach<fn xml:id="konig-1918-corrected-20">The original prints <q>§ 10</q>, an apparent typo. That theorem stands in § 7.</fn> alle <m>\mathfrak{E}</m> als Entwicklungskoeffizienten von <m>E^{(1)}\frac{dx}{d\tau}</m> nach dem <em>Parameter</em> entspringen.
             </p>
-            <!-- "§ 10" is as printed; Entw. I_1 stands in § 7. -->
 
             <p>
                 Analog erhalten wir, wenn wir in <m>\mathrm{I}_1</m> den Koeffizienten von <m>t^r</m> aufsuchen:
@@ -1688,9 +1682,8 @@
             </p>
 
             <p>
-                Red. <m>\mathrm{I}_{h+1}(t^r)</m> oder das <term>Reduktionstheorem 1. Art <m>(h+1)^{\text{ter}}</m> Stufe für die Differentiale</term> zu formulieren, das analog lautet, überlassen wir dem Leser. Speziell für <m>h = 1</m> lehrt uns der Satz bzw. seine Integralform: <em>Sämtliche, zur beliebigen (gewöhnlichen) Stelle <m>\mathfrak{d}_\delta</m> gehörigen Elementarintegrale von <m>(K)</m> <m>\displaystyle\int\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_k^{(2+r)}}(x_\tau, \mathfrak{d}_\delta)}{d\tau}\,d\tau</m> <mdash/> <m>r = 0, 1, 2, \cdots</m> <mdash/> lassen sich darstellen durch die <m>\breve{\sigma}</m> überall endlichen Integrale, die <m>\tau</m> zu <m>\mathfrak{N}</m> gehörigen Elementarintegrale <m>\displaystyle\int\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_k^{(2)}}(x, \mathfrak{n}_\nu)}{d\tau}\,d\tau</m>, die <m>ns</m> zu sämtlichen <m>\mathfrak{a}_j</m> gehörenden Elementarintegrale <m>\displaystyle\int\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_k^{(1)}}(x_\tau, \mathfrak{a}_j)}{d\tau}\,d\tau</m> und eine Funktion der Klasse.</em>
+                Red. <m>\mathrm{I}_{h+1}(t^r)</m> oder das <term>Reduktionstheorem 1. Art <m>(h+1)^{\text{ter}}</m> Stufe für die Differentiale</term> zu formulieren, das analog lautet, überlassen wir dem Leser. Speziell für <m>h = 1</m> lehrt uns der Satz bzw. seine Integralform: <em>Sämtliche, zur beliebigen (gewöhnlichen) Stelle <m>\mathfrak{d}_\delta</m> gehörigen Elementarintegrale von <m>(\breve{K})</m> <m>\displaystyle\int\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_k^{(2+r)}}(x_\tau, \mathfrak{d}_\delta)}{d\tau}\,d\tau</m> <mdash/> <m>r = 0, 1, 2, \cdots</m> <mdash/> lassen sich darstellen durch die <m>\breve{\sigma}</m> überall endlichen Integrale, die <m>\tau</m> zu <m>\mathfrak{N}</m> gehörigen Elementarintegrale <m>\displaystyle\int\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_k^{(2)}}(x, \mathfrak{n}_\nu)}{d\tau}\,d\tau</m>, die <m>ns</m> zu sämtlichen <m>\mathfrak{a}_j</m> gehörenden Elementarintegrale <m>\displaystyle\int\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_k^{(1)}}(x_\tau, \mathfrak{a}_j)}{d\tau}\,d\tau</m> und eine Funktion der Klasse.</em>
             </p>
-            <!-- "von (K)" before the first integral prints K without a breve (checked at 600 dpi), though the integrals are of 𝔉̆, differentials of (K̆); kept as printed (see notes). -->
 
         </subsection>
 
@@ -1707,11 +1700,11 @@
             <theorem xml:id="konig-1918-thm-red-II1-tau">
                 <title>Reduktionstheorem <m>\mathrm{II}_1(\tau^s)</m></title>
                 <statement>
-                    <p>
+                    <p><fn xml:id="konig-1918-corrected-21">The original prints a minus sign in the last line, an apparent typo. The formula is Vert. <m>\mathrm{II}_1</m> solved for the first term.</fn>
                         <md>
                             <mrow>\underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(s+1)}}(z, \mathfrak{d}_\delta) = -\left[\underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\breve{E}_{\delta i}^{(1)}}\bigl(\overset{d}{x}_\tau, z\bigr)\right]_{\tau^s} + \sum_{(\mathfrak{N})}\left[\underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\breve{\mathfrak{E}}_\delta^{(1)}}\bigl(\overset{d}{x}_\tau, \mathfrak{n}_\nu\bigr)\right]_{\tau^s} \cdot \underset{\mathfrak{N}}{\varphi_i^{(\mathfrak{n})}}(z)</mrow>
                             <mrow>\qquad + \sum_{(\breve{\mathfrak{N}})}\left[\underset{\breve{\mathfrak{N}}}{\breve{\varphi}_\delta^{(\breve{\mathfrak{n}})}}\bigl(\overset{d}{x}_\tau\bigr)\right]_{\tau^s} \cdot \underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(1)}}(z, \breve{\mathfrak{n}}_{\breve{\nu}})</mrow>
-                            <mrow>\qquad - \sum_{(\mathfrak{A})}\sum_{j=1,\ \varepsilon_j \neq 0}^{n}\left[\underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\breve{\mathfrak{E}}_\delta^{(1)}}\bigl(\overset{d}{x}_\tau, \mathfrak{a}_j\bigr)\right]_{\tau^s} \cdot \underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(1)}}(z, \mathfrak{a}_j)</mrow>
+                            <mrow>\qquad + \sum_{(\mathfrak{A})}\sum_{j=1,\ \varepsilon_j \neq 0}^{n}\left[\underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\breve{\mathfrak{E}}_\delta^{(1)}}\bigl(\overset{d}{x}_\tau, \mathfrak{a}_j\bigr)\right]_{\tau^s} \cdot \underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(1)}}(z, \mathfrak{a}_j)</mrow>
                         </md>
                     </p>
                 </statement>
@@ -1744,12 +1737,12 @@
             </p>
 
             <p>
-                1. Sei <m>\mathfrak{d}_\delta \neq \mathfrak{M}, \mathfrak{N}, \{\mathfrak{A}\}, \{\mathfrak{P}_\infty\}</m>; dann folgt für <m>s = 0, 1, 2, \cdots</m>
+                1. Sei <m>\mathfrak{d}_\delta \neq \mathfrak{M}, \mathfrak{N}, \{\mathfrak{A}\}, \{\mathfrak{P}_\infty\}</m>; dann folgt für <m>s = 0, 1, 2, \cdots</m><fn xml:id="konig-1918-corrected-22">The original prints a minus sign before the sum in (56), fourth line, an apparent typo. The formula is Vert. <m>\mathrm{II}_2</m> solved for the first term; compare (58).</fn><fn xml:id="konig-1918-corrected-23">The original prints a minus sign before the sum in (56), third line, an apparent typo. The formula is Vert. <m>\mathrm{II}_2</m> solved for the first term; compare (58).</fn>
                 <md>
                     <mrow xml:id="konig-1918-eq-56">\tag{56} (s+1)\,\mathfrak{E}_i^{(2+s)}(z, \mathfrak{d}_\delta) = \left[\frac{d}{dz}\underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\breve{E}_{\delta i}^{(1)}}\bigl(\overset{d}{x}_\tau, z\bigr)\right]_{\tau^s}</mrow>
                     <mrow>- \sum_{(\mathfrak{N})}\left[\underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\breve{\mathfrak{E}}_\delta^{(2)}}\bigl(\overset{d}{x}_\tau, \mathfrak{n}_\nu\bigr)\right]_{\tau^s} \cdot \underset{\mathfrak{N}}{\varphi_i^{(\mathfrak{n})}}(z) + \sum_{(\breve{\mathfrak{N}})}\left[\underset{\breve{\mathfrak{N}}}{\breve{\varphi}_\delta^{(\breve{\mathfrak{n}})}}\bigl(\overset{d}{x}_\tau\bigr)\right]_{\tau^s} \cdot \underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(2)}}(z, \breve{\mathfrak{n}}_{\breve{\nu}})</mrow>
-                    <mrow>- \sum_{(\mathfrak{A})}\sum_{j=1,\ \varepsilon_j=0}^{n} -\alpha_j\left[\underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\breve{\mathfrak{E}}_\delta^{(1)}}\bigl(\overset{d}{x}_\tau, \mathfrak{a}_j\bigr)\right]_{\tau^s} \cdot \underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(1)}}(z, \mathfrak{a}_j)</mrow>
-                    <mrow>- \sum_{(\mathfrak{A})}\sum_{j=1,\ \varepsilon_j=1}^{n}(-\alpha_j + 1)\bigl[\quad\bigr]_{\tau^s} \cdot \underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(2)}}(z, \mathfrak{a}_j) - \alpha_j\bigl[\quad\bigr]_{\tau^s} \cdot \underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(1)}}(z, \mathfrak{a}_j).</mrow>
+                    <mrow>+ \sum_{(\mathfrak{A})}\sum_{j=1,\ \varepsilon_j=0}^{n} -\alpha_j\left[\underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\breve{\mathfrak{E}}_\delta^{(1)}}\bigl(\overset{d}{x}_\tau, \mathfrak{a}_j\bigr)\right]_{\tau^s} \cdot \underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(1)}}(z, \mathfrak{a}_j)</mrow>
+                    <mrow>+ \sum_{(\mathfrak{A})}\sum_{j=1,\ \varepsilon_j=1}^{n}(-\alpha_j + 1)\bigl[\quad\bigr]_{\tau^s} \cdot \underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(2)}}(z, \mathfrak{a}_j) - \alpha_j\bigl[\quad\bigr]_{\tau^s} \cdot \underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(1)}}(z, \mathfrak{a}_j).</mrow>
                 </md>
                 <!-- page 120 (PDF 124) -->
                 Es können also für beliebiges <m>\mathfrak{d}_\delta</m> alle Elementarfunktionen
@@ -1771,11 +1764,10 @@
                 </md>
             </p>
 
-            <!-- In 3. the subscript of the bracket prints τ^2 (where the τ^{-2} coefficient is meant); kept as printed; see notes. -->
             <p>
-                3. Bei <m>\mathfrak{n}_\nu</m> ist die niedrigste vorkommende Potenz <m>\frac{1}{\tau^2}</m> und zwar ist <mdash/> wenn wir nur die Glieder mit negativen Potenzen hinsetzen <mdash/>
+                3. Bei <m>\mathfrak{n}_\nu</m> ist die niedrigste vorkommende Potenz <m>\frac{1}{\tau^2}</m> und zwar ist <mdash/> wenn wir nur die Glieder mit negativen Potenzen hinsetzen <mdash/><fn xml:id="konig-1918-corrected-24">The original prints <m>\tau^2</m> at the bracket in item 3, an apparent misprint. It is the coefficient of the negative power.</fn>
                 <md>
-                    <mrow>\begin{cases} \dfrac{-1}{\tau^2}\underset{\mathfrak{N}}{\varphi_i^{(\mathfrak{n})}}(z) - \cdots \\ + \left[\breve{\mathfrak{E}}_\nu^{(2)}\bigl(\overset{n}{x}_\tau, \mathfrak{n}_\nu\bigr)\right]_{\tau^2} \cdot \underset{\mathfrak{N}}{\varphi_i^{(\mathfrak{n})}}(z) - \cdots = 0, \end{cases}</mrow>
+                    <mrow>\begin{cases} \dfrac{-1}{\tau^2}\underset{\mathfrak{N}}{\varphi_i^{(\mathfrak{n})}}(z) - \cdots \\ + \left[\breve{\mathfrak{E}}_\nu^{(2)}\bigl(\overset{n}{x}_\tau, \mathfrak{n}_\nu\bigr)\right]_{\tau^{-2}} \cdot \underset{\mathfrak{N}}{\varphi_i^{(\mathfrak{n})}}(z) - \cdots = 0, \end{cases}</mrow>
                 </md>
                 was sich gerade weghebt. Es folgt weiter für <m>s = 0, 1, 2, \cdots</m> dasselbe für
                 <md>
@@ -1788,24 +1780,24 @@
                 <md>
                     <mrow>\frac{1}{\tau^{\breve{\alpha}_{j'}'}}\,\overset{-,\breve{a}'}{E}{}_{ij'}^{(2)}\bigl(z, \overset{a'}{x}_\tau\bigr) = \frac{1}{\tau}\left\{\genfrac{[}{]}{0pt}{}{-\alpha_{j'}'}{1, 0}\mathfrak{E}_i^{(1)}(z, \mathfrak{a}_{j'}') + \genfrac{[}{]}{0pt}{}{-\alpha_{j'}'}{1, 1}\mathfrak{E}_i^{(2)}(z, \mathfrak{a}_{j'}') \cdot \tau + \cdots\right\},</mrow>
                 </md>
-                die eine negative Potenz <m>\frac{1}{\tau}</m> hebt sich gegen das Folgende weg und zwar gegen den Term
+                die eine negative Potenz <m>\frac{1}{\tau}</m> hebt sich gegen das Folgende weg und zwar gegen den Term<fn xml:id="konig-1918-corrected-25">The original prints <m>\breve{\mathfrak{E}}_{j'}^{(1)}</m> alone in the bracket, without the power of <m>\tau</m> and the <m>\breve{a}'</m>, an apparent misprint. Compare the same term under <m>4^{(1)}</m>.</fn>
                 <md>
-                    <mrow>+ \alpha_{j'}'\left[\breve{\mathfrak{E}}_{j'}^{(1)}\bigl(\overset{a'}{x}_\tau, \mathfrak{a}_{j'}'\bigr)\right]_{\tau^{-1}} \cdot \mathfrak{E}_i^{(1)}(z, \mathfrak{a}_{j'}')</mrow>
+                    <mrow>+ \alpha_{j'}'\left[\frac{1}{\tau^{\breve{\alpha}_{j'}'}}\,\overset{\breve{a}'}{\breve{\mathfrak{E}}}{}_{j'}^{(1)}\bigl(\overset{a'}{x}_\tau, \mathfrak{a}_{j'}'\bigr)\right]_{\tau^{-1}} \cdot \mathfrak{E}_i^{(1)}(z, \mathfrak{a}_{j'}')</mrow>
                 </md>
-                und es folgt für <m>s = 0, 1, 2 \cdots</m>
+                und es folgt für <m>s = 0, 1, 2 \cdots</m><fn xml:id="konig-1918-corrected-26">The original prints <m>\breve{\mathfrak{E}}_{j'}</m> without a superscript in (58), second line, an apparent misprint. Compare (56).</fn>
                 <md>
                     <mrow xml:id="konig-1918-eq-58">\tag{58} \genfrac{[}{]}{0pt}{}{-\alpha_{j'}'}{1, s+1}\underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(2+s)}}(z, \mathfrak{a}_{j'}') = \left[\frac{d}{dz}\,\frac{1}{\tau^{\breve{\alpha}_{j'}'}}\,\underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\overset{\breve{a}',-}{\breve{E}}{}_{j'i}^{(1)}}\bigl(\overset{a'}{x}_\tau, z\bigr)\right]_{\tau^s}</mrow>
-                    <mrow>- \sum_{(\mathfrak{N})}\left[\frac{1}{\tau^{\breve{\alpha}_{j'}'}}\,\underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\overset{\breve{a}'}{\breve{\mathfrak{E}}}{}_{j'}}\bigl(\overset{a'}{x}_\tau, \mathfrak{n}_\nu\bigr)\right]_{\tau^s} \cdot \underset{\mathfrak{N}}{\varphi_i^{(\mathfrak{n})}}(z) + \sum_{(\breve{\mathfrak{N}})}\left[\frac{1}{\tau^{\breve{\alpha}_{j'}'}}\,\underset{\breve{\mathfrak{N}}}{\overset{\breve{a}'}{\breve{\varphi}}{}_{j'}^{(\breve{\mathfrak{n}})}}\bigl(\overset{a'}{x}_\tau\bigr)\right]_{\tau^s} \cdot \underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(2)}}(z, \breve{\mathfrak{n}}_{\breve{\nu}})</mrow>
+                    <mrow>- \sum_{(\mathfrak{N})}\left[\frac{1}{\tau^{\breve{\alpha}_{j'}'}}\,\underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\overset{\breve{a}'}{\breve{\mathfrak{E}}}{}_{j'}^{(2)}}\bigl(\overset{a'}{x}_\tau, \mathfrak{n}_\nu\bigr)\right]_{\tau^s} \cdot \underset{\mathfrak{N}}{\varphi_i^{(\mathfrak{n})}}(z) + \sum_{(\breve{\mathfrak{N}})}\left[\frac{1}{\tau^{\breve{\alpha}_{j'}'}}\,\underset{\breve{\mathfrak{N}}}{\overset{\breve{a}'}{\breve{\varphi}}{}_{j'}^{(\breve{\mathfrak{n}})}}\bigl(\overset{a'}{x}_\tau\bigr)\right]_{\tau^s} \cdot \underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(2)}}(z, \breve{\mathfrak{n}}_{\breve{\nu}})</mrow>
                     <mrow>+ \sum_{(\mathfrak{A})}\left\{\quad\right\}.</mrow>
                 </md>
             </p>
 
             <!-- page 121 (PDF 125) -->
             <p>
-                <m>4^{(1)}</m>. Sei jetzt <m>\mathfrak{a}_{j'}'</m> eine von den Stellen <m>\mathfrak{a}_j^{(1)}</m>; dann ist daselbst nach Ent.-S. <m>\mathrm{I}_2</m>, 4. und <xref ref="konig-1918-eq-33"/>, <xref ref="konig-1918-eq-35"/>
+                <m>4^{(1)}</m>. Sei jetzt <m>\mathfrak{a}_{j'}'</m> eine von den Stellen <m>\mathfrak{a}_j^{(1)}</m>; dann ist daselbst nach Ent.-S. <m>\mathrm{I}_2</m>, 4. und <xref ref="konig-1918-eq-33"/>, <xref ref="konig-1918-eq-35"/><fn xml:id="konig-1918-corrected-27">The original prints the term without <m>\tau^2</m> in the third term, an apparent misprint. It belongs to the next power.</fn><fn xml:id="konig-1918-corrected-28">The original prints the term without <m>\tau</m> in the second term, an apparent misprint. The term gives the power <m>\frac{1}{\tau}</m> named below.</fn>
                 <md>
-                    <mrow>\frac{1}{\tau^{\breve{\alpha}_{j'}'}}\,\overset{-,\breve{a}'}{E}{}_{ij'}^{(2)}\bigl(z, \overset{a'}{x}_\tau\bigr) = \frac{1}{\tau^2}\left\{\genfrac{[}{]}{0pt}{}{-\alpha_{j'}'}{1, 0}\mathfrak{E}_i^{(1)}(z, \mathfrak{a}_{j'}') + \genfrac{[}{]}{0pt}{}{-\alpha_{j'}'}{1, 1}\mathfrak{E}_i^{(2)}(z, \mathfrak{a}_{j'}')\right.</mrow>
-                    <mrow>\left.+ \genfrac{[}{]}{0pt}{}{-\alpha_{j'}'}{1, 2}\mathfrak{E}_i^{(3)}(z, \mathfrak{a}_{j'}') + \cdots\right\}.</mrow>
+                    <mrow>\frac{1}{\tau^{\breve{\alpha}_{j'}'}}\,\overset{-,\breve{a}'}{E}{}_{ij'}^{(2)}\bigl(z, \overset{a'}{x}_\tau\bigr) = \frac{1}{\tau^2}\left\{\genfrac{[}{]}{0pt}{}{-\alpha_{j'}'}{1, 0}\mathfrak{E}_i^{(1)}(z, \mathfrak{a}_{j'}') + \genfrac{[}{]}{0pt}{}{-\alpha_{j'}'}{1, 1}\mathfrak{E}_i^{(2)}(z, \mathfrak{a}_{j'}') \cdot \tau\right.</mrow>
+                    <mrow>\left.+ \genfrac{[}{]}{0pt}{}{-\alpha_{j'}'}{1, 2}\mathfrak{E}_i^{(3)}(z, \mathfrak{a}_{j'}') \cdot \tau^2 + \cdots\right\}.</mrow>
                 </md>
                 Die beiden negativen Potenzen <m>\frac{1}{\tau^2}</m> und <m>\frac{1}{\tau}</m> heben sich gegen das Folgende weg und zwar gegen die Glieder
                 <md>
@@ -1869,9 +1861,8 @@
                 Red. <m>\mathrm{II}_2(t^r)</m> gibt das Analoge für die Funktionen von <m>(\breve{K})</m>.
             </p>
 
-            <!-- "II_{h+3}(t^r)" is as printed (II_{h+1} expected); see notes. -->
             <p>
-                Die Aufstellung und Formulierung von <m>\mathrm{II}_{h+1}(\tau^s)</m> und <m>\mathrm{II}_{h+3}(t^r)</m> überlassen wir der Kürze halber dem Leser. Hierin tritt die <m>h^{\text{te}}</m> Ableitung einer Funktion ein.
+                Die Aufstellung und Formulierung von <m>\mathrm{II}_{h+1}(\tau^s)</m> und <m>\mathrm{II}_{h+1}(t^r)</m><fn xml:id="konig-1918-corrected-29">The original prints <m>\mathrm{II}_{h+3}</m>, an apparent misprint. Both halves of one theorem are meant.</fn> überlassen wir der Kürze halber dem Leser. Hierin tritt die <m>h^{\text{te}}</m> Ableitung einer Funktion ein.
             </p>
         </subsection>
 
@@ -1923,9 +1914,8 @@
                 war und untersuchen den Koeffizienten von <m>t^r</m> für alle Stellen der Ebene.
             </p>
 
-            <!-- "für s = 0, 1, 2, ···" is as printed (r is the index used in what follows). -->
             <p>
-                1. Sei wieder <m>\mathfrak{d}_\delta \neq \mathfrak{M}, \mathfrak{N}, \{\mathfrak{A}\}, \{\mathfrak{P}_\infty\}</m>; dann folgt für <m>s = 0, 1, 2, \cdots</m>
+                1. Sei wieder <m>\mathfrak{d}_\delta \neq \mathfrak{M}, \mathfrak{N}, \{\mathfrak{A}\}, \{\mathfrak{P}_\infty\}</m>; dann folgt für <m>r = 0, 1, 2, \cdots</m><fn xml:id="konig-1918-corrected-30">The original prints <m>s</m>, an apparent misprint. The formula has <m>r</m>.</fn>
                 <md>
                     <mrow>(r+1)\,\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_k^{(2+r)}}(x_\tau, \mathfrak{d}_\delta)}{d\tau} = \left[\frac{d}{dx}\left(\frac{d\underset{\breve{\mathfrak{N}},\breve{\mathfrak{M}}}{F_{\delta k}^{(1)}}\bigl(\overset{d}{z}_t, x\bigr)}{dt}\right) \cdot \frac{dx}{d\tau}\right]_{t^r}</mrow>
                     <mrow>- \sum_{(\mathfrak{M})}\left[\frac{d\underset{\breve{\mathfrak{N}},\breve{\mathfrak{M}}}{\mathfrak{F}_\delta^{(2)}}\bigl(\overset{d}{z}_t, \mathfrak{m}_\mu\bigr)}{dt}\right]_{t^r} \cdot \frac{d\underset{\mathfrak{M}}{\breve{\psi}_k^{(\mathfrak{m})}}(x_\tau)}{d\tau} + \sum_{(\breve{\mathfrak{M}})}\left[\frac{d\underset{\breve{\mathfrak{M}}}{\psi_\delta^{(\breve{\mathfrak{m}})}}\bigl(\overset{d}{z}_t\bigr)}{dt}\right]_{t^r} \cdot \frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_k^{(2)}}(x_\tau, \breve{\mathfrak{m}}_{\breve{\mu}})}{d\tau}</mrow>
@@ -1963,13 +1953,13 @@
             </p>
 
             <p>
-                <m>4^{(0)}</m>. Sei <m>\mathfrak{a}_{j'}'</m> zunächst ebenfalls wieder eine von den Stellen <m>\mathfrak{a}_j^{(0)}</m>; dann folgt <xref ref="konig-1918-eq-46"/>
+                <m>4^{(0)}</m>. Sei <m>\mathfrak{a}_{j'}'</m> zunächst ebenfalls wieder eine von den Stellen <m>\mathfrak{a}_j^{(0)}</m>; dann folgt <xref ref="konig-1918-eq-46"/><fn xml:id="konig-1918-corrected-31">The original prints <m>\breve{F}_{kj'}</m> without a superscript in (62), an apparent misprint. It is (46) for <m>h = 1</m>.</fn>
                 <md>
-                    <mrow xml:id="konig-1918-eq-62">\tag{62} \frac{1}{t^{\alpha_{j'}'}}\,\frac{d\overset{-,a'}{\breve{F}}_{kj'}\bigl(x_\tau, \overset{a'}{z}_t\bigr)}{d\tau} = \frac{1}{t}\left\{\genfrac{[}{]}{0pt}{}{\alpha_{j'}'}{1, 0}\frac{d\breve{\mathfrak{F}}_k^{(1)}(x_\tau, \mathfrak{a}_{j'}')}{d\tau} + \cdots \genfrac{[}{]}{0pt}{}{\alpha_{j'}'}{1, r}\frac{d\breve{\mathfrak{F}}_k^{(r+1)}(x_\tau, \mathfrak{a}_{j'}')}{d\tau}t^r + \cdots\right\}.</mrow>
+                    <mrow xml:id="konig-1918-eq-62">\tag{62} \frac{1}{t^{\alpha_{j'}'}}\,\frac{d\overset{-,a'}{\breve{F}}_{kj'}^{(2)}\bigl(x_\tau, \overset{a'}{z}_t\bigr)}{d\tau} = \frac{1}{t}\left\{\genfrac{[}{]}{0pt}{}{\alpha_{j'}'}{1, 0}\frac{d\breve{\mathfrak{F}}_k^{(1)}(x_\tau, \mathfrak{a}_{j'}')}{d\tau} + \cdots \genfrac{[}{]}{0pt}{}{\alpha_{j'}'}{1, r}\frac{d\breve{\mathfrak{F}}_k^{(r+1)}(x_\tau, \mathfrak{a}_{j'}')}{d\tau}t^r + \cdots\right\}.</mrow>
                 </md>
-                Die eine hier vorkommende negative Potenz <m>\frac{1}{t}</m> hebt sich in Vert. <m>\mathrm{III}_2</m> gegen das Folgende weg und zwar gegen den Term
+                Die eine hier vorkommende negative Potenz <m>\frac{1}{t}</m> hebt sich in Vert. <m>\mathrm{III}_2</m> gegen das Folgende weg und zwar gegen den Term<fn xml:id="konig-1918-corrected-32">The original prints <m>\mathfrak{F}_{j'}^{(1)}</m> without the <m>a'</m> above it, an apparent misprint. The next formula has it.</fn>
                 <md>
-                    <mrow>\alpha_{j'}' \cdot \left[\frac{1}{t^{\alpha_{j'}'}}\,\frac{d\mathfrak{F}_{j'}^{(1)}\bigl(\overset{a'}{z}_t, \mathfrak{a}_{j'}'\bigr)}{dt}\right]_{t^{-1}} \cdot \frac{d\breve{\mathfrak{F}}_k^{(1)}(x_\tau, \mathfrak{a}_{j'}')}{d\tau}</mrow>
+                    <mrow>\alpha_{j'}' \cdot \left[\frac{1}{t^{\alpha_{j'}'}}\,\frac{d\overset{a'}{\mathfrak{F}}{}_{j'}^{(1)}\bigl(\overset{a'}{z}_t, \mathfrak{a}_{j'}'\bigr)}{dt}\right]_{t^{-1}} \cdot \frac{d\breve{\mathfrak{F}}_k^{(1)}(x_\tau, \mathfrak{a}_{j'}')}{d\tau}</mrow>
                 </md>
                 und es folgt für <m>r = 0, 1, 2, \cdots</m>
                 <md>
@@ -1998,11 +1988,11 @@
             </p>
             <!-- On PDF 129 the bracket on the right of the first line carries a prime at its top right corner and the subscript t^r; the primes on the other brackets stand likewise. -->
 
-            <!-- The upper limit of the sum in 5. is a small "∞" (worn); the summation variable is δ, the prefactor printed as γ; kept as printed (see notes). -->
+            <!-- The upper limit of the sum in 5. is a small "∞" (worn). -->
             <p>
-                5. Für <m>\mathfrak{p}_{\infty j}</m> ist schließlich <xref ref="konig-1918-eq-48"/> <m>\bigl(z = \frac{1}{t}\bigr)</m>
+                5. Für <m>\mathfrak{p}_{\infty j}</m> ist schließlich <xref ref="konig-1918-eq-48"/> <m>\bigl(z = \frac{1}{t}\bigr)</m><fn xml:id="konig-1918-corrected-33">The original prints <m>\gamma</m> after the sum sign in item 5, an apparent misprint. The sum is over <m>\delta</m>.</fn><fn xml:id="konig-1918-corrected-34">The original prints <m>\breve{F}_{ki}^{(2)}</m> in item 5, an apparent misprint. It is (48) for <m>h = 1</m>.</fn>
                 <md>
-                    <mrow>\frac{d\breve{F}_{ki}^{(2)}\bigl(x_\tau, \overset{\infty}{z}_t\bigr)}{d\tau}\,\frac{dz}{dt} = \sum_{\delta=1}^{\infty}\gamma\,\frac{d\breve{\mathfrak{F}}_k^{(\delta+1)}(x_\tau, \mathfrak{p}_{\infty j})}{d\tau} \cdot t^{\delta-1},</mrow>
+                    <mrow>\frac{d\breve{F}_{kj}^{(2)}\bigl(x_\tau, \overset{\infty}{z}_t\bigr)}{d\tau}\,\frac{dz}{dt} = \sum_{\delta=1}^{\infty}\delta\,\frac{d\breve{\mathfrak{F}}_k^{(\delta+1)}(x_\tau, \mathfrak{p}_{\infty j})}{d\tau} \cdot t^{\delta-1},</mrow>
                 </md>
                 also folgt für <m>r = 0, 1, 2, \cdots</m>
                 <md>
@@ -2087,11 +2077,10 @@
                 </md>
             </p>
 
-            <!-- In the following display the centre over z prints "m" (where n is expected for 𝔫_ν); kept as printed (see notes). -->
             <p>
-                Für <m>\mathfrak{n}_\nu</m> und für <m>r = 1, 2, \cdots</m>; <m>s = 0, 1, 2, \cdots</m> folgt
+                Für <m>\mathfrak{n}_\nu</m> und für <m>r = 1, 2, \cdots</m>; <m>s = 0, 1, 2, \cdots</m> folgt<fn xml:id="konig-1918-corrected-35">The original prints <m>m</m> over <m>z</m> in the last formula, an apparent misprint. The point is <m>\mathfrak{n}_\nu</m>.</fn>
                 <md>
-                    <mrow>\left.\underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_\nu^{(s+1)}}\bigl(\overset{m}{z}_t, \mathfrak{d}_\delta\bigr)\right|_{t^r} = -\left.\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_\delta^{(r+1)}}\bigl(\overset{d}{x}_\tau, \mathfrak{n}_\nu\bigr)}{d\tau}\right|_{\tau^s}.</mrow>
+                    <mrow>\left.\underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_\nu^{(s+1)}}\bigl(\overset{n}{z}_t, \mathfrak{d}_\delta\bigr)\right|_{t^r} = -\left.\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_\delta^{(r+1)}}\bigl(\overset{d}{x}_\tau, \mathfrak{n}_\nu\bigr)}{d\tau}\right|_{\tau^s}.</mrow>
                 </md>
             </p>
 
@@ -2105,12 +2094,11 @@
                 <md>
                     <mrow>\left.\frac{1}{t^{\alpha_j}}\,\underset{\mathfrak{M},\mathfrak{N}}{\overset{a}{\mathfrak{E}}{}_j^{(s+1)}}\bigl(\overset{a}{z}_t, \mathfrak{d}_\delta\bigr)\right|_{t^r} = -\left.\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_\delta^{(r+1)}}\bigl(\overset{d}{x}_\tau, \mathfrak{a}_j\bigr)}{d\tau}\right|_{\tau^s}</mrow>
                 </md>
-                für <m>\mathfrak{p}_{\infty j}</m> und <m>r, s = 0, 1, 2, \cdots</m> schließlich
+                für <m>\mathfrak{p}_{\infty j}</m> und <m>r, s = 0, 1, 2, \cdots</m> schließlich<fn xml:id="konig-1918-corrected-36">The original prints the superscript <m>(s+1)</m> on the right in the last formula, an apparent misprint. The formulas before it have <m>(r+1)</m>.</fn>
                 <md>
-                    <mrow>\left.\underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_j^{(s+1)}}\bigl(\overset{\infty}{z}_t, \mathfrak{d}_\delta\bigr)\right|_{t^r} = -\left.\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_\delta^{(s+1)}}\bigl(\overset{d}{x}_\tau, \mathfrak{p}_{\infty j}\bigr)}{d\tau}\right|_{\tau^s}.</mrow>
+                    <mrow>\left.\underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_j^{(s+1)}}\bigl(\overset{\infty}{z}_t, \mathfrak{d}_\delta\bigr)\right|_{t^r} = -\left.\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_\delta^{(r+1)}}\bigl(\overset{d}{x}_\tau, \mathfrak{p}_{\infty j}\bigr)}{d\tau}\right|_{\tau^s}.</mrow>
                 </md>
-                <!-- The last display prints 𝔉̆^{(s+1)} on the right (r+1 in the analogous displays above); kept as printed (see notes). -->
-                Nun können wir auch für <m>\mathfrak{d}_\delta</m> der Reihe eine von den Stellen <m>\mathfrak{M}</m>, <m>\mathfrak{N}</m>, <m>\{\mathfrak{A}\}</m>, <m>\{\mathfrak{P}_\infty\}</m> nehmen und erhalten damit das <term>Reziprozitätstheorem 1. Art 1. Stufe:</term>
+                Nun können wir auch für <m>\mathfrak{d}_\delta</m> der Reihe nach eine von den Stellen<fn xml:id="konig-1918-corrected-37">The original prints <q>der Reihe</q> without <q>nach</q>, an apparent typo.</fn> <m>\mathfrak{M}</m>, <m>\mathfrak{N}</m>, <m>\{\mathfrak{A}\}</m>, <m>\{\mathfrak{P}_\infty\}</m> nehmen und erhalten damit das <term>Reziprozitätstheorem 1. Art 1. Stufe:</term>
             </p>
 
             <!-- Bold heading "Reziprozitätstheorem I_1:" on a line of its own, the statement in italics. -->
@@ -2131,18 +2119,17 @@
             <corollary xml:id="konig-1918-thm-rez-I1-star">
                 <title>Reziprozitätstheorem <m>\mathrm{I}_1^*</m></title>
                 <statement>
-                    <p>
+                    <p><fn xml:id="konig-1918-corrected-38">The original prints no minus sign after the equals sign in the fourth line, an apparent typo. The three other lines have it.</fn><fn xml:id="konig-1918-corrected-39">The original prints the superscript <m>(s+1)</m> in the third line, an apparent misprint. The right-hand side has <m>t^r</m>.</fn><fn xml:id="konig-1918-corrected-40">The original prints <m>\breve{\psi}_j</m> without a superscript in the second line, an apparent misprint. The first line has it.</fn>
                         <md>
                             <mrow>\left.\underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_\mu^{(s+1)}}\bigl(\overset{m}{z}_t, \mathfrak{d}_\delta\bigr)\right|_{t^{-1}} = -\left.\frac{d\underset{\mathfrak{M}}{\breve{\psi}_\delta^{(\mathfrak{m})}}\bigl(\overset{d}{x}_\tau\bigr)}{d\tau}\right|_{\tau^s}, \qquad \mathfrak{d} \neq \mathfrak{a}</mrow>
-                            <mrow>\left.\underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_\mu^{(s+1)}}\bigl(\overset{m}{z}_t, \mathfrak{a}_j\bigr)\right|_{t^{-1}} = -\left[\tau^{\varepsilon_j} \cdot \frac{1}{\tau^{\breve{\alpha}_j}}\,\frac{d\underset{\mathfrak{M}}{\overset{\breve{a}}{\breve{\psi}}_j}\bigl(\overset{a}{x}_\tau\bigr)}{d\tau}\right]_{\tau^s}.</mrow>
-                            <mrow>\left.\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_\nu^{(s+1)}}\bigl(\overset{n}{x}_\tau, \mathfrak{b}_\beta\bigr)}{d\tau}\right|_{\tau^{-1}} = -\left.\underset{\mathfrak{N}}{\varphi_\beta^{(\mathfrak{n})}}\bigl(\overset{b}{z}_t\bigr)\right|_{t^r}, \qquad \mathfrak{b} \neq \mathfrak{a}</mrow>
+                            <mrow>\left.\underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_\mu^{(s+1)}}\bigl(\overset{m}{z}_t, \mathfrak{a}_j\bigr)\right|_{t^{-1}} = -\left[\tau^{\varepsilon_j} \cdot \frac{1}{\tau^{\breve{\alpha}_j}}\,\frac{d\underset{\mathfrak{M}}{\overset{\breve{a}}{\breve{\psi}}_j^{(\mathfrak{m})}}\bigl(\overset{a}{x}_\tau\bigr)}{d\tau}\right]_{\tau^s}.</mrow>
+                            <mrow>\left.\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_\nu^{(r+1)}}\bigl(\overset{n}{x}_\tau, \mathfrak{b}_\beta\bigr)}{d\tau}\right|_{\tau^{-1}} = -\left.\underset{\mathfrak{N}}{\varphi_\beta^{(\mathfrak{n})}}\bigl(\overset{b}{z}_t\bigr)\right|_{t^r}, \qquad \mathfrak{b} \neq \mathfrak{a}</mrow>
                             <mrow>\left.\frac{d\underset{\mathfrak{N},\mathfrak{M}}{\breve{\mathfrak{F}}_\nu^{(r+1)}}\bigl(\overset{n}{x}_\tau, \mathfrak{a}_j\bigr)}{d\tau}\right|_{\tau^{-1}} = -\left[\frac{1}{t^{\alpha_j}}\,\underset{\mathfrak{N}}{\overset{a}{\varphi}{}_j^{(\mathfrak{n})}}\bigl(\overset{a}{z}_t\bigr)\right]_{t^r}.</mrow>
                         </md>
-                        <!-- Original: footnote **), page 127 --><fn xml:id="konig-1918-fn-residuensatz">Die Gleichungen gelten auch noch, wenn <m>\mathfrak{d}_\delta</m> mit <m>\mathfrak{m}_\mu</m> bzw. <m>\mathfrak{b}_\beta</m> mit <m>\mathfrak{n}_\nu</m> zusammenfällt, wie aus dem Residuensatz <xref ref="konig-1918-eq-64" text="custom">(64)</xref>, <xref ref="konig-1918-eq-68" text="custom">(68)</xref> direkt gefolgert werden kann.</fn>
+                        <!-- Original: footnote **), page 127 --><fn xml:id="konig-1918-fn-residuensatz">Die Gleichungen gelten auch noch, wenn <m>\mathfrak{d}_\delta</m> mit <m>\mathfrak{m}_\mu</m> bzw. <m>\mathfrak{b}_\beta</m> mit <m>\mathfrak{n}_\nu</m> zusammenfällt, wie aus dem Residuensatz <xref ref="konig-1918-eq-64" text="custom">(64)</xref>, <xref ref="konig-1918-eq-69" text="custom">(69)</xref> direkt gefolgert werden kann.</fn><fn xml:id="konig-1918-corrected-41">The original prints <q>(68)</q>, an apparent typo. The residue theorem for functions is (69).</fn>
                     </p>
                 </statement>
             </corollary>
-            <!-- The third line prints 𝔉̆^{(s+1)} with t^r on the right; the fourth 𝔉̆^{(r+1)}; kept as printed. -->
 
             <!-- page 128 (PDF 132) -->
             <p>
@@ -2226,11 +2213,10 @@
                 </md>
             </p>
 
-            <!-- The middle term in 3. prints D_0 over t (D_1 in the other items); kept as printed (see notes). -->
             <p>
-                3. Gewisse von den Stellen von <m>\mathfrak{N}</m>; setze ich <m>\mathfrak{N} = \mathfrak{N}' \cdot \mathfrak{N}''</m>, so mögen wieder bei <m>\mathfrak{N}'</m> Pole gelegen sein, bei <m>\mathfrak{N}''</m> nicht:
+                3. Gewisse von den Stellen von <m>\mathfrak{N}</m>; setze ich <m>\mathfrak{N} = \mathfrak{N}' \cdot \mathfrak{N}''</m>, so mögen wieder bei <m>\mathfrak{N}'</m> Pole gelegen sein, bei <m>\mathfrak{N}''</m> nicht:<fn xml:id="konig-1918-corrected-42">The original prints <m>D_0</m> over <m>t</m> in the middle term, an apparent misprint. Compare the other items.</fn>
                 <md>
-                    <mrow>\overset{n'}{\zeta}_t = n' + t\colon \frac{d\breve{G}_{\nu'}\bigl(\overset{n'}{\zeta}_t\bigr)}{dt} = \frac{D_{A_{\mathfrak{n}_{\nu'}'}}^{(\mathfrak{n}_{\nu'}')}}{t^{A_{\mathfrak{n}_{\nu'}'}}} + \cdots + \frac{D_0^{(\mathfrak{n}_{\nu'}')}}{t} + D_0^{(\mathfrak{n}_{\nu'}')} + \cdots.</mrow>
+                    <mrow>\overset{n'}{\zeta}_t = n' + t\colon \frac{d\breve{G}_{\nu'}\bigl(\overset{n'}{\zeta}_t\bigr)}{dt} = \frac{D_{A_{\mathfrak{n}_{\nu'}'}}^{(\mathfrak{n}_{\nu'}')}}{t^{A_{\mathfrak{n}_{\nu'}'}}} + \cdots + \frac{D_1^{(\mathfrak{n}_{\nu'}')}}{t} + D_0^{(\mathfrak{n}_{\nu'}')} + \cdots.</mrow>
                 </md>
             </p>
 
@@ -2292,9 +2278,9 @@
 
             <!-- page 131 (PDF 135) -->
             <p>
-                c) für <m>\mathfrak{m}_\mu</m> ist allgemein
+                c) für <m>\mathfrak{m}_\mu</m> ist allgemein<fn xml:id="konig-1918-corrected-43">The original prints a plus sign before the sum, an apparent typo. The minus sign before the first term holds for the whole expansion; compare b).</fn>
                 <md>
-                    <mrow>E_{\mu k}^{(1)}\bigl(\overset{m}{\zeta}_t, x\bigr) = -\frac{d\breve{F}_{k\mu}^{(1)}\bigl(x, \overset{m}{\zeta}_t\bigr)}{dx} = -\frac{d\breve{\psi}_k^{(\mathfrak{m})}(x)}{dx} \cdot \frac{1}{t} + \sum_{\gamma=0}^{\infty}\frac{d\breve{\mathfrak{F}}_k^{(\gamma+1)}(x, \mathfrak{m}_\mu)}{dx} \cdot t^\gamma,</mrow>
+                    <mrow>E_{\mu k}^{(1)}\bigl(\overset{m}{\zeta}_t, x\bigr) = -\frac{d\breve{F}_{k\mu}^{(1)}\bigl(x, \overset{m}{\zeta}_t\bigr)}{dx} = -\frac{d\breve{\psi}_k^{(\mathfrak{m})}(x)}{dx} \cdot \frac{1}{t} - \sum_{\gamma=0}^{\infty}\frac{d\breve{\mathfrak{F}}_k^{(\gamma+1)}(x, \mathfrak{m}_\mu)}{dx} \cdot t^\gamma,</mrow>
                 </md>
                 also für <m>\mathfrak{m}_{\mu''}''</m>, wenn daselbst
                 <md>
@@ -2303,9 +2289,9 @@
                 gesetzt wird
                 <md>
                     <mrow>\bigl[\quad\bigr]_{t^{-1}} = -D_0^{(\mathfrak{m}_{\mu''}'')} \cdot \frac{d\breve{\psi}_k^{(\mathfrak{m}'')}(x)}{dx}; \qquad \text{für } \mathfrak{m}_{\mu'}' \text{ dagegen}</mrow>
-                </md>
+                </md><fn xml:id="konig-1918-corrected-44">The original prints <m>\breve{\psi}</m> without its suffix, an apparent misprint. The formula before it has the suffix.</fn>
                 <md>
-                    <mrow>\bigl[\quad\bigr]_{t^{-1}} = -D_0^{(\mathfrak{m}_{\mu'}')} \cdot \frac{d\breve{\psi}^{(\mathfrak{m}')}(x)}{dx} - D_1^{(\mathfrak{m}_{\mu'}')} \cdot \frac{d\breve{\mathfrak{F}}_k^{(1)}(x, \mathfrak{m}_{\mu'}')}{dx} - \sum_{\lambda=2}^{A_{\mathfrak{m}_{\mu'}'}} D_\lambda^{(\mathfrak{m}_{\mu'}')} \cdot \frac{d\breve{\mathfrak{F}}_k^{(\lambda)}(x, \mathfrak{m}_{\mu'}')}{dx},</mrow>
+                    <mrow>\bigl[\quad\bigr]_{t^{-1}} = -D_0^{(\mathfrak{m}_{\mu'}')} \cdot \frac{d\breve{\psi}_k^{(\mathfrak{m}')}(x)}{dx} - D_1^{(\mathfrak{m}_{\mu'}')} \cdot \frac{d\breve{\mathfrak{F}}_k^{(1)}(x, \mathfrak{m}_{\mu'}')}{dx} - \sum_{\lambda=2}^{A_{\mathfrak{m}_{\mu'}'}} D_\lambda^{(\mathfrak{m}_{\mu'}')} \cdot \frac{d\breve{\mathfrak{F}}_k^{(\lambda)}(x, \mathfrak{m}_{\mu'}')}{dx},</mrow>
                 </md>
                 also für alle Stellen <m>\mathfrak{m}_\mu</m> von <m>\mathfrak{M}</m> zusammengenommen:
                 <md>
@@ -2335,9 +2321,9 @@
                 <md>
                     <mrow>\frac{1}{t^{\alpha_j}}\,\overset{a,-}{E}{}_{jk}^{(1)}\bigl(\overset{a}{\zeta}_t, x\bigr) = -\frac{1}{t^{\alpha_j}}\,\frac{d\overset{-,a}{\breve{F}}{}_{kj}^{(1)}\bigl(x, \overset{a}{\zeta}_t\bigr)}{dx} = -\sum_{\gamma=0}^{\infty}\frac{d\breve{\mathfrak{F}}_k^{(\gamma+1)}(x, \mathfrak{a}_j)}{dx}t^\gamma,</mrow>
                 </md>
-                also für <m>\mathfrak{a}_{j'}'</m>:
+                also für <m>\mathfrak{a}_{j'}'</m>:<fn xml:id="konig-1918-corrected-45">The original prints <m>a</m> over <m>E</m>, an apparent misprint. The point is <m>\mathfrak{a}_{j'}'</m>.</fn>
                 <md>
-                    <mrow>\overset{a,-}{E}{}_{j'k}^{(1)}\bigl(\overset{a'}{\zeta}_t, x\bigr) = -t^{\alpha_{j'}'}\sum_{\gamma=0}^{\infty},</mrow>
+                    <mrow>\overset{a',-}{E}{}_{j'k}^{(1)}\bigl(\overset{a'}{\zeta}_t, x\bigr) = -t^{\alpha_{j'}'}\sum_{\gamma=0}^{\infty},</mrow>
                     <mrow>\frac{d\overset{\breve{a}'}{\breve{G}}_{j'}\bigl(\overset{a'}{\zeta}_t\bigr)}{dt} = t^{-\alpha_{j'}'}\left\{\quad\right\}, \qquad \text{da } \breve{\alpha} = -\alpha + \varepsilon \text{ ist;}</mrow>
                 </md>
                 mithin
@@ -2369,12 +2355,11 @@
                     <p>
                         <md>
                             <mrow xml:id="konig-1918-eq-66">\tag{66} \breve{g}_k(x) = \sum_{(\mathfrak{D})} D_1^{(d_\delta)}\frac{d\breve{\mathfrak{F}}_k^{(1)}(x, \mathfrak{d}_\delta)}{dx} + \sum_{(\mathfrak{D})}\sum_{\lambda=2}^{A_{d_\delta}} D_\lambda^{(d_\delta)}\frac{d\breve{\mathfrak{F}}_k^{(\lambda)}(x, \mathfrak{d}_\delta)}{dx}</mrow>
-                            <mrow>+ \sum_{(\mathfrak{M})} D_0^{(\mathfrak{m}_\mu)}\frac{d\breve{\psi}_k^{(\mathfrak{m})}(x)}{dx} + \sum_{(\mathfrak{M}')} D_1^{(\mathfrak{m}_{\mu'}')}\frac{d\breve{\mathfrak{F}}_k^{(1)}(x, \mathfrak{m}_{\mu'}')}{dx} + \sum_{(\mathfrak{M}')}\sum_{\lambda=2}^{A_{\mathfrak{m}_{\mu'}'}} D_\lambda^{(\mathfrak{m}_{\mu'}')}\frac{d\breve{\mathfrak{F}}_k^{(\lambda)}(x, \mathfrak{m}_{\mu'}')}{dz}</mrow>
+                            <mrow>+ \sum_{(\mathfrak{M})} D_0^{(\mathfrak{m}_\mu)}\frac{d\breve{\psi}_k^{(\mathfrak{m})}(x)}{dx} + \sum_{(\mathfrak{M}')} D_1^{(\mathfrak{m}_{\mu'}')}\frac{d\breve{\mathfrak{F}}_k^{(1)}(x, \mathfrak{m}_{\mu'}')}{dx} + \sum_{(\mathfrak{M}')}\sum_{\lambda=2}^{A_{\mathfrak{m}_{\mu'}'}} D_\lambda^{(\mathfrak{m}_{\mu'}')}\frac{d\breve{\mathfrak{F}}_k^{(\lambda)}(x, \mathfrak{m}_{\mu'}')}{dx}</mrow>
                             <mrow>+ \sum_{(\mathfrak{N}')}\sum_{\lambda=2}^{A_{\mathfrak{n}_{\nu'}'}} D_\lambda^{(\mathfrak{n}_{\nu'}')}\frac{d\breve{\mathfrak{F}}_k^{(\lambda)}(x, \mathfrak{n}_{\nu'}')}{dx}</mrow>
                             <mrow>+ \sum_{(\mathfrak{A}')} D_1^{(\mathfrak{a}_{j'}')}\frac{d\breve{\mathfrak{F}}_k^{(1)}(x, \mathfrak{a}_{j'}')}{dx} + \sum_{(\mathfrak{A}')}\sum_{\lambda=2}^{A_{\mathfrak{a}_{j'}'}} D_\lambda^{(\mathfrak{a}_{j'}')}\frac{d\breve{\mathfrak{F}}_k^{(\lambda)}(x, \mathfrak{a}_{j'}')}{dx}</mrow>
                             <mrow>+ \sum_{(\mathfrak{p}_{\infty j'})} D_1^{(\infty j')}\frac{d\breve{\mathfrak{F}}_k^{(1)}(x, \mathfrak{p}_{\infty j'})}{dx} + \sum_{(\mathfrak{p}_{\infty j'})}\sum_{\lambda=2}^{A_{\infty j'}} D_\lambda^{(\infty j')}\frac{d\breve{\mathfrak{F}}_k^{(\lambda)}(x, \mathfrak{p}_{\infty j'})}{dx}</mrow>
                         </md>
-                        <!-- In the second line the last denominator prints "dz" (dx elsewhere); kept as printed. -->
                         oder kürzer, wenn wir <m>\frac{d\breve{\mathfrak{F}}_k^{(1)}(x, \mathfrak{n}_{\nu'}')}{dx} = 0</m> setzen:
                         <md>
                             <mrow xml:id="konig-1918-eq-67">\tag{67} \frac{d\breve{G}_k(x)}{dx}\,\frac{dx}{d\tau} = \sum_{(\mathfrak{M})} D_0^{(\mathfrak{m}_\mu)}\frac{d\breve{\psi}_k^{(\mathfrak{m})}(x_\tau)}{d\tau} + \sum D_1^{(\mathfrak{p}_\pi)}\frac{d\breve{\mathfrak{F}}_k^{(1)}(x_\tau, \mathfrak{p}_\pi)}{d\tau}</mrow>

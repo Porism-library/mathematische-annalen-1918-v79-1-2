@@ -110,35 +110,18 @@ straight through. The Abschnitte are `section`s, numbered 1–7, and the §§ ar
   prints. It is read −β+1, as in the last line of (54c).
 - **ξ_τ in § 24 (PDF 139):** read as Greek ξ.
 
-## What looks wrong in the original (kept as printed, each confirmed on a zoom)
+## What looks wrong in the original
 
-- PDF 83: in the third row of the display in the Einleitung, the left subscripts under F
-  show no breves (PDF 82 has them).
-- PDF 87: "α_1 = α_1′ + i_1α″" in the normal-form conditions (PDF 88 has iᾰ_1″).
-- PDF 93/97: (24) prints no "a" over 𝔉, unlike (22).
-- PDF 101: in Entw. I_1, items 1. and 2. have the lower limit γ = 1, and items 4. and 5. have
-  γ = 0.
-- PDF 105: in Entw. II_{h+1} 3., the second sum has no binomial coefficient.
-- PDF 109: (46) prints the superscript (γ+1) where (h+1) is expected.
-- PDF 116: in Vert. II_2, the second inner sum's index is "i = 1, ε_j ≠ 0" (i, not j).
-- PDF 116: "(§ 9)" for the property of φ̆ that is stated in § 4 (9).
-- PDF 117: (54c), second numerator, prints −β (without +1).
-- PDF 119: in Vert. III_2, the first factor's argument in the braced sum is (z, 𝔞_j), while
-  the shortened form prints (x, 𝔞_j). In III_2*, the second denominator is "dz".
-- PDF 121: in Red. I_1(τ^s) 5., the second argument is printed "y_{∞j}" for 𝔭_{∞j}.
-- PDF 121: "Entwicklungssatz I_1 von § 10" (Entw. I_1 is in § 7).
-- PDF 122: "von (K)" before the integrals, without a breve (checked at 600 dpi), though the
-  integrals are of 𝔉̆.
-- PDF 124: in 3., the bracket's subscript prints τ^2 where τ^{−2} is meant.
-- PDF 126: "II_{h+3}(t^r)" (II_{h+1} expected).
-- PDF 127: "für s = 0, 1, 2, ⋯" where r is the running index.
-- PDF 129: in 5., the summation runs over δ, with the prefactor γ.
-- PDF 130: the display for 𝔫_ν prints "m" over z.
-- PDF 131: the last display before Rez. I_1 prints 𝔉̆^{(s+1)} on the right. In I_1*, the
-  third line also has 𝔉̆^{(s+1)}, with the subscript t^r.
-- PDF 133: in item 3., the middle term is D_0/t (D_1/t in the other items).
+The apparent misprints are corrected in the text, with a note at each (45, listed in
+`transcription/review/konig-1918.yml`). Kept as printed:
+
+- PDF 116: "(§ 9)" for the property of φ̆ that is stated in § 4 (9); "(9)" and "§ 4" would both do.
+- PDF 116, 126: the lower index of ψ̆ or E stands in brackets, (𝔑̆) and (𝔐̆), unlike the parallel formulas.
 - PDF 134: "von allen τ_j verschiedene Stelle" (τ is clear at 500 dpi).
-- PDF 136: in (66), line 2, the last denominator is "dz".
+- PDF 135, d): ν and ν′ are mixed.
+
+Two places once listed here were our own misreadings: "(K̆)" before the integrals on PDF 122 (the
+breve is sunk into the top of the K) and "dx" in (66), line 2, on PDF 136 (worn type).
 
 ## Not settled / for a person
 
