@@ -1,8 +1,746 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<chapter xml:id="schmeidler-1918" xmlns:xi="http://www.w3.org/2001/XInclude">
+<chapter xml:id="schmeidler-1918" xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Zur Theorie der primären Punktmoduln</title>
+    <!-- Byline as printed: "Von Werner Schmeidler in Göttingen." -->
     <author>Werner Schmeidler</author>
-    <p>
-        Not yet transcribed (printed pages 56-75).
-    </p>
+
+    <!-- page 56 (PDF 60) -->
+    <!-- Original: unnumbered heading "Einleitung." (bold, centred). PreTeXt allows no title on a chapter's introduction, so the heading word is not printed (see notes). -->
+    <introduction xml:id="schmeidler-1918-intro">
+        <p>
+            Herr Lasker hat in der Arbeit <q><articletitle>Zur Theorie der Moduln und Ideale</articletitle></q> (<pubtitle>Math. Annalen</pubtitle> Bd. 60, 1905, S. 20<ndash/>116) durch eine allgemeine Formulierung des Noether-Dedekindschen Fundamentalsatzes der Modultheorie die Untersuchung eines beliebigen Moduls zurückgeführt auf die der <q>primären</q> Moduln, deren genauere Erforschung daher ein besonderes Interesse besitzt. Die vorliegende Arbeit beschäftigt sich mit solchen Moduln in dem einfachen Falle, daß die Funktionen des Moduls nur in einem einzigen Punkte sämtlich verschwinden<!-- Original: footnote *), page 56 --><fn xml:id="schmeidler-1918-fn-1">Jedes Wertsystem der Variablen heißt ein <q>Punkt</q>; die Funktionen des Moduls sind im allgemeinen unhomogen. Hierin und bezüglich der Definition des primären Modul folge ich Macaulay (<articletitle>On the Resolution of a given Modular System into Primary Systems including some Properties of Hilbert Numbers</articletitle>, <pubtitle>Math. Annalen</pubtitle> Bd. 74, 1913, S. 66<ndash/>121).</fn> und gelangt zu einer feineren Zerspaltung derselben auf Grund eines Äquivalenzbegriffes, der im Keim schon bei Kronecker<!-- Original: footnote **), page 56 --><fn xml:id="schmeidler-1918-fn-2"><pubtitle>Grundzüge einer arithmetischen Theorie der algebraischen Größen</pubtitle>, Festschrift 1882, S. 74, ferner <q><articletitle>Zur Theorie der allgemeinen komplexen Zahlen und der Modulsysteme</articletitle></q>, <pubtitle>Sitzgsber. der Berliner Akad.</pubtitle> 1888, S. 429<ndash/>438, 447<ndash/>465. 557<ndash/>578.<!-- The page prints a full stop, not a comma, after "465". --></fn> angedeutet ist, und der dann von Herrn Fuß in seiner Dissertation<!-- Original: footnote ***), page 56 --><fn xml:id="schmeidler-1918-fn-3"><pubtitle>Modulsysteme und höhere komplexe kommutative Zahlsysteme</pubtitle>, Kiel 1913, S. 68f.</fn> ausdrücklich formuliert worden ist. Hierbei tritt die von der Gesamtheit der Restklassen des Moduls gebildete Gruppe hyperkomplexer Größen in den Vordergrund; zwei Moduln werden äquivalent genannt und zu derselben <q>Klasse</q> gerechnet, wenn die zugehörigen Gruppen der Restklassen zueinander isomorph sind. Diese Begriffsbildung entspricht genau derjenigen, die Herr Steinitz (<q><articletitle>Zur Theorie der Moduln</articletitle></q>, <pubtitle>Math. Annalen</pubtitle>, Bd. 52, 1899, S. 17) für den <q>Isomorphismus</q> zweier zahlentheoretischer Moduln gegeben hat. Es handelt sich also, genauer gesprochen, um eine Zerlegung nicht der Moduln selbst, sondern der zugehörigen Klassen, die auf der Zerlegung
+            <!-- page 57 (PDF 61) -->
+            der entsprechenden Gruppen hyperkomplexer Größen beruht. Diese Gruppen sind für die betrachteten Moduln nach Kronecker von endlicher Ordnung und nach Herrn Fuß irreduzibel. Die Zerlegung solcher Gruppen habe ich nun in meiner Dissertation<!-- Original: footnote *), page 57 --><fn xml:id="schmeidler-1918-fn-4"><pubtitle>Über homogene kommutative Gruppen hyperkomplexer Größen und ihre Zerlegung in unzerlegbare Faktoren</pubtitle>, Göttingen 1917; im Text zitiert mit Diss.</fn> untersucht und für den Fall der <q>homogenen</q> Gruppen die Eindeutigkeit der Zerlegung in unzerlegbare Faktoren bewiesen. Dies liefert ein entsprechendes Resultat für solche Klassen, in denen es einen homogenen Modul gibt, und die man daher selbst wohl als <q>homogene</q> Klassen bezeichnen darf.
+        </p>
+
+        <p>
+            Der erste Abschnitt der Arbeit enthält in <xref ref="schmeidler-1918-part-1-sec-1" text="custom">§ 1</xref> nach einigen Vorbereitungen die Aufstellung gewisser bemerkenswerter Invarianten der Klasse; insbesondere erweisen sich die Hilbertschen Zahlen des Moduls, wenn sie für unhomogene Moduln entsprechend verallgemeinert definiert werden, als solche Invarianten. Zum Beweise dieser Tatsache benutze ich eine <q>Normalform</q> des Moduls, die der <q>standard form of dialytic equations</q> bei Macaulay (a. a. O. S. 77)<!-- XREF: outside this book (Macaulay, Math. Annalen 74, 1913, page 77) --> entspricht. In <xref ref="schmeidler-1918-part-1-sec-2" text="custom">§ 2</xref> wird die Frage nach dem Zusammenhang zweier beliebiger äquivalenten primären Punktmoduln im Sinne einer birationalen Verwandtschaft beantwortet. Der zweite Abschnitt endlich zeigt, wie sich aus zwei Modulklassen eine dritte zusammensetzen läßt, die dem Produkt der zugehörigen Gruppen hyperkomplexer Größen entspricht, und wie umgekehrt die Zerlegung der Klassen auf diejenige der Gruppen gegründet werden kann. Auf Grund des völlig eineindeutigen Entsprechens kann dann der Zerlegungssatz für homogene Klassen ohne nochmaligen Beweis direkt ausgesprochen werden.
+        </p>
+
+        <p>
+            Unter <q>Funktion</q> ist in der Arbeit stets ein Polynom mit beliebigen komplexen Koeffizienten zu verstehen, unter <q>Form</q> eine homogene Funktion. Wie bei Macaulay bedeute <m>O(x_1, \cdots, x_m)</m> den Modul <m>(x_1, \cdots, x_m)</m>, <m>O^\alpha(x_1, \cdots, x_m)</m> den aus der Gesamtheit aller Potenzprodukte <m>\alpha^{\text{ten}}</m> Grades von <m>x_1, \cdots, x_m</m> erzeugten Modul.
+        </p>
+    </introduction>
+
+    <!-- Original: part "I." -->
+    <section xml:id="schmeidler-1918-part-1">
+        <title/>
+
+        <!-- Original: "§ 1." -->
+        <subsection xml:id="schmeidler-1918-part-1-sec-1">
+            <title/>
+
+            <p>
+                Es sei
+                <md>
+                    <mrow xml:id="schmeidler-1918-eq-I-1">\mathfrak{M} = \mathfrak{M}(x_1, \cdots, x_m) \tag{1}</mrow>
+                </md>
+                ein Punktmodul, dessen Funktionen nur einen <em>einzigen</em> Punkt <m>(\xi_1, \cdots, \xi_m)</m> gemein haben. Bekanntlich ist jeder derartige Modul primär<!-- Original: footnote **), page 57 --><fn xml:id="schmeidler-1918-fn-5">Dies folgt aus dem Fundamentalsatze, angewandt auf den aus <m>\mathfrak{M}</m> entstehenden homogenen Modul von <m>m + 1</m> Variablen, mit Hilfe einer kurzen Überlegung. Siehe im übrigen S. 5.<!-- As printed: "S. 5."; probably page 59 of this article (the proof that the module is primary), but the page prints "S. 5." clearly. --></fn>; d. h. ist <m>A(x_1, \cdots, x_m)</m> eine Funktion, die nicht durch <m>(x_1 - \xi_1, \cdots, x_m - \xi_m)</m> teilbar ist, <m>X(x_1, \cdots, x_m)</m> eine beliebige Funktion, so folgt aus
+                <!-- page 58 (PDF 62) -->
+                <md>
+                    <mrow>AX \equiv 0 \bmod \mathfrak{M} \quad\text{stets}\quad X \equiv 0 \bmod \mathfrak{M}.</mrow>
+                </md>
+                Wir bezeichnen daher den Modul <xref ref="schmeidler-1918-eq-I-1" text="custom">(1)</xref> als <q><em>primären Punktmodul</em></q>.
+            </p>
+
+            <p>
+                Wir beschäftigen uns nun mit der Gesamtheit der <q><em>Restklassen mod <m>\mathfrak{M}</m></em></q>. Diese wird durch ein System solcher Funktionen von <m>x_1, \cdots, x_m</m> dargestellt, die mod <m>\mathfrak{M}</m> voneinander verschieden sind, während jede Funktion von <m>x_1, \cdots, x_m</m> einer und daher nur einer der Funktionen des Systemes mod <m>\mathfrak{M}</m> kongruent ist. Jede Funktion des Systems kann dabei durch Hinzufügung einer Funktion des Moduls <xref ref="schmeidler-1918-eq-I-1" text="custom">(1)</xref> abgeändert werden, ohne daß sich die dadurch repräsentierte Restklasse ändert.
+            </p>
+
+            <p>
+                Es seien nun <m>\mathfrak{x}_1, \cdots, \mathfrak{x}_m</m> die durch die Funktionen <m>x_1, \cdots, x_m</m> dargestellten Restklassen; dann folgt aus den einfachsten Eigenschaften der Kongruenzen, daß die durch die Funktion <m>F(x_1, \cdots, x_m)</m> dargestellte Restklasse mit <m>F(\mathfrak{x}_1, \cdots, \mathfrak{x}_m)</m> bezeichnet werden kann. Für die Restklassen mod <m>\mathfrak{M}</m> ist daher Summe und Produkt sowie die Multiplikation mit einer gewöhnlichen komplexen Zahl definiert, auch gibt es genau eine Restklasse, deren Produkt mit jeder Restklasse diese reproduziert, nämlich die durch die Zahl 1 erzeugte Restklasse, die wir selbst mit 1 bezeichnen; endlich gilt das assoziative, kommutative und distributive Gesetz der Addition bzw. Multiplikation. Die betrachtete Gesamtheit bildet daher eine kommutative <q><em>Gruppe hyperkomplexer Größen</em></q>, bei der allerdings die Ordnung, d. h. die Maximalanzahl eines Systems von linear unabhängigen Elementen, a priori unendlich sein könnte. Wir bezeichnen diese Gruppe mit <m>\mathfrak{A}</m>.
+            </p>
+
+            <p>
+                Nach einem bekannten Satze von Herrn Hilbert<!-- Original: footnote *), page 58 --><fn xml:id="schmeidler-1918-fn-6"><articletitle>Über die vollen Invariantensysteme</articletitle>, <pubtitle>Math. Annalen</pubtitle> 42, 1893, S. 320.</fn> ist nun, wenn <m>h</m> die <q>Charakteristik des Wurzelsystems <m>(\xi_1, \cdots, \xi_m)</m></q><!-- Original: footnote **), page 58 --><fn xml:id="schmeidler-1918-fn-7">J. König, <pubtitle>Einleitung in die allgemeine Theorie der algebraischen Größen</pubtitle>, Leipzig 1903, VII, 13 und 14.</fn> ist
+                <md>
+                    <mrow xml:id="schmeidler-1918-eq-I-2">(x_1 - \xi_1)^{\alpha_1} \cdots (x_m - \xi_m)^{\alpha_m} \equiv 0 \bmod \mathfrak{M} \qquad (\alpha_1 + \cdots + \alpha_m = h + 1), \tag{2}</mrow>
+                </md>
+                also
+                <md>
+                    <mrow xml:id="schmeidler-1918-eq-I-3">(\mathfrak{x}_1 - \xi_1)^{\alpha_1} \cdots (\mathfrak{x}_m - \xi_m)^{\alpha_m} = 0 \qquad (\alpha_1 + \cdots + \alpha_m = h + 1) \tag{3}</mrow>
+                </md>
+                für jedes nichtnegative, ganzzahlige Wertsystem <m>\alpha_1, \cdots, \alpha_m</m> mit der Summe <m>h + 1</m>.
+            </p>
+
+            <p>
+                Hieraus folgt sofort, daß die Gruppe <m>\mathfrak{A}</m> von endlicher Ordnung ist, weil nach <xref ref="schmeidler-1918-eq-I-2" text="custom">(2)</xref> jede Funktion von <m>x_1, \cdots, x_m</m>, nach Potenzprodukten von <m>x_1 - \xi_1, \cdots, x_m - \xi_m</m> umgeordnet, einer linearen Verbindung der endlich vielen Funktionen
+                <md>
+                    <mrow>(x_1 - \xi_1)^{\alpha_1} \cdots (x_m - \xi_m)^{\alpha_m} \qquad (\alpha_1 + \cdots + \alpha_m \leqq h)</mrow>
+                </md>
+                mod <m>\mathfrak{M}</m> kongruent ist, jede Größe der Gruppe <m>\mathfrak{A}</m> also durch die Größen
+                <md>
+                    <mrow xml:id="schmeidler-1918-eq-I-4">(\mathfrak{x}_1 - \xi_1)^{\alpha_1} \cdots (\mathfrak{x}_m - \xi_m)^{\alpha_m} \qquad (\alpha_1 + \cdots + \alpha_m \leqq h) \tag{4}</mrow>
+                </md>
+                linear dargestellt werden kann.<!-- Original: footnote ***), page 58 --><fn xml:id="schmeidler-1918-fn-8">Für jede von Null verschiedene Größe <m>\mathfrak{x}</m> der Gruppe setzen wir <m>\mathfrak{x}^0 = 1</m>.</fn>
+            </p>
+
+            <!-- page 59 (PDF 63) -->
+            <p>
+                Ferner ist <m>\mathfrak{A}</m> irreduzibel. Denn die Größen <xref ref="schmeidler-1918-eq-I-4" text="custom">(4)</xref> sind, abgesehen von dem Wertsysteme <m>\alpha_1 = 0, \cdots, \alpha_m = 0</m>, nach <xref ref="schmeidler-1918-eq-I-3" text="custom">(3)</xref> lauter <q>Wurzelgrößen</q>, d. h. Größen, von denen eine Potenz verschwindet<!-- Original: footnote *), page 59 --><fn xml:id="schmeidler-1918-fn-9">Umgekehrt ist jede Wurzelgröße als lineare Verbindung <em>dieser</em> Größen <xref ref="schmeidler-1918-eq-I-4" text="custom">(4)</xref> darstellbar. Dies wird später oft benutzt werden.</fn>; eine <q>Wurzelgruppe mit Haupteinheit</q> ist aber irreduzibel. Die Zahl <m>h</m> ist die <q>Dimension</q> der Gruppe <m>\mathfrak{A}</m><!-- Original: footnote **), page 59 --><fn xml:id="schmeidler-1918-fn-10">Diss., S. 14.</fn>, ihre Ordnung <m>\mu</m> stimmt überein mit der <q>Vielfachheit</q> des Moduls.<!-- Original: footnote ***), page 59 --><fn xml:id="schmeidler-1918-fn-11">Macaulay, a. a. O. S. 82.<!-- XREF: outside this book (Macaulay, Math. Annalen 74, 1913, page 82) --></fn>
+            </p>
+
+            <p>
+                Sei jetzt umgekehrt eine irreduzible kommutative Gruppe hyperkomplexer Größen von endlicher Ordnung vorgelegt. Dann gibt es in der Gruppe ein System von endlich vielen Größen, durch die sich jede Größe der Gruppe ganz rational darstellen läßt, z. B. eine Basis der Gruppe. Sei nun <m>\mathfrak{x}_1, \cdots, \mathfrak{x}_m</m> irgend ein solches System, also nicht notwendig eine Basis. Dann gibt es bekanntlich zu jedem <m>\mathfrak{x}_i</m> eine gewöhnliche komplexe Zahl <m>\xi_i</m>, so daß <m>\mathfrak{x}_i - \xi_i</m> eine Wurzelgröße ist. Ist dann <m>h</m> die Dimension der Gruppe, so ist
+                <md>
+                    <mrow xml:id="schmeidler-1918-eq-I-5">(\mathfrak{x}_i - \xi_i)^{h+1} = 0 \qquad (i = 1, \cdots, m). \tag{5}</mrow>
+                </md>
+                Nun betrachten wir die Gesamtheit der Darstellungen der Größe Null durch die Größen <m>\mathfrak{x}_1, \cdots, \mathfrak{x}_m</m>. Diese Funktionen von <m>\mathfrak{x}_1, \cdots, \mathfrak{x}_m</m> bilden einen Modul <m>\mathfrak{M}</m>, wenn wir an Stelle von <m>\mathfrak{x}_1, \cdots, \mathfrak{x}_m</m> die Variablen <m>x_1, \cdots, x_m</m> setzen; umgekehrt kann die gegebene Gruppe als Gruppe der Restklassen dieses Moduls aufgefaßt werden, wenn <m>\mathfrak{x}_1, \cdots, \mathfrak{x}_m</m> als Restklassen von <m>x_1, \cdots, x_m</m> aufgefaßt werden. Denn zwischen <m>\mathfrak{x}_1, \cdots, \mathfrak{x}_m</m> bestehen ja dieselben Beziehungen, wie zwischen den Funktionen <m>x_1, \cdots, x_m</m> mod <m>\mathfrak{M}</m>. Da nach <xref ref="schmeidler-1918-eq-I-5" text="custom">(5)</xref> die Funktionen <m>(x_i - \xi_i)^{h+1}</m> <m>(i = 1, \cdots, m)</m> zu <m>\mathfrak{M}</m> gehören, so kommt als gemeinsame Nullstelle aller Funktionen von <m>\mathfrak{M}</m> höchstens der Punkt <m>\xi_1, \cdots, \xi_m</m> in Betracht. Andererseits verschwindet auch jede Funktion von <m>\mathfrak{M}</m> für <m>x_1 = \xi_1, \cdots, x_m = \xi_m</m>. Da nämlich eine lineare Beziehung zwischen der Haupteinheit und Größen der Wurzelgruppe unmöglich ist, so ist eine Darstellung der Größe Null von der Form
+                <md>
+                    <mrow>a + \sum b (\mathfrak{x}_1 - \xi_1)^{\alpha_1} \cdots (\mathfrak{x}_m - \xi_m)^{\alpha_m} = 0</mrow>
+                </md>
+                nur möglich für <m>a = 0</m>.
+            </p>
+
+            <p>
+                Ferner ist <m>\mathfrak{M}</m> primär. Denn sei <m>A(x_1, \cdots, x_m)</m> irgend eine Funktion, die nicht <m>\equiv 0</m> ist mod <m>(x_1 - \xi_1, \cdots, x_m - \xi_m)</m>, so ist <m>\mathfrak{x} = A(\mathfrak{x}_1, \cdots, \mathfrak{x}_m)</m> eine Größe der Gruppe, die keine Wurzelgröße ist. Dann existiert bekanntlich stets eine Größe <m>\mathfrak{y}</m>, sodaß <m>\mathfrak{x}\mathfrak{y} = 1</m> ist. Sei <m>\mathfrak{y} = B(\mathfrak{x}_1, \cdots, \mathfrak{x}_m)</m>; dann ist <m>AB - 1</m> eine Darstellung der Größe Null; also
+                <md>
+                    <mrow xml:id="schmeidler-1918-eq-I-6">A(x_1, \cdots, x_m) B(x_1, \cdots, x_m) \equiv 1 \bmod \mathfrak{M}. \tag{6}</mrow>
+                </md>
+                <!-- page 60 (PDF 64) -->
+                Ist nun <m>X</m> irgend eine Funktion von <m>x_1, \cdots, x_m</m>, so folgt aus
+                <md>
+                    <mrow>AX \equiv 0 \bmod \mathfrak{M} \quad\text{wegen (6) stets}\quad X \equiv 0 \bmod \mathfrak{M}.</mrow>
+                </md>
+                Hiermit ist auf Grund der einfachsten Eigenschaften der Gruppe aufs neue verifiziert, daß <em>jeder</em> Modul <xref ref="schmeidler-1918-eq-I-1" text="custom">(1)</xref> primär ist, und zugleich folgender Satz bewiesen:
+            </p>
+
+            <!-- Original: Satz I, page 60 -->
+            <theorem xml:id="schmeidler-1918-satz-1">
+                <title>I</title>
+                <statement>
+                    <p>
+                        Zu jedem primären Punktmodul gehört als Gruppe der Restklassen eine irreduzible kommutative Gruppe hyperkomplexer Größen von endlicher Ordnung. Umgekehrt sind alle Moduln, deren Gruppe der Restklassen eine bestimmte derartige Gruppe ist, primäre Punktmoduln.<!-- Original: footnote *), page 60 --><fn xml:id="schmeidler-1918-fn-12">Vgl. Fuß a. a. O., Satz VI.<!-- XREF: outside this book (Fuß, Dissertation, Kiel 1913, Satz VI) --></fn> Alle diese Moduln haben dieselbe Charakteristik <m>h</m>, nämlich die Dimension der Gruppe, und dieselbe Vielfachheit <m>\mu</m>, nämlich die Ordnung der Gruppe.
+                    </p>
+                </statement>
+            </theorem>
+
+            <p>
+                Jedesmal ist dabei die gegebene Gruppe als die Gruppe der Restklassen des betreffenden Moduls aufzufassen; das kann aber offenbar auch stets dann geschehen, wenn die zu den verschiedenen Moduln gehörenden Gruppen nicht als identisch, sondern nur als <q><em>isomorph</em></q> vorausgesetzt werden. Dabei bedeutet die Isomorphie zweier Gruppen, daß sich jeder Größe der einen Gruppe eine Größe der andern Gruppe derart eineindeutig zuordnen läßt, daß der Summe und dem Produkt zweier Größen der einen Gruppe die Summe und das Produkt der zugeordneten Größen der andern Gruppe zugeordnet sind. Wir werden somit dazu geführt, zwei Moduln, deren Gruppen der Restklassen zueinander isomorph sind, als nicht wesentlich verschieden anzusehen und gelangen zu folgender Festsetzung, bei der die drei bekannten Postulate jeder Äquivalenzdefinition gewiß erfüllt sind:
+            </p>
+
+            <!-- Original: Definition I, page 60; its footnote **) stands on the heading and is hung on the first words of the statement. -->
+            <definition xml:id="schmeidler-1918-def-1">
+                <title>I</title>
+                <statement>
+                    <p>
+                        <!-- The statement is italic in the original, as are those of the Sätze; it is left plain here. -->
+                        Es seien<!-- Original: footnote **), page 60, on the heading "Definition I." --><fn xml:id="schmeidler-1918-fn-13">Vgl. Fuß a. a. O., S. 68f.<!-- XREF: outside this book (Fuß, Dissertation, Kiel 1913, page 68) --> <mdash/> Zur Aussprache der obigen Definition ist nicht notwendig, daß die Gruppen <m>\mathfrak{A}</m> und <m>\mathfrak{B}</m> von endlicher Ordnung sind.</fn> <m>\mathfrak{M} = \mathfrak{M}(x_1, \cdots, x_m)</m><!-- The page shows a semicolon-like speck after x_1; read as a comma. --> und <m>\mathfrak{N} = \mathfrak{N}(y_1, \cdots, y_n)</m> zwei Moduln im Bereiche der Variablen <m>x_1, \cdots, x_m</m> und <m>y_1, \cdots, y_n</m>; es sei <m>\mathfrak{A}</m> die Gruppe der Restklassen aller Funktionen von <m>x_1, \cdots, x_m</m> mod <m>\mathfrak{M}</m>, <m>\mathfrak{B}</m> die Gruppe der Restklassen aller Funktionen von <m>y_1, \cdots, y_n</m> mod <m>\mathfrak{N}</m>, und es sei <m>\mathfrak{A}</m> isomorph zu <m>\mathfrak{B}</m>. Dann heißt <m>\mathfrak{M}</m> äquivalent zu <m>\mathfrak{N}</m>, in Zeichen: <m>\mathfrak{M} \sim \mathfrak{N}</m>.
+                    </p>
+                </statement>
+            </definition>
+
+            <p>
+                Es gilt somit folgender Satz:
+            </p>
+
+            <!-- Original: Satz II, page 60 -->
+            <theorem xml:id="schmeidler-1918-satz-2">
+                <title>II</title>
+                <statement>
+                    <p>
+                        Alle zu einem primären Punktmodul äquivalenten Moduln sind ebenfalls primäre Punktmoduln.
+                    </p>
+                </statement>
+            </theorem>
+
+            <p>
+                Vereinigen wir nun alle diese zueinander äquivalenten Moduln zu einer <q><em>Klasse</em></q> von Moduln, so werden wir vor allem nach weiteren <em>Invarianten</em> dieser Klasse fragen. Alle Eigenschaften der Moduln einer Klasse, die zugleich als Eigenschaften der zugehörigen <mdash/> abstrakt aufgefaßten <mdash/>
+                <!-- page 61 (PDF 65) -->
+                Gruppe sind, sind solche Invarianten; insbesondere also nach <xref ref="schmeidler-1918-satz-1" text="custom">Satz I</xref> die Zahlen <m>h</m> und <m>\mu</m>.
+            </p>
+
+            <p>
+                Um ein System weiterer Invarianten zu finden, denken wir uns in dem Modul <xref ref="schmeidler-1918-eq-I-1" text="custom">(1)</xref>, von dem wir wiederum ausgehen, alle Funktionen nach Potenzen von <m>x_1 - \xi_1, \cdots, x_m - \xi_m</m> umgeordnet, wodurch in diesen neuen Variablen für jede Funktion des Moduls der Grad des niedrigsten vorkommenden homogenen Bestandteils<!-- Original: footnote *), page 61 --><fn xml:id="schmeidler-1918-fn-14">Macaulay (a. a. O. S. 74)<!-- XREF: outside this book (Macaulay, Math. Annalen 74, 1913, page 74) --> nennt diese Zahl den <q>Untergrad</q> der Funktion.</fn> <m>\geqq 1</m> wird. Wir ordnen nun die Funktionen von <m>\mathfrak{M}</m> nach wachsenden Untergraden; unter allen zu <m>\mathfrak{M}</m> gehörigen Funktionen des Untergrades <m>\alpha</m> gibt es eine Maximalanzahl <m>p_\alpha</m> von solchen Funktionen, für die auch jede lineare Verbindung vom Untergrad <m>\alpha</m> ist, so daß also für je <m>p_\alpha + 1</m> zum Modul gehörige Funktionen des Untergrades <m>\alpha</m> stets eine lineare Verbindung vom Untergrad <m>\gt \alpha</m> existiert; diese Zahl <m>p_\alpha</m> ist für jedes <m>\alpha = 0, 1, \cdots</m> eine für den Modul charakteristische Zahl <m>\geqq 0</m>, von einer Stelle an <m>\gt 0</m><!-- Original: footnote **), page 61 --><fn xml:id="schmeidler-1918-fn-15">Es ist stets <m>p_0 = 0</m>.</fn>. Es sei nun
+                <md>
+                    <mrow xml:id="schmeidler-1918-eq-I-7">F_\alpha', F_\alpha'', \cdots, F_\alpha^{(p_\alpha)} \qquad (\alpha = 1, 2, \cdots) \tag{7}</mrow>
+                </md>
+                ein solches System von Funktionen von <m>\mathfrak{M}</m>, das wir für die Zwecke dieser Arbeit als eine <q>Normalform</q> von <m>\mathfrak{M}</m> bezeichnen. Natürlich bedeutet diese Bezeichnungsweise, daß für <m>p_\alpha = 0</m> keine Funktion des Untergrades <m>\alpha</m> in das System <xref ref="schmeidler-1918-eq-I-7" text="custom">(7)</xref> aufgenommen werden soll. Speziell gehört für <m>\alpha \geqq h + 1</m> wegen <xref ref="schmeidler-1918-eq-I-2" text="custom">(2)</xref> jedes Potenzprodukt der Dimension <m>\alpha</m> zu <m>\mathfrak{M}</m>; daher ist <m>p_{h+\gamma} = \varphi(m, h + \gamma)</m> für <m>\gamma = 1, 2, \cdots</m>, wo <m>\varphi(m, \alpha)</m> die Anzahl aller Potenzprodukte <m>\alpha^{\text{ter}}</m> Dimension in <m>m</m> Variablen bedeutet. Wir können und wollen nun für die Werte <m>\alpha \geqq h + 1</m> alle diese Potenzprodukte selbst, oder wenigstens <em>Formen</em> dieser Grade in die Normalform <xref ref="schmeidler-1918-eq-I-7" text="custom">(7)</xref> aufnehmen. Dann läßt sich durch einen Induktionsschluß leicht zeigen, daß jede Funktion des Moduls eine <em>lineare</em> Verbindung der Funktionen <xref ref="schmeidler-1918-eq-I-7" text="custom">(7)</xref> ist.
+            </p>
+
+            <p>
+                Setzt man nun
+                <md>
+                    <mrow>r_\alpha = \varphi(m, \alpha) - p_\alpha \qquad (\alpha = 0, 1, \cdots),</mrow>
+                </md>
+                sodaß also speziell
+                <md>
+                    <mrow xml:id="schmeidler-1918-eq-I-8">r_{h+\gamma} = 0 \qquad (\gamma = 1, 2, \cdots) \tag{8}</mrow>
+                </md>
+                ist, so geben die hiermit definierten <q>Hilbertschen Zahlen</q> <m>r_\alpha</m> des Moduls<!-- Original: footnote ***), page 61 --><fn xml:id="schmeidler-1918-fn-16">Ich weiche hier von Macaulay ab, der die Hilbertschen Zahlen für einen inhomogenen Modul durch diejenigen des zugehörigen, eine Variable mehr enthaltenden homogenen Moduls definiert. Die Invarianz der Zahlen des Textes legt aber die obige Definition besonders nahe. <mdash/> Übrigens ist diese Definition, ebenso wie die Normalform selbst, nicht auf primäre Punktmoduln beschränkt.</fn> die Anzahl der Bedingungen an, denen die Koeffizienten der Bestandteile <m>\alpha^{\text{ten}}</m> Grades in den zu <m>\mathfrak{M}</m> gehörigen Funktionen vom Untergrade <m>\alpha</m> genügen. Sie gehen in die gewöhnlichen Hilbertschen Zahlen über, wenn
+                <!-- page 62 (PDF 66) -->
+                der Modul homogen ist. Wir wollen zeigen, daß sie Invarianten der Gruppe <m>\mathfrak{A}</m>, also Invarianten der Klasse sind.
+            </p>
+
+            <p>
+                Für <m>\alpha \geqq h + 1</m> ist dies wegen der Gleichung <xref ref="schmeidler-1918-eq-I-8" text="custom">(8)</xref>, die infolge der Invarianz von <m>h</m> auch für die Hilbertschen Zahlen aller zu <m>\mathfrak{M}</m> äquivalenten Moduln gilt, von selbst klar; um es auch für die kleineren Werte von <m>\alpha</m> zu zeigen, bezeichnen wir mit
+                <md>
+                    <mrow xml:id="schmeidler-1918-eq-I-9">f_\alpha', f_\alpha'', \cdots, f_\alpha^{(r_\alpha)} \qquad (\alpha = 0, \cdots, h) \tag{9}</mrow>
+                </md>
+                ein System von Formen <m>\alpha^{\text{ten}}</m> Grades in <m>(x_1 - \xi_1), \cdots, (x_m - \xi_m)</m>, die für jedes feste <m>\alpha</m> zusammen mit den <m>p_\alpha</m> Bestandteilen <m>\alpha^{\text{ten}}</m> Grades der Funktionen vom Untergrad <m>\alpha</m> in der Normalform <xref ref="schmeidler-1918-eq-I-7" text="custom">(7)</xref> ein vollständiges System von <m>\varphi(m, \alpha)</m> linear unabhängigen Formen <m>\alpha^{\text{ten}}</m> Grades bilden, also zu jenen <q>komplementär</q> sind. Dann betrachten wir die Größen
+                <md>
+                    <mrow xml:id="schmeidler-1918-eq-I-10">f_\alpha'(\mathfrak{x}_1 - \xi_1, \cdots, \mathfrak{x}_m - \xi_m), f_\alpha''(\mathfrak{x}_1 - \xi_1, \cdots, \mathfrak{x}_m - \xi_m), \cdots, f_\alpha^{(r_\alpha)}(\mathfrak{x}_1 - \xi_1, \cdots, \mathfrak{x}_m - \xi_m) \tag{10}</mrow>
+                    <mrow>(\alpha = 0, \cdots, h),</mrow>
+                </md>
+                also die Restklassen der Formen <xref ref="schmeidler-1918-eq-I-9" text="custom">(9)</xref> mod <m>\mathfrak{M}</m>; <em>diese bilden eine <q>Hauptbasis</q> der Gruppe</em> <m>\mathfrak{A}</m>.<!-- Original: footnote *), page 62 --><fn xml:id="schmeidler-1918-fn-17">Vgl. für diesen und die folgenden Begriffe Diss. S. 15 bis 18.<!-- The page prints the footnote's opening as "* (Vgl.", with a parenthesis that is never closed; read as the usual mark "*)". --></fn>
+            </p>
+
+            <p>
+                Offenbar sind diese Größen zunächst linear unabhängig; eine lineare Beziehung zwischen ihnen würde nämlich zu einer linearen Verbindung der Formen <xref ref="schmeidler-1918-eq-I-9" text="custom">(9)</xref> führen, die zum Modul gehörte, also eine Verbindung der Funktionen <xref ref="schmeidler-1918-eq-I-7" text="custom">(7)</xref> wäre. Das ist aber unmöglich, weil die Glieder niedrigsten Grades der betreffenden Funktion eine Form bilden, die nicht als lineare Verbindung der niedrigsten Bestandteile der Funktionen <xref ref="schmeidler-1918-eq-I-7" text="custom">(7)</xref> des betreffenden Untergrades darstellbar ist. Ferner ist jede Größe der Gruppe eine lineare Verbindung der Größen <xref ref="schmeidler-1918-eq-I-10" text="custom">(10)</xref>; denn jede Funktion von <m>x_1, \cdots, x_m</m> ist als lineare Verbindung der Funktionen <xref ref="schmeidler-1918-eq-I-7" text="custom">(7)</xref> und <xref ref="schmeidler-1918-eq-I-9" text="custom">(9)</xref> darstellbar. In der Tat ist dies trivial für Funktionen des Untergrades <m>\geqq h + 1</m>. Ist aber irgend eine Funktion des Untergrades <m>\alpha</m> gegeben, so läßt sich eine Verbindung mit den Funktionen <xref ref="schmeidler-1918-eq-I-7" text="custom">(7)</xref> und <xref ref="schmeidler-1918-eq-I-9" text="custom">(9)</xref> finden, die von höherem Untergrad ist. Daher gilt die Behauptung für jede Funktion. Hiermit ist gezeigt, daß die Größen <xref ref="schmeidler-1918-eq-I-10" text="custom">(10)</xref> eine Basis bilden und daß
+                <md>
+                    <mrow xml:id="schmeidler-1918-eq-I-11">r_0 + r_1 + \cdots + r_h = \mu \quad\text{ist.} \tag{11}</mrow>
+                </md>
+            </p>
+
+            <p>
+                Für einen festen Wert <m>\alpha</m> bilden nun weiterhin die Größen <xref ref="schmeidler-1918-eq-I-9" text="custom">(9)</xref> ein <q><em>volles Hauptsystem <m>\alpha^{\text{ter}}</m> Dimension</em></q>. Denn wäre erstens eine lineare Verbindung von ihnen von der <q><m>(\alpha + 1)^{\text{ten}}</m> <em>Stufe</em></q>, so gäbe es eine Darstellung der Größe Null, also eine Funktion des Moduls vom Untergrad <m>\alpha</m> mit einem Bestandteil <m>\alpha^{\text{ten}}</m> Grades, der von den Bestandteilen desselben Grades der Funktionen <xref ref="schmeidler-1918-eq-I-7" text="custom">(7)</xref> des Untergrades <m>\alpha</m> linear unabhängig wäre, was nicht der Fall ist. Zweitens ist nach der Definition <em>jede</em> Größe <q><em><m>\alpha^{\text{ter}}</m> Dimension</em></q> als lineare
+                <!-- page 63 (PDF 67) -->
+                Verbindung von Potenzprodukten <m>(\mathfrak{x}_1 - \xi_1)^{\alpha_1} \cdots (\mathfrak{x}_m - \xi_m)^{\alpha_m}</m> darstellbar, für die <m>\alpha_1 + \cdots + \alpha_m \geqq \alpha</m> ist; stellen wir daher eine solche Größe durch die Basis <xref ref="schmeidler-1918-eq-I-9" text="custom">(9)</xref> dar, so können in dem entstehenden Ausdruck nach der mehrfach angewandten Schlußweise keine Größen <xref ref="schmeidler-1918-eq-I-9" text="custom">(9)</xref> mit kleineren Indexwerten als <m>\alpha</m> auftreten. Damit ist aber die Behauptung bewiesen und zugleich gezeigt, daß die Zahl <m>r_\alpha</m> für <m>0 \leqq \alpha \leqq h</m> gleich der Anzahl der Größen eines <q><em>vollständigen Hauptsystems <m>\alpha^{\text{ter}}</m> Dimension</em></q> der Gruppe <m>\mathfrak{A}</m>, also eine Invariante der Klasse ist.
+            </p>
+
+            <!-- Original: Satz III, page 63 -->
+            <theorem xml:id="schmeidler-1918-satz-3">
+                <title>III</title>
+                <statement>
+                    <p>
+                        Die <q>Hilbertschen Zahlen</q> <m>r_\alpha</m>, die die Anzahl der Bedingungen angeben, denen die Koeffizienten der niedrigsten Bestandteile der Funktionen des Untergrades <m>\alpha</m> genügen, die zum Modul <m>\mathfrak{M}</m> gehören, sind Invarianten der Klasse der zu <m>\mathfrak{M}</m> äquivalenten Moduln; sie geben nämlich für <m>0 \leqq \alpha \leqq h</m> die Anzahlen der Größen der vollen Hauptsysteme <m>\alpha^{\text{ter}}</m> Dimension in der Gruppe <m>\mathfrak{A}</m> an, während sie für <m>\alpha \geqq h + 1</m> sämtlich verschwinden. Auch die Charakteristik <m>h</m> und die Vielfachheit <m>\mu</m> des Moduls <m>\mathfrak{M}</m> sind Invarianten der Klasse. (Vgl. <xref ref="schmeidler-1918-satz-1" text="custom">Satz I</xref>.)<!-- The page sets "(Vgl. Satz I.)" upright inside the italic statement. -->
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: "§ 2." -->
+        <subsection xml:id="schmeidler-1918-part-1-sec-2">
+            <title/>
+
+            <p>
+                Nächst der Bestimmung der wichtigsten Invarianten der Klasse äquivalenter Moduln, die wir im vorigen Paragraphen durchgeführt haben, erscheint vor allem die Frage von Interesse, was über den Zusammenhang zwischen zwei beliebigen äquivalenten Moduln ausgesagt werden kann, und es ergibt sich die Aufgabe, aus einem gegebenen Modul alle zu ihm äquivalenten zu berechnen. Hiermit werden wir uns im vorliegenden Paragraphen beschäftigen.
+            </p>
+
+            <!-- Original: Satz IV, page 63 -->
+            <theorem xml:id="schmeidler-1918-satz-4">
+                <title>IV</title>
+                <statement>
+                    <p>
+                        Es sei <m>\mathfrak{M} = \mathfrak{M}(x_1, \cdots, x_m)</m> ein primärer Punktmodul von der Charakteristik <m>h</m>, der im Punkte <m>(\xi_1, \cdots, \xi_m)</m> verschwindet. Dann erhalten wir auf folgende Weise einen äquivalenten, im Punkte <m>(\eta_1, \cdots, \eta_m)</m> verschwindenden Modul:
+                    </p>
+                    <p>
+                        Wir setzen in die Funktionen von <m>\mathfrak{M}</m> für <m>x_1, \cdots, x_m</m> respektive gewisse Funktionen
+                        <md>
+                            <!-- As printed: the first line has a_{m1}(y_m - \eta_m) where the last line and the determinant below (row index first) call for a_{1m}. -->
+                            <mrow>g_1(y_1 - \eta_1, \cdots, y_m - \eta_m) \amp = \xi_1 + a_{11}(y_1 - \eta_1) + \cdots + a_{m1}(y_m - \eta_m) + \cdots</mrow>
+                            <mrow>\amp \cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots</mrow>
+                            <mrow>g_m(y_1 - \eta_1, \cdots, y_m - \eta_m) \amp = \xi_m + a_{m1}(y_1 - \eta_1) + \cdots + a_{mm}(y_m - \eta_m) + \cdots</mrow>
+                        </md>
+                        ein, die für <m>y_1 = \eta_1, \cdots, y_m = \eta_m</m> die Werte <m>\xi_1, \cdots, \xi_m</m> annehmen und in denen die Determinante
+                        <md>
+                            <mrow>\begin{vmatrix} a_{11} \amp \cdots \amp a_{1m} \\ \cdot \amp \cdot \amp \cdot \\ a_{m1} \amp \cdots \amp a_{mm} \end{vmatrix}</mrow>
+                        </md>
+                        von Null verschieden ist, und fügen endlich alle Potenzprodukte <m>(h + 1)^{\text{ter}}</m>
+                        <!-- page 64 (PDF 68) -->
+                        Dimension in <m>y_1 - \eta_1, \cdots, y_m - \eta_m</m> hinzu. Der so entstehende Modul
+                        <md>
+                            <!-- As printed: "y_n" in N(y_1, ..., y_n), where the theorem's variables are y_1, ..., y_m (the subscript reads as n on a 600-dpi zoom). -->
+                            <mrow>\mathfrak{N}(y_1, \cdots, y_n) = \bigl(\mathfrak{M}(g_1(y_1 - \eta_1, \cdots, y_m - \eta_m), \cdots, g_m(y_1 - \eta_1, \cdots, y_m - \eta_m)),</mrow>
+                            <mrow>\qquad O^{h+1}(y_1 - \eta_1, \cdots, y_m - \eta_m)\bigr)</mrow>
+                        </md>
+                        ist zu <m>\mathfrak{M}</m> äquivalent.
+                    </p>
+                </statement>
+            </theorem>
+
+            <p>
+                Zum Beweise ziehen wir die Normalform <xref ref="schmeidler-1918-eq-I-7" text="custom">(7)</xref> des Moduls <m>\mathfrak{M}</m> heran. Durch das Einsetzen der Funktionen <m>g_1, \cdots, g_m</m> in eine Funktion des Untergrades <m>\alpha</m> von <m>x_1 - \xi_1, \cdots, x_m - \xi_m</m> erhalten wir eine Funktion desselben Untergrades in <m>y_1 - \eta_1, \cdots, y_m - \eta_m</m>, und in den <m>p_\alpha</m> so entstehenden Funktionen des Untergrades <m>\alpha</m> sind die Bestandteile niedrigsten Grades linear unabhängig. In der Tat entstehen diese durch das Einsetzen der <em>linearen</em> Bestandteile von <m>g_1, \cdots, g_m</m>, die nach Voraussetzung eine umkehrbare lineare Transformation darstellen. Ebenso ergibt sich hieraus, daß es in dem entstehenden Modul kein System von mehr als <m>p_\alpha</m> Funktionen vom Untergrade <m>\alpha</m> mit linear unabhängigen Bestandteilen <m>\alpha^{\text{ten}}</m> Grades geben kann. Daher erhalten wir, von einer Normalform von <m>\mathfrak{M}</m> ausgehend, auch eine Normalform des neuen Moduls, dessen Hilbertsche Invarianten gleichfalls die Zahlen <m>r_\alpha</m> sind. Fügen wir nun noch die Potenzprodukte <m>(h + 1)^{\text{ter}}</m> Dimension in <m>y_1 - \eta_1, \cdots, y_m - \eta_m</m> hinzu, so erhalten wir einen primären Punktmodul, der für <m>y_1 = \eta_1, \cdots, y_m = \eta_m</m> verschwindet, die Hilbertschen Invarianten <m>r_\alpha</m> und daher wegen <xref ref="schmeidler-1918-eq-I-11" text="custom">(11)</xref> die Vielfachheit <m>\mu</m> besitzt. Dies ist daher auch die Ordnung der Gruppe <m>\mathfrak{B}</m> seiner Restklassen.
+            </p>
+
+            <p>
+                Nun folgt aus jeder Kongruenz
+                <md>
+                    <mrow xml:id="schmeidler-1918-eq-I-12">F(x_1, \cdots, x_m) \equiv 0 \bmod \mathfrak{M} \qquad\qquad \text{eine solche} \tag{12}</mrow>
+                </md>
+                <md>
+                    <mrow xml:id="schmeidler-1918-eq-I-13">F(g_1(y_1 - \eta_1, \cdots, y_m - \eta_m), \cdots, g_m(y_1 - \eta_1, \cdots, y_m - \eta_m)) \equiv 0 \bmod \mathfrak{N}. \tag{13}</mrow>
+                </md>
+                Ordnet man daher, wenn <m>\mathfrak{x}_1, \cdots, \mathfrak{x}_m</m> die Restklassen von <m>x_1, \cdots, x_m</m> mod <m>\mathfrak{M}</m>, <m>\mathfrak{y}_1, \cdots, \mathfrak{y}_m</m> diejenigen von <m>y_1, \cdots, y_m</m> mod <m>\mathfrak{N}</m> sind, die Größen <m>\mathfrak{x}_1, \cdots, \mathfrak{x}_m</m> in <m>\mathfrak{A}</m> respektive den Größen <m>g_1(\mathfrak{y}_1 - \eta_1, \cdots, \mathfrak{y}_m - \eta_m), \cdots, g_m(\mathfrak{y}_1 - \eta_1, \cdots, \mathfrak{y}_m - \eta_m)</m> in <m>\mathfrak{B}</m> zu, so entspricht jeder Beziehung der Größen <m>\mathfrak{x}_1, \cdots, \mathfrak{x}_m</m><!-- The page shows a semicolon-like speck after the first x; read as a comma. --> in der Gruppe <m>\mathfrak{A}</m> dieselbe Beziehung der zugeordneten Größen in der Gruppe <m>\mathfrak{B}</m>. Die Gesamtheit aller durch diese Größen ganz rational darstellbaren Größen von <m>\mathfrak{B}</m> bildet daher eine zu <m>\mathfrak{A}</m> isomorphe Untergruppe in <m>\mathfrak{B}</m>, denn es folgt auch umgekehrt aus jeder Kongruenz <xref ref="schmeidler-1918-eq-I-13" text="custom">(13)</xref> die entsprechende Kongruenz <xref ref="schmeidler-1918-eq-I-12" text="custom">(12)</xref>. Hierzu bedarf es nur noch der Überlegung, daß aus
+                <md>
+                    <mrow>F(g_1(y_1 - \eta_1, \cdots, y_m - \eta_m), \cdots, g_m(y_1 - \eta_1, \cdots, y_m - \eta_m)) \equiv 0</mrow>
+                    <mrow>\bmod O^{h+1}(y_1 - \eta_1, \cdots, y_m - \eta_m)</mrow>
+                </md>
+                folgt, daß die Funktion <m>F</m>, nach Potenzen von <m>g_1 - \xi_1, \cdots, g_m - \xi_m</m> umgeordnet, in diesen Variablen vom Untergrad <m>\geqq h + 1</m> ist, so daß auch die Kongruenz
+                <md>
+                    <mrow>F(x_1, \cdots, x_m) \equiv 0 \bmod \mathfrak{M}</mrow>
+                </md>
+                bestehen muß, da ja dieser Modul die Charakteristik <m>h</m> besitzt.
+            </p>
+
+            <!-- page 65 (PDF 69) -->
+            <p>
+                Nun ist aber die Ordnung von <m>\mathfrak{B}</m> gleich der Ordnung von <m>\mathfrak{A}</m>, nämlich gleich <m>\mu</m>. Daher ist <m>\mathfrak{B}</m> selbst zu <m>\mathfrak{A}</m> isomorph, und jede Größe von <m>\mathfrak{B}</m> ist durch die Größen <m>g_1(\mathfrak{y}_1 - \eta_1, \cdots, \mathfrak{y}_m - \eta_m), \cdots, g_m(\mathfrak{y}_1 - \eta_1, \cdots, \mathfrak{y}_m - \eta_m)</m> darstellbar. Hiermit ist <xref ref="schmeidler-1918-satz-4" text="custom">Satz IV</xref> bewiesen.
+            </p>
+
+            <!-- Original: Satz V, page 65 -->
+            <theorem xml:id="schmeidler-1918-satz-5">
+                <title>V</title>
+                <statement>
+                    <p>
+                        Es seien <m>\mathfrak{M} = \mathfrak{M}(x_1, \cdots, x_m)</m> und <m>\mathfrak{N} = \mathfrak{N}(y_1, \cdots, y_n)</m> zwei äquivalente primäre Punktmoduln von der Charakteristik <m>h</m>. Dann gibt es Funktionen <m>g_1(z_1, \cdots, z_r), \cdots, g_m(z_1, \cdots, z_r)</m> und <m>h_1(z_1, \cdots, z_r), \cdots, h_n(z_1, \cdots, z_r)</m>, so daß die beiden Moduln
+                        <md>
+                            <mrow>\bigl(\mathfrak{M}(g_1(z_1, \cdots, z_r), \cdots, g_m(z_1, \cdots, z_r)),\ O^{h+1}(z_1, \cdots, z_r)\bigr) \qquad \text{und}</mrow>
+                            <mrow>\bigl(\mathfrak{N}(h_1(z_1, \cdots, z_r), \cdots, h_n(z_1, \cdots, z_r)),\ O^{h+1}(z_1, \cdots, z_r)\bigr)</mrow>
+                        </md>
+                        übereinstimmen und einen dritten zu <m>\mathfrak{M}</m> und <m>\mathfrak{N}</m> äquivalenten Modul darstellen, der im Nullpunkte verschwindet. Die Zahl <m>r</m> ist dabei gleich der Hilbertschen Invariante <m>r_1</m> der Klasse; das System der Funktionen <m>g</m> sowohl wie das der Funktionen <m>h</m> besitzt Bestandteile ersten Grades in <m>z_1, \cdots, z_r</m> vom linearen Range <m>r</m>.
+                    </p>
+                </statement>
+            </theorem>
+
+            <!-- Original: Zusatz (to Satz V), page 65 -->
+            <corollary xml:id="schmeidler-1918-zusatz">
+                <title>Zusatz</title>
+                <statement>
+                    <p>
+                        Ist <m>m = n = r_1</m>, so kann man die Funktionen <m>g_1, \cdots, g_r</m> so wählen, daß
+                        <md>
+                            <mrow>\mathfrak{N}(y_1, \cdots, y_r) = \bigl(\mathfrak{M}(g_1(y_1 - \eta_1, \cdots, y_r - \eta_r), \cdots, g_r(y_1 - \eta_1, \cdots, y_r - \eta_r)),</mrow>
+                            <mrow>\qquad O^{h+1}(y_1 - \eta_1, \cdots, y_r - \eta_r)\bigr)</mrow>
+                        </md>
+                        wird, wenn <m>(\eta_1, \cdots, \eta_m)</m> der Punkt ist, in dem der Modul <m>\mathfrak{N}</m> verschwindet.
+                    </p>
+                </statement>
+            </corollary>
+
+            <p xml:id="schmeidler-1918-p65-proof">
+                Wir gehen zum Beweise vom Modul <m>\mathfrak{M}</m> aus. In der Gruppe <m>\mathfrak{A}</m> seiner Restklassen gibt es eine Hauptbasis der Form <xref ref="schmeidler-1918-eq-I-10" text="custom">(10)</xref>. Diese enthält <m>r = r_1</m> lineare Verbindungen der Wurzelgrößen <m>\mathfrak{x}_1 - \xi_1, \cdots, \mathfrak{x}_m - \xi_m</m>, die ein volles Hauptsystem erster Dimension bilden, also linear unabhängig sind. Wir bezeichnen sie mit <m>\mathfrak{z}_1, \cdots, \mathfrak{z}_r</m>; es sei also
+                <md>
+                    <mrow>\left\{\begin{aligned} \mathfrak{z}_1 \amp = a_{11}(\mathfrak{x}_1 - \xi_1) + \cdots + a_{1m}(\mathfrak{x}_m - \xi_m) \\ \amp \cdots\cdots\cdots\cdots\cdots\cdots \\ \mathfrak{z}_r \amp = a_{r1}(\mathfrak{x}_1 - \xi_1) + \cdots + a_{rm}(\mathfrak{x}_m - \xi_m), \end{aligned}\right.</mrow>
+                </md>
+                wobei die Matrix <m>(a_{ik})</m> vom Range <m>r</m> ist. Es ist also <m>m \geqq r</m>; analog findet man <m>n \geqq r</m>.
+            </p>
+
+            <!-- Original: Satz VI, page 65 -->
+            <theorem xml:id="schmeidler-1918-satz-6">
+                <title>VI</title>
+                <statement>
+                    <p>
+                        Die Zahl <m>r = r_1</m> ist die kleinste Anzahl von Variablen, für die es einen zu <m>\mathfrak{M}</m> äquivalenten Modul gibt.
+                    </p>
+                </statement>
+            </theorem>
+
+            <p>
+                Daß es nämlich einen Modul gibt, der zu <m>\mathfrak{M}</m> äquivalent ist und genau von <m>r_1</m> Variablen abhängt, lehrt Diss. Satz VII. Dort wurde bewiesen, daß jede Größe der Gruppe durch die Größen eines vollen Hauptsystems erster Dimension ganz rational dargestellt werden kann, z. B. also durch die Größen <m>\mathfrak{z}_1, \cdots, \mathfrak{z}_r</m>. Die Gesamtheit der Darstellungen der Größe Null durch diese Größen bildet einen Modul <m>\mathfrak{P}(z_1, \cdots, z_r)</m>, wenn wir an Stelle
+                <!-- page 66 (PDF 70) -->
+                von <m>\mathfrak{z}_1, \cdots, \mathfrak{z}_r</m> die Variablen <m>z_1, \cdots, z_r</m> einführen, und die Gruppe <m>\mathfrak{A}</m> wird zur Gruppe der Restklassen mod <m>\mathfrak{P}</m>, wenn man <m>\mathfrak{z}_1, \cdots, \mathfrak{z}_r</m> als Restklassen von <m>z_1, \cdots, z_r</m> mod <m>\mathfrak{P}</m> auffaßt.<!-- Original: footnote *), page 66 --><fn xml:id="schmeidler-1918-fn-18">Zur Vermeidung einer zu komplizierten Bezeichnungsweise behalten wir für zwei isomorphe Gruppen von jetzt an dasselbe Zeichen bei. Dies entspricht der abstrakten Auffassung des Wortes <q>Gruppe</q>.</fn> Daher ist <m>\mathfrak{P}</m> zu <m>\mathfrak{M}</m> äquivalent; wir beweisen nun <xref ref="schmeidler-1918-satz-5" text="custom">Satz V</xref> zunächst für <m>\mathfrak{M}</m> und <m>\mathfrak{P}</m>.
+            </p>
+
+            <p>
+                Hierzu gehen wir aus von den Gleichungen
+                <md>
+                    <!-- As printed: the first term of the last line is "b_{mr}\mathfrak{z}_r", where the pattern of the first line calls for b_{m1}\mathfrak{z}_1. -->
+                    <mrow xml:id="schmeidler-1918-eq-I-14">\left\{\begin{aligned} \mathfrak{x}_1 \amp = \xi_1 + b_{11}\mathfrak{z}_1 + \cdots + b_{1r}\mathfrak{z}_r + \{2\} = g_1(\mathfrak{z}_1, \cdots, \mathfrak{z}_r) \\ \amp \cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots \\ \mathfrak{x}_m \amp = \xi_m + b_{mr}\mathfrak{z}_r + \cdots + b_{mr}\mathfrak{z}_r + \{2\} = g_m(\mathfrak{z}_1, \cdots, \mathfrak{z}_r), \end{aligned}\right. \tag{14}</mrow>
+                </md>
+                durch die sich die Größen <m>\mathfrak{x}_1, \cdots, \mathfrak{x}_m</m> in <m>\mathfrak{A}</m> darstellen lassen; <m>\{2\}</m> bedeutet dabei eine Größe zweiter Stufe, und die konstanten Glieder rechter Hand sind genau <m>\xi_1, \cdots, \xi_m</m>, weil sowohl <m>\mathfrak{x}_1 - \xi_1, \cdots, \mathfrak{x}_m - \xi_m</m> als auch <m>\mathfrak{z}_1, \cdots, \mathfrak{z}_r</m> Wurzelgrößen sind. Weil nun die Größen <m>\mathfrak{z}_1, \cdots, \mathfrak{z}_r</m> ein Hauptsystem erster Dimension bilden, so folgt
+                <md>
+                    <mrow>\begin{pmatrix} a_{11} \amp \cdots \amp a_{1m} \\ \cdot \amp \cdot \amp \cdot \\ a_{m1} \amp \cdots \amp a_{mm} \end{pmatrix} \begin{pmatrix} b_{11} \amp \cdots \amp b_{1r} \\ \cdot \amp \cdot \amp \cdot \\ b_{m1} \amp \cdots \amp b_{mr} \end{pmatrix} = \begin{pmatrix} 1 \amp \cdots \amp 0 \\ \cdot \amp \cdot \amp \cdot \\ 0 \amp \cdots \amp 1 \end{pmatrix},</mrow>
+                </md>
+                wo rechts die <m>r</m>-reihige Einheitsmatrix steht. Daher ist auch die Matrix <m>(b_{ik})</m> vom Range <m>r</m>, und ohne Beschränkung der Allgemeinheit kann
+                <md>
+                    <!-- The page prints the inequality as "+ 0" with a vertical stroke through the equals sign (an old form of the not-equal sign), here \neq. -->
+                    <mrow xml:id="schmeidler-1918-eq-I-15">\begin{vmatrix} b_{11} \amp \cdots \amp b_{1r} \\ \cdot \amp \cdot \amp \cdot \\ b_{r1} \amp \cdots \amp b_{rr} \end{vmatrix} \neq 0 \qquad \text{angenommen werden.} \tag{15}</mrow>
+                </md>
+            </p>
+
+            <p>
+                Nun bezeichnen wir die Glieder zweiter Stufe in den Ausdrücken <xref ref="schmeidler-1918-eq-I-14" text="custom">(14)</xref> für <m>\mathfrak{x}_{r+1}, \cdots, \mathfrak{x}_m</m> mit <m>\mathfrak{z}_{r+1}, \cdots, \mathfrak{z}_m</m>, und setzen
+                <md>
+                    <mrow xml:id="schmeidler-1918-eq-I-16">\left\{\begin{aligned} \mathfrak{z}_{r+1} \amp = k_1(\mathfrak{z}_1, \cdots, \mathfrak{z}_r) \\ \amp \cdots\cdots\cdots\cdots \\ \mathfrak{z}_m \amp = k_{m-r}(\mathfrak{z}_1, \cdots, \mathfrak{z}_r), \end{aligned}\right. \tag{16}</mrow>
+                </md>
+                worin die Funktionen rechter Hand vom Untergrad <m>\geqq 2</m> sind. Dann sind in den Gleichungen
+                <md>
+                    <mrow xml:id="schmeidler-1918-eq-I-17">\left\{\begin{aligned} \mathfrak{x}_1 \amp = \xi_1 + b_{11}\mathfrak{z}_1 + \cdots + b_{1r}\mathfrak{z}_r + \{2\} = h_1(\mathfrak{z}_1, \cdots, \mathfrak{z}_m) \\ \amp \cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots \\ \mathfrak{x}_r \amp = \xi_r + b_{r1}\mathfrak{z}_1 + \cdots + b_{rr}\mathfrak{z}_r + \{2\} = h_r(\mathfrak{z}_1, \cdots, \mathfrak{z}_m) \\ \mathfrak{x}_{r+1} \amp = \xi_{r+1} + b_{r+1\,1}\mathfrak{z}_1 + \cdots + b_{r+1\,r}\mathfrak{z}_r + \mathfrak{z}_{r+1} = h_{r+1}(\mathfrak{z}_1, \cdots, \mathfrak{z}_m) \\ \amp \cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots \\ \mathfrak{x}_m \amp = \xi_m + b_{m1}\mathfrak{z}_1 + \cdots + b_{mr}\mathfrak{z}_r + \mathfrak{z}_m = h_m(\mathfrak{z}_1, \cdots, \mathfrak{z}_m) \end{aligned}\right. \tag{17}</mrow>
+                </md>
+                <!-- page 67 (PDF 71) -->
+                die Bestandteile erster Ordnung in <m>\mathfrak{z}_1, \cdots, \mathfrak{z}_m</m> rechter Hand linear unabhängig. Nach <xref ref="schmeidler-1918-satz-4" text="custom">Satz IV</xref> ist also der Modul
+                <md>
+                    <mrow xml:id="schmeidler-1918-eq-I-18">\bigl(\mathfrak{M}(h_1(z_1, \cdots, z_m), \cdots, h_m(z_1, \cdots, z_m)),\ O^{h+1}(z_1, \cdots, z_m)\bigr) \tag{18}</mrow>
+                </md>
+                zu <m>\mathfrak{M}</m> äquivalent. Setzt man aber in <xref ref="schmeidler-1918-eq-I-18" text="custom">(18)</xref> für <m>z_{r+1}, \cdots, z_m</m> die Funktionen <m>k_1(z_1, \cdots, z_r), \cdots, k_{m-r}(z_1, \cdots, z_r)</m> ein, so erhält man den Modul
+                <md>
+                    <mrow xml:id="schmeidler-1918-eq-I-19">\bigl(\mathfrak{M}(g_1(z_1, \cdots, z_r), \cdots, g_m(z_1, \cdots, z_r)),\ O^{h+1}(z_1, \cdots, z_r)\bigr) \tag{19}</mrow>
+                </md>
+                der danach ebenfalls zu <m>\mathfrak{M}</m> äquivalent ist. Denn wir erhalten alle Darstellungen der Größe Null durch <m>\mathfrak{z}_1, \cdots, \mathfrak{z}_m</m><!-- The page shows a semicolon-like speck after the first z; read as a comma. -->, wenn wir in <xref ref="schmeidler-1918-eq-I-18" text="custom">(18)</xref> für <m>z_1, \cdots, z_m</m> respektive <m>\mathfrak{z}_1, \cdots, \mathfrak{z}_m</m> schreiben, also alle Darstellungen der Größe Null durch <m>\mathfrak{z}_1, \cdots, \mathfrak{z}_r</m>, wenn wir in diese Ausdrücke für <m>\mathfrak{z}_{r+1}, \cdots, \mathfrak{z}_m</m> die Funktionen <xref ref="schmeidler-1918-eq-I-16" text="custom">(16)</xref> einsetzen. Daher kann der Modul <xref ref="schmeidler-1918-eq-I-18" text="custom">(18)</xref> auch in der Form
+                <md>
+                    <mrow>\bigl(\mathfrak{M}(g_1(z_1, \cdots, z_r), \cdots, g_m(z_1, \cdots, z_r)),\ z_{r+1} - k_1(z_1, \cdots, z_r), \cdots,</mrow>
+                    <mrow>\qquad z_m - k_{m-r}(z_1, \cdots, z_r),\ O^{h+1}(z_1, \cdots, z_r)\bigr)</mrow>
+                </md>
+                geschrieben werden, was wir nebenbei anmerken.
+            </p>
+
+            <p>
+                Der Modul <xref ref="schmeidler-1918-eq-I-19" text="custom">(19)</xref> stimmt also, wie wir sehen, mit <m>\mathfrak{P}(z_1, \cdots, z_r)</m> überein, und die Funktionen <m>g_1, \cdots, g_m</m> genügen wegen <xref ref="schmeidler-1918-eq-I-15" text="custom">(15)</xref> der Bedingung des <xref ref="schmeidler-1918-satz-5" text="custom">Satzes V</xref>; dieser ist damit für <m>\mathfrak{M}</m> und <m>\mathfrak{P}</m> bewiesen.
+            </p>
+
+            <p>
+                Genau ebenso zeigt man, von <m>\mathfrak{N}(y_1, \cdots, y_n)</m> ausgehend, die Existenz gewisser Funktionen
+                <md>
+                    <mrow xml:id="schmeidler-1918-eq-I-20">l_1(t_1, \cdots, t_r), \cdots, l_n(t_1, \cdots, t_r), \tag{20}</mrow>
+                </md>
+                deren Bestandteile erster Ordnung den linearen Rang <m>r = r_1</m> haben, und für die
+                <md>
+                    <mrow xml:id="schmeidler-1918-eq-I-21">\bigl(\mathfrak{N}(l_1(t_1, \cdots, t_r), \cdots, l_n(t_1, \cdots, t_r)),\ O^{h+1}(t_1, \cdots, t_r)\bigr) = \mathfrak{Q}(t_1, \cdots, t_r) \tag{21}</mrow>
+                </md>
+                ein zu <m>\mathfrak{N}</m> äquivalenter Modul ist, dessen Gruppe der Restklassen mit derjenigen von <m>\mathfrak{N}</m> übereinstimmt, wenn man gewisse Wurzelgrößen dieser Gruppe, die ein volles Hauptsystem erster Dimension bilden und die wir mit <m>\mathfrak{t}_1, \cdots, \mathfrak{t}_r</m> bezeichnen, als Restklassen von <m>t_1, \cdots, t_r</m> mod <m>\mathfrak{Q}</m> auffaßt.
+            </p>
+
+            <p>
+                Um nun den Zusammenhang von <m>\mathfrak{P}</m> und <m>\mathfrak{Q}</m> zu finden, bedenken wir, daß in der <mdash/> abstrakt aufgefaßten <mdash/> Gruppe <m>\mathfrak{A}</m> sowohl die Größen <m>\mathfrak{z}_1, \cdots, \mathfrak{z}_r</m> als auch <m>\mathfrak{t}_1, \cdots, \mathfrak{t}_r</m> je ein volles Hauptsystem erster Dimension bilden. Daher bestehen nach Diss. Satz VII Gleichungen von der Form
+                <md>
+                    <mrow xml:id="schmeidler-1918-eq-I-22">\left\{\begin{aligned} \mathfrak{t}_1 \amp = c_{11}\mathfrak{z}_1 + \cdots + c_{1r}\mathfrak{z}_r + \{2\} = \gamma_1(\mathfrak{z}_1, \cdots, \mathfrak{z}_r) \\ \amp \cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots \\ \mathfrak{t}_r \amp = c_{r1}\mathfrak{z}_1 + \cdots + c_{rr}\mathfrak{z}_r + \{2\} = \gamma_r(\mathfrak{z}_1, \cdots, \mathfrak{z}_r), \end{aligned}\right. \tag{22}</mrow>
+                </md>
+                in denen die Determinante <m>|c_{ik}| \neq 0</m> ist.
+                <!-- page 68 (PDF 72) -->
+                Nach <xref ref="schmeidler-1918-satz-4" text="custom">Satz IV</xref> ist daher der Modul
+                <md>
+                    <mrow xml:id="schmeidler-1918-eq-I-23">\bigl(\mathfrak{Q}(\gamma_1(z_1, \cdots, z_r), \cdots, \gamma_r(z_1, \cdots, z_r)),\ O^{h+1}(z_1, \cdots, z_r)\bigr) \tag{23}</mrow>
+                </md>
+                zu <m>\mathfrak{Q}</m> äquivalent, umfaßt also alle Darstellungen der Größe Null durch <m>\mathfrak{z}_1, \cdots, \mathfrak{z}_r</m>, wenn man darin <m>z_1, \cdots, z_r</m> durch <m>\mathfrak{z}_1, \cdots, \mathfrak{z}_r</m> ersetzt. Also stimmt er mit <m>\mathfrak{P}(z_1, \cdots, z_r)</m> überein.
+            </p>
+
+            <p>
+                Um nun <xref ref="schmeidler-1918-satz-5" text="custom">Satz V</xref> für <m>\mathfrak{M}</m> und <m>\mathfrak{N}</m> zu beweisen, bilden wir den Modul
+                <md>
+                    <mrow>\bigl(\mathfrak{N}(l_1(\gamma_1(z_1, \cdots, z_r), \cdots, \gamma_r(z_1, \cdots, z_r)), \cdots, l_n(\gamma_1(z_1, \cdots, z_r), \cdots, \gamma_r(z_1, \cdots, z_r))),\ O^{h+1}(z_1, \cdots, z_r)\bigr)</mrow>
+                </md>
+                der wegen <xref ref="schmeidler-1918-eq-I-21" text="custom">(21)</xref> mit dem Modul <xref ref="schmeidler-1918-eq-I-23" text="custom">(23)</xref>, also mit <m>\mathfrak{P}(z_1, \cdots, z_r)</m>, also mit dem Modul <xref ref="schmeidler-1918-eq-I-19" text="custom">(19)</xref> übereinstimmt. Hiermit ist aber <xref ref="schmeidler-1918-satz-5" text="custom">Satz V</xref> bewiesen; denn die Funktionen
+                <md>
+                    <mrow>l_1(\gamma_1(z_1, \cdots, z_r), \cdots, \gamma_r(z_1, \cdots, z_r)), \cdots, l_n(\gamma_1(z_1, \cdots, z_r), \cdots, \gamma_r(z_1, \cdots, z_r))</mrow>
+                </md>
+                haben gewiß Bestandteile erster Ordnung vom linearen Range <m>r</m>, da dies für die Funktionen <xref ref="schmeidler-1918-eq-I-20" text="custom">(20)</xref> und <xref ref="schmeidler-1918-eq-I-22" text="custom">(22)</xref> zutrifft.
+            </p>
+
+            <p>
+                Was den <xref ref="schmeidler-1918-zusatz" text="custom">Zusatz</xref> anbelangt, so ist dieser bewiesen durch die Überlegungen, die zu der Übereinstimmung von <xref ref="schmeidler-1918-eq-I-23" text="custom">(23)</xref> mit <m>\mathfrak{P}</m> geführt haben. In der Tat gelten diese wörtlich auch dann, wenn <m>\mathfrak{P}</m> und <m>\mathfrak{Q}</m> <em>irgend</em> zwei äquivalente Moduln sind, die von genau <m>r = r_1</m> Variablen abhängen und im Nullpunkte verschwinden. Durch eine Verschiebung des Anfangspunktes läßt sich aber jeder unserer Moduln in einen solchen überführen, der im Nullpunkte verschwindet.
+            </p>
+
+            <!-- Original: Satz VII, page 68 -->
+            <theorem xml:id="schmeidler-1918-satz-7">
+                <title>VII</title>
+                <statement>
+                    <p>
+                        Es sei <m>\mathfrak{P} = \mathfrak{P}(z_1, \cdots, z_r)</m> irgendein primärer Punktmodul von der Charakteristik <m>h</m>, dessen Variablenzahl <m>r</m> mit der Hilbertschen Invariante <m>r_1</m> der durch ihn bestimmten Klasse übereinstimmt, und dessen Funktionen im Nullpunkte verschwinden. Setzt man dann
+                        <md>
+                            <mrow>z_1 \amp = f_1(x_1 - \xi_1, \cdots, x_r - \xi_r)</mrow>
+                            <mrow>\amp \cdots\cdots\cdots\cdots</mrow>
+                            <mrow>z_r \amp = f_r(x_1 - \xi_1, \cdots, x_r - \xi_r),</mrow>
+                        </md>
+                        wobei die Funktionen <m>f_1, \cdots, f_r</m> vom Untergrade 1 und ihre Bestandteile erster Ordnung linear unabhängig sind, in <m>\mathfrak{P}</m> ein, so stellt der Modul
+                        <md>
+                            <!-- As printed: no comma at the end of the first line, and none between "\cdots" and F_{m-r}; the last line has x_r - \xi_r, not x_m - \xi_m. -->
+                            <mrow>\mathfrak{M} = \mathfrak{M}(x_1, \cdots, x_m) = \bigl(\mathfrak{P}(f_1(x_1 - \xi_1, \cdots, x_r - \xi_r), \cdots, f_r(x_1 - \xi_1, \cdots, x_r - \xi_r))</mrow>
+                            <mrow>\qquad F_1(x_1 - \xi_1, \cdots, x_m - \xi_m), \cdots F_{m-r}(x_1 - \xi_1, \cdots, x_m - \xi_m),</mrow>
+                            <mrow>\qquad\qquad O^{h+1}(x_1 - \xi_1, \cdots, x_r - \xi_r)\bigr)</mrow>
+                        </md>
+                        bei dem in
+                        <md>
+                            <mrow>x_{r+i} - \xi_{r+i} - k_i(x_1 - \xi_1, \cdots, x_r - \xi_r) = F_i(x_1 - \xi_1, \cdots, x_m - \xi_m)</mrow>
+                            <mrow>(i = 1, \cdots, m - r)</mrow>
+                        </md>
+                        <!-- page 69 (PDF 73) -->
+                        die Funktionen <m>k_1, \cdots, k_{m-r}</m> vom Untergrade <m>\geqq 1</m>, aber sonst ganz beliebig sind, nach beliebiger Umnumerierung der Variablen den allgemeinsten zu <m>\mathfrak{P}</m> äquivalenten Modul von <m>m</m> Variablen <m>x_1, \cdots, x_m</m> dar, der im Punkte <m>\xi_1, \cdots, \xi_m</m> verschwindet.
+                    </p>
+                </statement>
+            </theorem>
+
+            <p>
+                Nach <xref ref="schmeidler-1918-satz-4" text="custom">Satz IV</xref> ist der Modul <m>(\mathfrak{P}(f_1, \cdots, f_r),\ O^{h+1}(x_1 - \xi_1, \cdots, x_r - \xi_r))</m> zu <m>\mathfrak{P}</m> äquivalent; daher gilt dasselbe auch von <m>\mathfrak{M}</m>. Offenbar verschwindet ferner <m>\mathfrak{M}</m> im Punkte <m>\xi_1, \cdots, \xi_m</m>.
+            </p>
+
+            <p>
+                Andererseits sei <m>\mathfrak{M}</m> irgend ein zu <m>\mathfrak{P}</m> äquivalenter Modul in <m>m</m> Variablen <m>x_1, \cdots, x_m</m>, der im Punkte <m>\xi_1, \cdots, \xi_m</m> verschwindet. Dann bestehen bei geeigneter Numerierung der Variablen die Beziehungen <xref ref="schmeidler-1918-eq-I-14" text="custom">(14)</xref> und <xref ref="schmeidler-1918-eq-I-15" text="custom">(15)</xref>, so daß die Größen <m>\mathfrak{x}_1 - \xi_1, \cdots, \mathfrak{x}_r - \xi_r</m> ein vollständiges Hauptsystem erster Dimension der Gruppe <m>\mathfrak{A}</m> bilden (vgl. Diss. Satz VI, Folgerung). Also gibt es Funktionen <m>f_1, \cdots, f_r</m> von der im <xref ref="schmeidler-1918-satz-7" text="custom">Satz VII</xref> verlangten Beschaffenheit, so daß:
+                <md>
+                    <mrow>\mathfrak{z}_1 \amp = f_1(\mathfrak{x}_1 - \xi_1, \cdots, \mathfrak{x}_r - \xi_r)</mrow>
+                    <mrow>\amp \cdots\cdots\cdots\cdots</mrow>
+                    <mrow>\mathfrak{z}_r \amp = f_r(\mathfrak{x}_1 - \xi_1, \cdots, \mathfrak{x}_r - \xi_r) \qquad \text{ist, und der Modul}</mrow>
+                </md>
+                <md>
+                    <mrow>\bigl(\mathfrak{P}(f_1(x_1 - \xi_1, \cdots, x_r - \xi_r), \cdots, f_r(x_1 - \xi_1, \cdots, x_r - \xi_r)),\ O^{h+1}(x_1 - \xi_1, \cdots, x_r - \xi_r)\bigr)</mrow>
+                </md>
+                zu <m>\mathfrak{P}</m> äquivalent ist (vgl. <xref ref="schmeidler-1918-satz-4" text="custom">Satz IV</xref>).
+            </p>
+
+            <p>
+                Ferner können wir wegen der Äquivalenz von <m>\mathfrak{M}</m> und <m>\mathfrak{P}</m> auch die Größen <m>\mathfrak{x}_{r+1} - \xi_{r+1}, \cdots, \mathfrak{x}_m - \xi_m</m> durch <m>\mathfrak{x}_1 - \xi_1, \cdots, \mathfrak{x}_r - \xi_r</m> ausdrücken und erhalten
+                <md>
+                    <mrow>\mathfrak{x}_{r+1} - \xi_{r+1} \amp = k_1(\mathfrak{x}_1 - \xi_1, \cdots, \mathfrak{x}_r - \xi_r)</mrow>
+                    <mrow>\amp \cdots\cdots\cdots\cdots</mrow>
+                    <mrow>\mathfrak{x}_m - \xi_m \amp = k_{m-r}(\mathfrak{x}_1 - \xi_1, \cdots, \mathfrak{x}_r - \xi_r)</mrow>
+                </md>
+                wobei <m>k_1, \cdots, k_{m-r}</m> vom Untergrade <m>\geqq 1</m> sind, weil <m>\mathfrak{x}_1 - \xi_1, \cdots, \mathfrak{x}_m - \xi_m</m> Wurzelgrößen sind.
+            </p>
+
+            <p>
+                Hieraus ergibt sich aber sofort, daß <m>\mathfrak{M}(x_1, \cdots, x_m)</m> in der vom <xref ref="schmeidler-1918-satz-7" text="custom">Satz VII</xref> geforderten Gestalt angenommen werden kann.
+            </p>
+
+            <p>
+                Durch die Sätze <xref ref="schmeidler-1918-satz-5" text="custom">V</xref> und <xref ref="schmeidler-1918-satz-7" text="custom">VII</xref> haben die zu Beginn des Paragraphen aufgeworfenen Fragen ihre Erledigung gefunden. Der Zusammenhang zweier beliebiger äquivalenter Moduln ergibt sich aus <xref ref="schmeidler-1918-satz-5" text="custom">Satz V</xref>; um aus einem gegebenen Modul <m>\mathfrak{M}</m> einen beliebigen äquivalenten Modul <m>\mathfrak{N}</m> zu berechnen, stellt man nach <xref ref="schmeidler-1918-satz-5" text="custom">Satz V</xref> zunächst einen von <m>r_1</m> Variablen abhängenden Modul <m>\mathfrak{P}</m> her, der im Nullpunkte verschwindet, von dem aus man alsdann nach <xref ref="schmeidler-1918-satz-7" text="custom">Satz VII</xref> zum Modul <m>\mathfrak{N}</m> gelangt. Die wirkliche Aufstellung der zugehörigen Übergangsfunktionen kann dabei, wenn die isomorphe Zuordnung der beiden Gruppen gegeben ist, jedesmal mit endlich vielen Schritten geschehen, was aber im Einzelnen wohl nicht auseinandergesetzt zu werden braucht.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- page 70 (PDF 74) -->
+    <!-- Original: part "II." (no § inside it). Its displays are numbered (1) to (15) afresh. -->
+    <section xml:id="schmeidler-1918-part-2">
+        <title/>
+
+        <p>
+            Die im ersten Abschnitt untersuchten Klassen äquivalenter Module sollen nun im zweiten Abschnitt auf gewisse möglichst einfache derartige Klassen zurückgeführt werden mit Hilfe eines Zerlegungsprozesses, der der <q>Zerlegung</q> der zugehörigen Gruppe hyperkomplexer Größen entspricht. Dabei wird sich die Zerlegung im Falle der <q>homogenen</q> Klassen als eindeutig herausstellen.
+        </p>
+
+        <p>
+            Wir stellen ein Hilfssatz an die Spitze.
+        </p>
+
+        <!-- Original: Hilfssatz (unnumbered), page 70; its statement is set upright in the original. -->
+        <lemma xml:id="schmeidler-1918-hilfssatz">
+            <title>Hilfssatz</title>
+            <statement>
+                <p>
+                    Es seien
+                    <md>
+                        <!-- The last row of A reads a_{l1} ... a_{lk}; the first subscript letter is worn and could be taken for 1. -->
+                        <mrow>A = \begin{pmatrix} a_{11} \cdots a_{1k} \\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot \\ a_{l1} \cdots a_{lk} \end{pmatrix} \qquad B = \begin{pmatrix} b_{11} \cdots b_{1m} \\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot \\ b_{n1} \cdots b_{nm} \end{pmatrix}</mrow>
+                    </md>
+                    zwei rechteckige Matrizen mit konstanten Elementen vom Range <m>r</m> bzw. <m>s</m>. Dann hat die Matrix
+                    <md>
+                        <!-- The subscript of b in the last entry, a_{lk} b_{n1}, is worn; it could also be read k1 (see notes). -->
+                        <mrow>A \times B = \begin{pmatrix} a_{11} b_{11} \cdots a_{11} b_{1m} \amp a_{1k} b_{11} \cdots a_{1k} b_{1m} \\ \cdots\cdots\cdots\cdots \amp \cdots\cdots\cdots\cdots \\ a_{11} b_{n1} \cdots a_{11} b_{nm} \amp a_{1k} b_{n1} \cdots a_{1k} b_{nm} \\ \cdots\cdots\cdots\cdots \amp \cdots\cdots\cdots\cdots \\ a_{l1} b_{11} \cdots a_{l1} b_{1m} \amp a_{lk} b_{11} \cdots a_{lk} b_{1m} \\ \cdots\cdots\cdots\cdots \amp \cdots\cdots\cdots\cdots \\ a_{l1} b_{n1} \cdots a_{l1} b_{nm} \amp a_{lk} b_{n1} \cdots a_{lk} b_{nm} \end{pmatrix}</mrow>
+                    </md>
+                    den Rang <m>rs</m>.
+                </p>
+            </statement>
+        </lemma>
+
+        <p>
+            Wir ergänzen zum Beweise die beiden Matrizen <m>A</m> und <m>B</m> durch Hinzufügung gewisser aus Nullen bestehender Zeilen bzw. Spalten zu quadratischen Matrizen <m>\bar{A}</m> und <m>\bar{B}</m>, wobei sich der Rang nicht ändert; ebenso hat <m>\bar{A} \times \bar{B}</m> denselben Rang wie <m>A \times B</m>.
+        </p>
+
+        <p>
+            Nun gibt es zwei Matrizen <m>P</m> und <m>Q</m> mit nicht verschwindenden Determinanten, sodaß
+            <md>
+                <mrow>P \bar{A} Q = D_1</mrow>
+            </md>
+            eine Diagonalmatrix mit genau <m>r</m> von Null verschiedenen Elementen ist, ebenso zwei Matrizen <m>R</m> und <m>S</m> mit nicht verschwindenden Determinanten, so daß
+            <md>
+                <mrow>R \bar{B} S = D_2</mrow>
+            </md>
+            eine Diagonalmatrix mit genau <m>s</m> von Null verschiedenen Elementen ist. Dann ist nach einem bekannten Satze von Kronecker sowohl die Determinante von <m>P \times R</m>, als auch diejenige von <m>Q \times S</m> von Null verschieden. Es ist daher wegen<!-- Original: footnote *), page 70 --><fn xml:id="schmeidler-1918-fn-19">Vgl. Hurwitz, <pubtitle>Math. Annalen</pubtitle> Bd. 45, S. 389.</fn>
+            <md>
+                <mrow>(P \bar{A} Q) \times (R \bar{B} S) = (P \times R)(\bar{A} \times \bar{B})(Q \times S) = D_1 \times D_2</mrow>
+            </md>
+            die Matrix <m>\bar{A} \times \bar{B}</m>, also auch <m>A \times B</m> vom Range <m>r \cdot s</m>, q. e. d.
+        </p>
+
+        <!-- page 71 (PDF 75) -->
+        <p>
+            Es seien nun
+            <md>
+                <mrow xml:id="schmeidler-1918-eq-II-1">\mathfrak{M} = \mathfrak{M}(x_1, \cdots, x_m) \qquad \text{und} \tag{1}</mrow>
+                <mrow xml:id="schmeidler-1918-eq-II-2">\mathfrak{N} = \mathfrak{N}(y_1, \cdots, y_n) \tag{2}</mrow>
+            </md>
+            zwei beliebige primäre Punktmoduln, die beide im Nullpunkte verschwinden, was keine Beschränkung der Allgemeinheit bedeutet, und die in verschiedenen Variablen geschrieben sind. Es seien <m>\mathfrak{A}</m> und <m>\mathfrak{B}</m> die beiden entsprechenden Gruppen der Restklassen, die nicht isomorph zu sein brauchen, von der Ordnung <m>\mu</m> bzw. <m>\nu</m>. Ferner sei
+            <md>
+                <!-- As printed: no comma after F_\alpha''. -->
+                <mrow xml:id="schmeidler-1918-eq-II-3">F_\alpha', F_\alpha'' \cdots, F_\alpha^{(p_\alpha)} \quad (\alpha = 1, 2, \cdots) \tag{3}</mrow>
+            </md>
+            eine Normalform von <m>\mathfrak{M}</m>,
+            <md>
+                <!-- The primes of G'_\beta and G''_\beta are blotted in the print. -->
+                <mrow xml:id="schmeidler-1918-eq-II-4">G_\beta', G_\beta'', \cdots, G_\beta^{(q_\beta)} (\beta = 1, 2, \cdots) \tag{4}</mrow>
+            </md>
+            eine solche des Moduls <m>\mathfrak{N}</m>. <m>p_0</m> und <m>q_0</m> setzen wir gleich Null. Endlich seien
+            <md>
+                <mrow xml:id="schmeidler-1918-eq-II-5">f_\alpha', f_\alpha'', \cdots, f_\alpha^{(r_\alpha)} \quad (\alpha = 0, \cdots, h) \tag{5}</mrow>
+            </md>
+            ein System von <m>\varphi(m, \alpha) - p_\alpha = r_\alpha</m> linear unabhängigen Formen <m>\alpha^{\text{ten}}</m> Grades, die zu den <m>p_\alpha</m> linear unabhängigen Bestandteilen <m>\alpha^{\text{ten}}</m> Grades der Funktionen <xref ref="schmeidler-1918-eq-II-3" text="custom">(3)</xref> komplementär sind, und
+            <md>
+                <mrow xml:id="schmeidler-1918-eq-II-6">g_\beta', g_\beta'', \cdots, g_\beta^{(s_\beta)} \quad (\beta = 0, \cdots, k) \tag{6}</mrow>
+            </md>
+            sei ein System von <m>\varphi(n, \beta) - q_\beta = s_\beta</m> Formen entsprechender Art. Die Funktionen <xref ref="schmeidler-1918-eq-II-3" text="custom">(3)</xref> und <xref ref="schmeidler-1918-eq-II-5" text="custom">(5)</xref> hängen von <m>x_1, \cdots, x_m</m>, <xref ref="schmeidler-1918-eq-II-4" text="custom">(4)</xref> und <xref ref="schmeidler-1918-eq-II-6" text="custom">(6)</xref> von <m>y_1, \cdots, y_n</m> ab. <m>h</m> und <m>k</m> sind die Dimensionen von <m>\mathfrak{A}</m> und <m>\mathfrak{B}</m>.
+        </p>
+
+        <p>
+            Dann untersuchen wir den Modul
+            <md>
+                <mrow xml:id="schmeidler-1918-eq-II-7">\mathfrak{R} = (\mathfrak{M}, \mathfrak{N}) \tag{7}</mrow>
+            </md>
+            im Bereiche der Variablen <m>x_1, \cdots, x_m, y_1, \cdots, y_n</m>; d. h. den größten gemeinsamen Teiler von <m>\mathfrak{M}</m> und <m>\mathfrak{N}</m>. Offenbar ist <m>\mathfrak{R}</m> ebenfalls ein primärer Punktmodul; die Gruppe <m>\mathfrak{C}</m> seiner Restklassen ist also irreduzibel und von endlicher Ordnung. Wir werden beweisen, daß <m>\mathfrak{C} = \mathfrak{A} \cdot \mathfrak{B}</m> ist.
+        </p>
+
+        <p>
+            Zu diesem Zwecke suchen wir zunächst eine Normalform von <m>\mathfrak{R}</m> aufzustellen und betrachten dazu die zu <m>\mathfrak{R}</m> gehörigen Funktionen vom Untergrade <m>\gamma</m>. Wir erhalten offenbar die allgemeinste derartige Funktion als eine lineare Verbindung der folgenden:
+            <md>
+                <mrow xml:id="schmeidler-1918-eq-II-8">y_1^{\beta_1} \cdots y_n^{\beta_n} F_\alpha', \cdots, y_1^{\beta_1} \cdots y_n^{\beta_n} F_\alpha^{(p_\alpha)} \quad (\beta_1 + \cdots + \beta_n = \beta = \gamma - \alpha,\ \alpha = 1, \cdots, \gamma) \tag{8}</mrow>
+                <mrow xml:id="schmeidler-1918-eq-II-9">x_1^{\alpha_1} \cdots x_m^{\alpha_m} G_\beta', \cdots, x_1^{\alpha_1} \cdots x_m^{\alpha_m} G_\beta^{(q_\beta)} \quad (\alpha_1 + \cdots + \alpha_m = \alpha = \gamma - \beta,\ \beta = 1, \cdots, \gamma). \tag{9}</mrow>
+            </md>
+            Es handelt sich nun um die Bestimmung der Anzahl <m>l_\gamma</m> der linear unabhängigen Bestandteile <m>\gamma^{\text{ten}}</m> Grades in diesen Funktionen. Für <m>\gamma \geqq h + k + 1</m> ist offenbar <m>l_\gamma = \varphi(m + n, \gamma)</m>, weil dann jedes Potenzprodukt der Variablen als lineare Verbindung
+            <!-- page 72 (PDF 76) -->
+            von <xref ref="schmeidler-1918-eq-II-8" text="custom">(8)</xref> bzw. <xref ref="schmeidler-1918-eq-II-9" text="custom">(9)</xref> vorkommt. Die Gesamtzahl der Funktionen <xref ref="schmeidler-1918-eq-II-8" text="custom">(8)</xref> und <xref ref="schmeidler-1918-eq-II-9" text="custom">(9)</xref> zusammen ist <m>\sum\limits_{\alpha + \beta = \gamma} (\varphi(n, \beta) p_\alpha + \varphi(m, \alpha) q_\beta)</m>. Aus den Bestandteilen <m>\gamma^{\text{ten}}</m> Grades von <xref ref="schmeidler-1918-eq-II-8" text="custom">(8)</xref> allein lassen sich für jedes Wertsystem <m>1 \leqq i \leqq p_\alpha</m>, <m>1 \leqq j \leqq q_\beta</m> die Bestandteile desselben Grades der Funktion <m>F_\alpha^{(i)} G_\beta^{(j)}</m> linear zusammensetzen, desgleichen aus den Bestandteilen <m>\gamma^{\text{ten}}</m> Grades von <xref ref="schmeidler-1918-eq-II-9" text="custom">(9)</xref> allein. Das ergibt <m>p_\alpha q_\beta</m> lineare Beziehungen zwischen den Formen <m>\gamma^{\text{ten}}</m> Grades in <xref ref="schmeidler-1918-eq-II-8" text="custom">(8)</xref> und <xref ref="schmeidler-1918-eq-II-9" text="custom">(9)</xref>; diese sind linear unabhängig, weil aus dem <xref ref="schmeidler-1918-hilfssatz" text="custom">Hilfssatz</xref> leicht folgt, daß für festes <m>\alpha</m> und <m>\beta</m> die Bestandteile <m>\gamma^{\text{ten}}</m> Grades in <m>F_\alpha^{(i)} G_\beta^{(j)}</m> sämtlich linear unabhängig sind. Man betrachtet dazu als Matrix <m>A</m> das Schema der Koeffizienten der Bestandteile <m>\alpha^{\text{ten}}</m> Grades in <m>F_\alpha^{(i)}</m>, als Matrix <m>B</m> dasjenige der Koeffizienten der Bestandteile <m>\beta^{\text{ten}}</m> Grades in <m>G_\beta^{(j)}</m>. Die gesuchte Anzahl ist daher höchstens
+            <md>
+                <mrow>= \sum_{\alpha + \beta = \gamma} (\varphi(n, \beta) p_\alpha + \varphi(m, \alpha) q_\beta - p_\alpha q_\beta) = \sum_{\alpha + \beta = \gamma} (p_\alpha s_\beta + r_\alpha q_\beta + p_\alpha q_\beta);</mrow>
+            </md>
+            wir wollen zeigen, daß dies die genaue Anzahl ist.
+        </p>
+
+        <p>
+            Zu diesem Zwecke betrachten wir für irgend ein festes Wertepaar <m>\alpha, \beta</m> mit der Summe <m>\gamma</m> die Funktionen
+            <md>
+                <mrow xml:id="schmeidler-1918-eq-II-10">F_\alpha^{(i)} g_\beta^{(j)} \begin{pmatrix} i = 1, \cdots, p_\alpha \\ j = 1, \cdots, s_\beta \end{pmatrix} \tag{10}</mrow>
+                <mrow xml:id="schmeidler-1918-eq-II-11">f_\alpha^{(i)} G_\beta^{(j)} \begin{pmatrix} i = 1, \cdots, r_\alpha \\ j = 1, \cdots, q_\beta \end{pmatrix} \tag{11}</mrow>
+                <mrow xml:id="schmeidler-1918-eq-II-12">F_\alpha^{(i)} G_\beta^{(j)} \begin{pmatrix} i = 1, \cdots, p_\alpha \\ j = 1, \cdots, q_\beta \end{pmatrix} \tag{12}</mrow>
+            </md>
+            und die in ihnen enthaltenen Bestandteile <m>\gamma^{\text{ten}}</m> Grades. Der <xref ref="schmeidler-1918-hilfssatz" text="custom">Hilfssatz</xref> liefert, daß in <xref ref="schmeidler-1918-eq-II-10" text="custom">(10)</xref>, <xref ref="schmeidler-1918-eq-II-11" text="custom">(11)</xref>, <xref ref="schmeidler-1918-eq-II-12" text="custom">(12)</xref> respektive <m>p_\alpha s_\beta</m>, <m>r_\alpha q_\beta</m>, <m>p_\alpha q_\beta</m> linear unabhängige Formen <m>\gamma^{\text{ten}}</m> Grades stehen. Jetzt fügen wir zu diesen das System
+            <md>
+                <mrow xml:id="schmeidler-1918-eq-II-13">f_\alpha^{(i)} g_\beta^{(j)} \begin{pmatrix} i = 1, \cdots, r_\alpha \\ j = 1, \cdots, s_\beta \end{pmatrix} \tag{13}</mrow>
+            </md>
+            hinzu und wenden den <xref ref="schmeidler-1918-hilfssatz" text="custom">Hilfssatz</xref> auf die Gesamtheit der Formen in <xref ref="schmeidler-1918-eq-II-10" text="custom">(10)</xref><!-- No comma is visible after "(10)" at the end of the line. --> <xref ref="schmeidler-1918-eq-II-11" text="custom">(11)</xref>, <xref ref="schmeidler-1918-eq-II-12" text="custom">(12)</xref> und <xref ref="schmeidler-1918-eq-II-13" text="custom">(13)</xref> an, indem wie<!-- As printed: "wie"; "wir" is meant. --> als Matrix <m>A</m> das Schema der Koeffizienten der Formen <m>\alpha^{\text{ten}}</m> Grades in <m>F_\alpha^{(i)}</m>, <m>f_\alpha^{(i)}</m>, als Matrix <m>B</m> das Schema der Koeffizienten der Formen <m>\beta^{\text{ten}}</m> Grades in <m>G_\beta^{(j)}</m>, <m>g_\beta^{(j)}</m> ansehen. Wir erhalten somit <m>p_\alpha s_\beta + r_\alpha q_\beta + p_\alpha q_\beta + r_\alpha s_\beta</m> linear unabhängige Formen; also sind auch die Formen in <xref ref="schmeidler-1918-eq-II-10" text="custom">(10)</xref>, <xref ref="schmeidler-1918-eq-II-11" text="custom">(11)</xref>, <xref ref="schmeidler-1918-eq-II-12" text="custom">(12)</xref> linear unabhängig, diese sind aber als lineare Verbindungen der Formen <m>\gamma^{\text{ten}}</m> Grades in <xref ref="schmeidler-1918-eq-II-8" text="custom">(8)</xref> und <xref ref="schmeidler-1918-eq-II-9" text="custom">(9)</xref> darstellbar. Im ganzen erhalten wir also, wenn wir diese Schlußweise auf jedes Wertepaar
+            <!-- page 73 (PDF 77) -->
+            <m>\alpha, \beta</m> mit der Summe <m>\gamma</m> anwenden, <m>\sum\limits_{\alpha + \beta = \gamma} (p_\alpha s_\beta + r_\alpha q_\beta + p_\alpha q_\beta)</m> linear unabhängige Verbindungen der Formen <m>\gamma^{\text{ten}}</m> Grades in <xref ref="schmeidler-1918-eq-II-8" text="custom">(8)</xref> und <xref ref="schmeidler-1918-eq-II-9" text="custom">(9)</xref>.
+        </p>
+
+        <p>
+            Es ergibt sich daher
+            <md>
+                <!-- As printed: "r_\alpha s_\gamma" in the first line, where the second line has r_\alpha s_\beta. -->
+                <mrow>l_\gamma \amp = \sum_{\alpha + \beta = \gamma} (\varphi(m, \alpha) \varphi(n, \beta) - r_\alpha s_\gamma)</mrow>
+                <mrow>\amp = \varphi(m + n, \gamma) - \sum_{\alpha + \beta = \gamma} r_\alpha s_\beta.</mrow>
+            </md>
+            Wird nun
+            <md>
+                <mrow>\varphi(m + n, \gamma) = l_\gamma + t_\gamma \qquad \text{gesetzt, so folgt hieraus}</mrow>
+            </md>
+            <md>
+                <mrow xml:id="schmeidler-1918-eq-II-14">t_\gamma = \sum_{\alpha + \beta = \gamma} r_\alpha s_\beta. \tag{14}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Ferner sei jetzt
+            <md>
+                <mrow>f_\alpha'(\mathfrak{x}_1, \cdots, \mathfrak{x}_m), \cdots, f_\alpha^{(r_\alpha)}(\mathfrak{x}_1, \cdots, \mathfrak{x}_m) \qquad (\alpha = 0, \cdots, h)</mrow>
+            </md>
+            die dem System <xref ref="schmeidler-1918-eq-II-5" text="custom">(5)</xref> entsprechende Hauptbasis in der Gruppe <m>\mathfrak{A}</m>,
+            <md>
+                <mrow>g_\beta'(\mathfrak{y}_1, \cdots, \mathfrak{y}_n), \cdots, g_\beta^{(s_\beta)}(\mathfrak{y}_1, \cdots, \mathfrak{y}_n) \qquad (\beta = 0, \cdots, k)</mrow>
+            </md>
+            die dem System <xref ref="schmeidler-1918-eq-II-6" text="custom">(6)</xref> entsprechende Hauptbasis in der Gruppe <m>\mathfrak{B}</m>, wobei <m>\mathfrak{x}_1, \cdots, \mathfrak{x}_m</m> die Restklassen von <m>x_1, \cdots, x_m</m> mod. <m>\mathfrak{M}</m>, <m>\mathfrak{y}_1, \cdots, \mathfrak{y}_n</m> die Restklasse von <m>y_1, \cdots, y_n</m> mod. <m>\mathfrak{N}</m> bedeuten. Dann bilden die <m>\mu\nu</m> Größen
+            <md>
+                <mrow xml:id="schmeidler-1918-eq-II-15">f_\alpha^{(i)} g_\beta^{(j)} \qquad \begin{pmatrix} i = 1, \cdots, r_\alpha,\ \alpha = 0, \cdots, h \\ j = 1, \cdots, s_\beta,\ \beta = 0, \cdots, k \end{pmatrix} \tag{15}</mrow>
+            </md>
+            eine Hauptbasis der Gruppe <m>\mathfrak{C}</m>. Denn für ein festes Wertsystem <m>\alpha, \beta</m> bilden sie ein volles Hauptsystem der Dimension <m>\gamma</m> in <m>\mathfrak{C}</m>, weil die entsprechenden Funktionen <xref ref="schmeidler-1918-eq-II-13" text="custom">(13)</xref> genau ein zu den Bestandteilen <m>\gamma^{\text{ten}}</m> Grades in <xref ref="schmeidler-1918-eq-II-10" text="custom">(10)</xref>, <xref ref="schmeidler-1918-eq-II-11" text="custom">(11)</xref>, <xref ref="schmeidler-1918-eq-II-12" text="custom">(12)</xref> komplementäres System von Formen bilden, woraus mit Hilfe der Überlegungen in <xref ref="schmeidler-1918-part-1-sec-1" text="custom">I § 1</xref> das Behauptete folgt.
+        </p>
+
+        <p>
+            Hieraus ergibt sich aber, daß
+            <md>
+                <mrow>\mathfrak{C} = \mathfrak{A}\mathfrak{B}</mrow>
+            </md>
+            ist. (s. Diss. S. 27.) Die Hilbertschen Zahlen von <m>\mathfrak{R}</m> sind die Zahlen <xref ref="schmeidler-1918-eq-II-14" text="custom">(14)</xref>; seine Charakteristik ist gleich <m>h + k</m>.
+        </p>
+
+        <!-- Original: Satz VIII, page 73 -->
+        <theorem xml:id="schmeidler-1918-satz-8">
+            <title>VIII</title>
+            <statement>
+                <p>
+                    Sind <m>\mathfrak{M} = \mathfrak{M}(x_1, \cdots, x_m)</m>, <m>\mathfrak{N} = \mathfrak{N}(y_1, \cdots, y_n)</m> zwei von verschiedenen Variablenreihen abhängende primäre Punktmoduln, so ist auch <m>\mathfrak{R} = (\mathfrak{M}, \mathfrak{N})</m> ein solcher Modul. Die Hilbertschen Zahlen von <m>\mathfrak{R}</m> sind
+                    <md>
+                        <mrow>t_\gamma = \sum_{\alpha + \beta = \gamma} r_\alpha s_\beta \qquad (\gamma = 0, 1, \cdots),</mrow>
+                    </md>
+                    seine Charakteristik ist <m>h + k</m>, seine Vielfachheit <m>\mu\nu</m>, wenn <m>r_\alpha, s_\beta, h, k, \mu, \nu</m> die entsprechenden Zahlen für <m>\mathfrak{M}</m> und <m>\mathfrak{N}</m> sind. Die Gruppe <m>\mathfrak{C}</m> der Restklassen mod <m>\mathfrak{R}</m> ist das Produkt <m>\mathfrak{A} \cdot \mathfrak{B}</m> der Gruppen der Restklassen mod <m>\mathfrak{M}</m> bzw. mod <m>\mathfrak{N}</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- page 74 (PDF 78) -->
+        <p>
+            Geht man von <m>\mathfrak{M}</m> zu einem beliebigen äquivalenten Modul <m>M</m>, von <m>\mathfrak{N}</m> zu einem beliebigen äquivalenten Modul <m>N</m> über, so sind die zugehörigen Gruppen <m>A</m> und <m>B</m> resp. zu <m>\mathfrak{A}</m> und <m>\mathfrak{B}</m> isomorph, also ist auch <m>A B</m> zu <m>\mathfrak{C}</m> isomorph. Wir können daher folgende Definition aussprechen:
+        </p>
+
+        <!-- Original: Definition II, page 74 -->
+        <definition xml:id="schmeidler-1918-def-2">
+            <title>II</title>
+            <statement>
+                <p>
+                    <!-- The statement is italic in the original; it is left plain here. -->
+                    Sind <m>\mathfrak{H}</m> und <m>\mathfrak{K}</m> zwei verschiedene Klassen primärer Punktmoduln, und wird jeder zu <m>\mathfrak{H}</m> gehörende Modul <m>\mathfrak{M}</m> in andern Variablen geschrieben als jeder zu <m>\mathfrak{K}</m> gehörende Modul <m>\mathfrak{N}</m>, so gibt es eine Klasse <m>\mathfrak{L} = (\mathfrak{H}, \mathfrak{K})</m>, der alle größten gemeinsamen Teiler <m>(\mathfrak{M}, \mathfrak{N})</m> angehören, wobei <m>\mathfrak{M}</m> in <m>\mathfrak{H}</m>, <m>\mathfrak{N}</m> in <m>\mathfrak{K}</m> liegt. Diese Klasse heißt das <q>Produkt</q> der Klassen <m>\mathfrak{H}</m> und <m>\mathfrak{K}</m>, die Klassen <m>\mathfrak{H}</m> und <m>\mathfrak{K}</m> heißen die <q>Faktoren</q> von <m>\mathfrak{L}</m>, und jede Klasse <m>\mathfrak{L}</m>, die in dieser Form darstellbar ist, heißt <q>zerlegbar</q>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            Damit eine Klasse <m>\mathfrak{L}</m> zerlegbar sei, muß es also nach dieser Definition in ihr einen Modul <m>\mathfrak{R}</m> geben, der als größter gemeinsamer Teiler zweier von verschiedenen Variablenreihen abhängenden Moduln, die alsdann von selbst beide primäre Punktmoduln in den bezüglichen Variablen sind, darstellbar ist. Ist dies nicht der Fall, so heißt <m>\mathfrak{L}</m> <q>unzerlegbar</q>. Es gilt nun
+        </p>
+
+        <!-- Original: Satz IX, page 74 -->
+        <theorem xml:id="schmeidler-1918-satz-9">
+            <title>IX</title>
+            <statement>
+                <p>
+                    Damit eine Klasse <m>\mathfrak{L}</m> zerlegbar sei, ist notwendig und hinreichend, daß die zugehörige Gruppe hyperkomplexer Größen <m>\mathfrak{C}</m> zerlegbar sei. Ist <m>\mathfrak{C} = \mathfrak{A} \cdot \mathfrak{B}</m>, <m>\mathfrak{L} = (\mathfrak{H}, \mathfrak{K})</m>, so ist bei passender Wahl der Bezeichnungen <m>\mathfrak{A}</m> die zur Klasse <m>\mathfrak{H}</m>, <m>\mathfrak{B}</m> die zur Klasse <m>\mathfrak{K}</m> gehörige Gruppe.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Die eine Hälfte dieses Satzes ist bereits durch <xref ref="schmeidler-1918-satz-8" text="custom">Satz VIII</xref> bewiesen. Um die andere zu beweisen, sei <m>\mathfrak{S}</m> irgend ein primärer Punktmodul, dessen Gruppe der Restklassen als Produkt zweier Gruppen <m>\mathfrak{A}</m> und <m>\mathfrak{B}</m> aufgefaßt werden kann. Dann gibt es nach Diss. Satz XV in <m>\mathfrak{A} \cdot \mathfrak{B}</m> ein volles Hauptsystem erster Dimension, dessen Größen aus einem vollen Hauptsystem erster Dimension in <m>\mathfrak{A}</m> und einem solchen in <m>\mathfrak{B}</m> gebildet werden. Ist nun <m>\mathfrak{M}</m> der Modul, dessen Funktionen den Darstellungen der Größe Null durch die genannten Größen in <m>\mathfrak{A}</m> entsprechen, <m>\mathfrak{N}</m> der entsprechende Modul für <m>\mathfrak{B}</m>, so ist nach <xref ref="schmeidler-1918-satz-8" text="custom">Satz VIII</xref> der Modul <m>\mathfrak{R} = (\mathfrak{M}, \mathfrak{N})</m> ein zu der Gruppe <m>\mathfrak{A} \cdot \mathfrak{B}</m> gehöriger Modul, also zu <m>\mathfrak{S}</m> äquivalent. Es ist also die durch <m>\mathfrak{S}</m> bestimmte Klasse <m>\mathfrak{L} = (\mathfrak{H}, \mathfrak{K})</m>, wobei die Bezeichnung so gewählt werden kann, daß <m>\mathfrak{H}</m> zur Gruppe <m>\mathfrak{A}</m>, <m>\mathfrak{K}</m> zur Gruppe <m>\mathfrak{B}</m> gehört. Damit ist <xref ref="schmeidler-1918-satz-9" text="custom">Satz IX</xref> vollständig bewiesen.
+        </p>
+
+        <!-- Original: Definition III, page 74 -->
+        <definition xml:id="schmeidler-1918-def-3">
+            <title>III</title>
+            <statement>
+                <p>
+                    Eine Klasse <m>\mathfrak{H}</m> heiße homogen, wenn es in ihr einen homogenen Modul gibt.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: Satz X, page 74 -->
+        <theorem xml:id="schmeidler-1918-satz-10">
+            <title>X</title>
+            <statement>
+                <p>
+                    Eine Klasse <m>\mathfrak{H}</m> ist dann und nur dann homogen, wenn die zugehörige Gruppe <m>\mathfrak{A}</m> homogen ist (s. Diss. S. 45 u. 46).
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Die Homogenität der Gruppe bedeutet, daß es in <m>\mathfrak{H}</m> einen von der Minimalzahl von Variablen abhängenden homogenen Modul gibt.
+        </p>
+
+        <p>
+            Ist aber andererseits <m>\mathfrak{M} = \mathfrak{M}(x_1, \cdots, x_m)</m> irgend ein homogener Modul der Klasse <m>\mathfrak{H}</m>, dessen Funktionen also im Punkte <m>0, \cdots, 0</m> verschwinden,
+            <!-- page 75 (PDF 79) -->
+            so gibt es für ihn eine aus homogenen Funktionen bestehende Normalform, und jede Beziehung zwischen den Restklassen <m>\mathfrak{x}_1, \cdots, \mathfrak{x}_m</m> von <m>x_1, \cdots, x_m</m> zerfällt in ihre homogenen Bestandteile. Nun gibt es, wie wir oben (<xref ref="schmeidler-1918-p65-proof" text="custom">S. 65</xref>) gesehen haben, von den <m>m</m> Größen <m>\mathfrak{x}_1, \cdots, \mathfrak{x}_m</m> solche <m>r = r_1</m> lineare Verbindungen, die ein vollständiges Hauptsystem erster Dimension in <m>\mathfrak{A}</m> bilden. Die Darstellungen der Größe Null durch diese Größen erzeugen dann einen zu <m>\mathfrak{M}</m> äquivalenten Modul von <m>r</m> Variablen, der homogen ist. Also ist die Gruppe <m>\mathfrak{A}</m> homogen.
+        </p>
+
+        <p>
+            Aus den Sätzen <xref ref="schmeidler-1918-satz-9" text="custom">IX</xref> und <xref ref="schmeidler-1918-satz-10" text="custom">X</xref> folgt nunmehr mit Hilfe der entsprechenden Sätze über homogene Gruppen (siehe Diss. Satz XXI), daß jede zerlegbare homogene Klasse homogene Faktoren besitzt, und daß das Produkt zweier homogener Klassen selbst eine homogene Klasse ist. Endlich ergibt der Hauptsatz I der Diss.:
+        </p>
+
+        <!-- Original: Satz XI, page 75 -->
+        <theorem xml:id="schmeidler-1918-satz-11">
+            <title>XI</title>
+            <statement>
+                <p>
+                    Jede homogene Klasse ist eindeutig in endlich viele unzerlegbare Klassen zerlegbar.<!-- Original: footnote *), page 75 --><fn xml:id="schmeidler-1918-fn-20">Daß <em>jede</em> Klasse in endlich viele unzerlegbare Klassen zerlegt werden kann, ist trivial, weil die Ordnungen der dabei auftretenden Faktoren der Gruppen bei jeder Zerlegung abnehmen.</fn>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Göttingen, den 22. Januar 1918.
+        </p>
+    </section>
 </chapter>
