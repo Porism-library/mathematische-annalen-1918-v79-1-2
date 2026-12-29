@@ -142,10 +142,56 @@
             <!-- Original: uncaptioned figure, set at the right of the following paragraph. -->
             <figure xml:id="konig-1918-figure-1">
                 <caption/>
-                <image source="konig-1918-figure-1" width="40%">
+                <image width="40%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/konig-1918-figure-1.pdf, which stays beside it. -->
                     <description>
                         <p>A schematic sketch of the cut plane. From a point labelled O at the top, three straight cuts run down to the points labelled a sub 1, a sub 2 and a sub s, spread out like a fan. Each cut carries a small arrow crossing it, showing the direction of passage across the cut. Around the point a sub 1 a curved arrow circles counter-clockwise, indicating a circuit about that branch point.</p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="konig-1918-figure-1-diagram">
+                        <diagram dimensions="(667,371)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,667,371)">
+                            <definition>O=(302,319.5)</definition>
+                            <definition>A1=(90,87)</definition>
+                            <definition>A2=(227,70.6)</definition>
+                            <definition>AS=(486.3,69.4)</definition>
+
+                            <line at="cut-1" endpoints="(O,A1)" thickness="5"/>
+                            <line at="cut-2" endpoints="(O,A2)" thickness="5"/>
+                            <line at="cut-s" endpoints="(O,AS)" thickness="5"/>
+
+                            <line at="cross-1" endpoints="((197.5,161.2),(158.8,199.4))" thickness="4" arrows="1"/>
+                            <line at="cross-2" endpoints="((275.6,145.6),(223.8,156.9))" thickness="4" arrows="1"/>
+                            <line at="cross-s" endpoints="((426.3,193.8),(376.3,161.3))" thickness="4" arrows="1"/>
+
+                            <arc at="circuit" center="(77,68)" radius="41.5" range="(86,379)" degrees="yes" stroke="black" thickness="5" arrows="1"/>
+
+                            <label at="lab-O" anchor="(303,336)" alignment="c"><m>O</m></label>
+                            <label at="lab-a1" anchor="(77,68)" alignment="c"><m>a_1</m></label>
+                            <label at="lab-a2" anchor="(223,47)" alignment="c"><m>a_2</m></label>
+                            <label at="lab-as" anchor="(486,45)" alignment="c"><m>a_s</m></label>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="Schematic sketch of the cut plane E prime. From the point O at the top, three straight cuts run down to the points a one, a two and a s, spread like a fan. Each cut is crossed by a small arrow, and a curved arrow circles a one. Three parts follow.">
+                              <annotation ref="O" text="The point O, at the top, where all the cuts begin."><annotation ref="lab-O"/></annotation>
+                              <annotation ref="cuts" text="The three cuts, from O to a one, a two and a s, left to right. The text names the points a one, a two, and so on up to a s; only these three are drawn.">
+                                <annotation ref="cut-1" text="The cut from O down to the left, to a one. Its crossing arrow points up and to the left, about halfway along.">
+                                  <annotation ref="A1" text="The point a one, at the lower end of the leftmost cut, inside the curved arrow."><annotation ref="lab-a1"/></annotation>
+                                  <annotation ref="cross-1" text="Small arrow crossing the cut to a one, pointing up and to the left."/>
+                                </annotation>
+                                <annotation ref="cut-2" text="The cut from O steeply down, to a two, the middle one.">
+                                  <annotation ref="A2" text="The point a two, at the lower end of the middle cut."><annotation ref="lab-a2"/></annotation>
+                                  <annotation ref="cross-2" text="Small arrow crossing the cut to a two, pointing left."/>
+                                </annotation>
+                                <annotation ref="cut-s" text="The cut from O down to the right, to a s, the last one.">
+                                  <annotation ref="AS" text="The point a s, at the lower end of the rightmost cut."><annotation ref="lab-as"/></annotation>
+                                  <annotation ref="cross-s" text="Small arrow crossing the cut to a s, pointing down and to the left."/>
+                                </annotation>
+                              </annotation>
+                              <annotation ref="circuit" text="Curved arrow around a one, running counter-clockwise almost a full turn, from above a one round by the left and below, ending in an arrowhead to the right of a one, pointing up."/>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
 

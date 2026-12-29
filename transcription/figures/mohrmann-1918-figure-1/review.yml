@@ -1,0 +1,15 @@
+figure: mohrmann-1918-figure-1
+findings:
+  - kind: missing
+    severity: minor
+    where: "on p3, near (148, 332), between E2 and III"
+    scan_shows: "a short darker thickening of ink lying along p3, looking like a small elongated dot; the same dark blobs also show at the free ends of the lines near E2, so it is probably uneven printing and not a marked point"
+    redraw_shows: "p3 drawn uniformly, with no mark there"
+    confidence: low
+  - kind: missing
+    severity: minor
+    where: "left of E2, near (55, 399)"
+    scan_shows: "a tiny isolated curl of ink, separate from every line (p1 ends at x about 59, t2 at about (73, 411)); probably a speck"
+    redraw_shows: "nothing there"
+    confidence: low
+summary: "Every line, circle, dot and label checks out against the scan, and so do all the incidences the text relies on: the t meet at the centroid, the p form the larger triangle, and each q passes through two vertices, the centroid and one vertex of the p-triangle. The small marks near the centroid and near I are in place, and the annotations are correct and complete. The only differences are two specks of ink that are probably printing flaws."

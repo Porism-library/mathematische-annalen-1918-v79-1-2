@@ -480,8 +480,99 @@
         <!-- Original: Fig. 1, set at the left of the text on page 146 (PDF 150); no caption beyond the label. -->
         <figure xml:id="bohr-1918-fig-1">
             <caption/>
-            <image source="bohr-1918-figure-1" width="40%">
+            <image width="40%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/bohr-1918-figure-1.pdf, which stays beside it. -->
                 <description><p>A closed convex region in the complex plane, bounded by three straight segments and three circular arcs, drawn around the triangle with vertices <m>-1</m>, <m>1+i</m> and <m>1-i</m>. The real axis is drawn through it and marked at <m>-2</m>, <m>-1</m>, <m>0</m>, <m>1</m> and <m>2</m>; the region meets the axis at <m>-2</m> and <m>2</m>. Dashed lines join <m>-1</m> to <m>1+i</m> and to <m>1-i</m>, join <m>1+i</m> to <m>1-i</m>, and run from each vertex perpendicular to the boundary at the ends of the arcs.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="bohr-1918-figure-1-diagram">
+                    <diagram dimensions="(388,283)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,388,283)">
+                        <definition>A=(128.5,140.8)</definition>
+                        <definition>B=(258.5,206.2)</definition>
+                        <definition>C=(258.5,72)</definition>
+                        <definition>O=(192.5,140.8)</definition>
+                        <definition>T1=(95.4,201.4)</definition>
+                        <definition>T2=(232,267.8)</definition>
+                        <definition>R1=(323.5,206.2)</definition>
+                        <definition>R2=(325,72)</definition>
+                        <definition>B2=(233.6,12.1)</definition>
+                        <definition>B1=(93.3,82.5)</definition>
+
+                        <line at="axis" endpoints="((3,140.8),(377,140.8))" thickness="4.5"/>
+
+                        <group at="boundary">
+                          <arc at="arc-left" center="(124,141.5)" radius="66.5" range="(115.5,242.5)" degrees="yes" stroke="black" thickness="5"/>
+                          <line at="side-top" endpoints="(T1,T2)" thickness="5"/>
+                          <arc at="arc-top" center="(259.5,210)" radius="64" range="(0,115.5)" degrees="yes" stroke="black" thickness="5"/>
+                          <line at="side-right" endpoints="((323.5,210),(325,67.5))" thickness="5"/>
+                          <arc at="arc-bottom" center="(262.5,67.5)" radius="62.5" range="(242.5,360)" degrees="yes" stroke="black" thickness="5"/>
+                          <line at="side-bottom" endpoints="(B2,B1)" thickness="5"/>
+                        </group>
+
+                        <group at="triangle">
+                          <line at="tri-AB" endpoints="(A,B)" thickness="3.5" dash="9 6"/>
+                          <line at="tri-AC" endpoints="(A,C)" thickness="3.5" dash="9 6"/>
+                          <line at="tri-BC" endpoints="(B,C)" thickness="3.5" dash="9 6"/>
+                        </group>
+
+                        <group at="normals">
+                          <line at="n-A-top" endpoints="(A,T1)" thickness="3.5" dash="9 6"/>
+                          <line at="n-A-bottom" endpoints="(A,B1)" thickness="3.5" dash="9 6"/>
+                          <line at="n-B-top" endpoints="(B,T2)" thickness="3.5" dash="9 6"/>
+                          <line at="n-B-right" endpoints="(B,R1)" thickness="3.5" dash="9 6"/>
+                          <line at="n-C-right" endpoints="(C,R2)" thickness="3.5" dash="9 6"/>
+                          <line at="n-C-bottom" endpoints="(C,B2)" thickness="3.5" dash="9 6"/>
+                        </group>
+
+                        <point at="A" p="A" size="2.5" fill="black"/>
+                        <point at="O" p="O" size="2.5" fill="black"/>
+                        <point at="B" p="B" size="2.5" fill="black"/>
+                        <point at="C" p="C" size="2.5" fill="black"/>
+
+                        <label at="lab-m2" anchor="(40,124)" alignment="c"><m>-2</m></label>
+                        <label at="lab-A" anchor="(122,122)" alignment="c"><m>-1</m></label>
+                        <label at="lab-O" anchor="(192,123)" alignment="c"><m>0</m></label>
+                        <label at="lab-1" anchor="(268.5,123)" alignment="c"><m>1</m></label>
+                        <label at="lab-2" anchor="(337.5,122.5)" alignment="c"><m>2</m></label>
+                        <label at="lab-B" anchor="(281,219)" alignment="c"><m>1+i</m></label>
+                        <label at="lab-C" anchor="(275,57)" alignment="c"><m>1-i</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The closed region U in the complex plane: all points at distance one from some point of the triangle with vertices minus one, one plus i and one minus i. It is bounded by three straight pieces and three circular arcs. Four parts.">
+                          <annotation ref="axis" text="The real axis, marked minus two, minus one, zero, one and two. The region meets it at minus two and at two.">
+                            <annotation ref="m2" text="Minus two, where the left arc of the boundary crosses the axis."><annotation ref="lab-m2"/></annotation>
+                            <annotation ref="A" text="Minus one, a vertex of the triangle, on the axis."/>
+                            <annotation ref="O" text="Zero, a dot on the axis."><annotation ref="lab-O"/></annotation>
+                            <annotation ref="one" text="One, where the dashed side from one plus i to one minus i crosses the axis."><annotation ref="lab-1"/></annotation>
+                            <annotation ref="two" text="Two, where the straight right side of the boundary crosses the axis."><annotation ref="lab-2"/></annotation>
+                          </annotation>
+                          <annotation ref="triangle" text="The closed triangle, drawn dashed, with vertices minus one, one plus i and one minus i.">
+                            <annotation ref="A" text="Minus one, the left vertex, on the axis."><annotation ref="lab-A"/></annotation>
+                            <annotation ref="B" text="One plus i, the upper vertex."><annotation ref="lab-B"/></annotation>
+                            <annotation ref="C" text="One minus i, the lower vertex."><annotation ref="lab-C"/></annotation>
+                            <annotation ref="tri-AB" text="Dashed side from minus one to one plus i."/>
+                            <annotation ref="tri-BC" text="Dashed vertical side from one plus i to one minus i, through one on the axis."/>
+                            <annotation ref="tri-AC" text="Dashed side from minus one to one minus i."/>
+                          </annotation>
+                          <annotation ref="boundary" text="The boundary of the region U: three straight pieces, each parallel to a side of the triangle at distance one, joined by three circular arcs of radius one about the vertices.">
+                            <annotation ref="arc-left" text="Arc about minus one, on the left, crossing the axis at minus two."/>
+                            <annotation ref="side-top" text="Straight piece parallel to the side from minus one to one plus i, above it."/>
+                            <annotation ref="arc-top" text="Arc about one plus i, at the upper right."/>
+                            <annotation ref="side-right" text="Straight vertical piece through two, parallel to the side from one plus i to one minus i."/>
+                            <annotation ref="arc-bottom" text="Arc about one minus i, at the lower right."/>
+                            <annotation ref="side-bottom" text="Straight piece parallel to the side from minus one to one minus i, below it."/>
+                          </annotation>
+                          <annotation ref="normals" text="Six dashed radii, from each vertex of the triangle to the two ends of its arc, perpendicular to the straight pieces there.">
+                            <annotation ref="n-A-top" text="From minus one up to the upper end of the left arc."/>
+                            <annotation ref="n-A-bottom" text="From minus one down to the lower end of the left arc."/>
+                            <annotation ref="n-B-top" text="From one plus i up to the left end of the upper arc."/>
+                            <annotation ref="n-B-right" text="From one plus i horizontally to the top of the right side."/>
+                            <annotation ref="n-C-right" text="From one minus i horizontally to the bottom of the right side."/>
+                            <annotation ref="n-C-bottom" text="From one minus i down to the right end of the bottom straight piece."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
     </section>

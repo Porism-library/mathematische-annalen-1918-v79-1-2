@@ -606,8 +606,112 @@
         <!-- Original: an uncaptioned diagram, set in type and rules, page 169. Cropped from the scan (redrawing is a later job). -->
         <figure xml:id="hausdorff-1918-fig-intervals">
             <caption/>
-            <image source="hausdorff-1918-figure-1" width="70%">
+            <image width="70%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/hausdorff-1918-figure-1.pdf, which stays beside it. -->
                 <description><p>A horizontal segment from <m>0</m> at the left to <m>\xi_0</m> at the right. Two braces above it mark the left and the right closed interval, each labelled <m>\xi_1</m>; the open middle piece between them is labelled <m>\beta\left(\frac{1}{2}\right)</m> above. Under each of the two intervals of length <m>\xi_1</m>, three braces mark a left part <m>\xi_2</m>, a middle gap, labelled <m>\beta\left(\frac{1}{4}\right)</m> in the left interval and <m>\beta\left(\frac{3}{4}\right)</m> in the right, and a right part <m>\xi_2</m>; short strokes above the parts of length <m>\xi_2</m> mark the next, smaller intervals.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="hausdorff-1918-figure-1-diagram">
+                    <diagram dimensions="(1092,192)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1092,192)">
+                        <!-- over-braces of the two intervals of length xi_1, at height 111 -->
+                        <path at="brace-left" start="(56,105)" stroke="black" thickness="5">
+                          <cubic-bezier controls="((56,109),(60,111),(68,111))"/>
+                          <lineto point="(237,111)"/>
+                          <cubic-bezier controls="((245,111),(249,112),(249,116))"/>
+                          <cubic-bezier controls="((249,112),(253,111),(261,111))"/>
+                          <lineto point="(442,111)"/>
+                          <cubic-bezier controls="((450,111),(454,109),(454,105))"/>
+                        </path>
+                        <path at="brace-right" start="(598,105)" stroke="black" thickness="5">
+                          <cubic-bezier controls="((598,109),(602,111),(610,111))"/>
+                          <lineto point="(783,111)"/>
+                          <cubic-bezier controls="((791,111),(795,112),(795,116))"/>
+                          <cubic-bezier controls="((795,112),(799,111),(807,111))"/>
+                          <lineto point="(986,111)"/>
+                          <cubic-bezier controls="((994,111),(998,109),(998,105))"/>
+                        </path>
+                        <!-- under-braces of the four intervals of length xi_2, at height 81 -->
+                        <path at="brace-1" start="(57,86)" stroke="black" thickness="5">
+                          <cubic-bezier controls="((57,83),(60,81),(67,81))"/>
+                          <lineto point="(111,81)"/>
+                          <cubic-bezier controls="((117,81),(120,80),(120,76))"/>
+                          <cubic-bezier controls="((120,80),(123,81),(129,81))"/>
+                          <lineto point="(174,81)"/>
+                          <cubic-bezier controls="((181,81),(184,83),(184,86))"/>
+                        </path>
+                        <path at="brace-2" start="(327,86)" stroke="black" thickness="5">
+                          <cubic-bezier controls="((327,83),(330,81),(337,81))"/>
+                          <lineto point="(382,81)"/>
+                          <cubic-bezier controls="((388,81),(391,80),(391,76))"/>
+                          <cubic-bezier controls="((391,80),(394,81),(400,81))"/>
+                          <lineto point="(443,81)"/>
+                          <cubic-bezier controls="((450,81),(453,83),(453,86))"/>
+                        </path>
+                        <path at="brace-3" start="(598,86)" stroke="black" thickness="5">
+                          <cubic-bezier controls="((598,83),(601,81),(608,81))"/>
+                          <lineto point="(651,81)"/>
+                          <cubic-bezier controls="((657,81),(660,80),(660,76))"/>
+                          <cubic-bezier controls="((660,80),(663,81),(669,81))"/>
+                          <lineto point="(719,81)"/>
+                          <cubic-bezier controls="((726,81),(729,83),(729,86))"/>
+                        </path>
+                        <path at="brace-4" start="(873,86)" stroke="black" thickness="5">
+                          <cubic-bezier controls="((873,83),(876,81),(883,81))"/>
+                          <lineto point="(926,81)"/>
+                          <cubic-bezier controls="((932,81),(935,80),(935,76))"/>
+                          <cubic-bezier controls="((935,80),(938,81),(944,81))"/>
+                          <lineto point="(988,81)"/>
+                          <cubic-bezier controls="((995,81),(998,83),(998,86))"/>
+                        </path>
+                        <!-- the removed open intervals, drawn as rules at height 96 -->
+                        <line at="beta-half" endpoints="((458,96),(598,96))" thickness="5"/>
+                        <line at="beta-quarter" endpoints="((185,96),(326,96))" thickness="5"/>
+                        <line at="beta-three-quarters" endpoints="((718,96),(871,96))" thickness="5"/>
+                        <line at="beta-eighth-1" endpoints="((93,96),(146,96))" thickness="5"/>
+                        <line at="beta-eighth-3" endpoints="((364,96),(416,96))" thickness="5"/>
+                        <line at="beta-eighth-5" endpoints="((639,96),(688,96))" thickness="5"/>
+                        <line at="beta-eighth-7" endpoints="((910,96),(957,96))" thickness="5"/>
+                        <!-- labels -->
+                        <label at="lab-0" anchor="(31,100)" alignment="c" scale="1.8"><m>0</m></label>
+                        <label at="lab-xi0" anchor="(1037,96)" alignment="c" scale="1.8"><m>\xi_0.</m></label>
+                        <label at="lab-xi1-left" anchor="(252,141)" alignment="c" scale="1.8"><m>\xi_1</m></label>
+                        <label at="lab-xi1-right" anchor="(796,141)" alignment="c" scale="1.8"><m>\xi_1</m></label>
+                        <label at="lab-beta-half" anchor="(528,141)" alignment="c" scale="1.45"><m>\displaystyle\beta\!\left(\frac{1}{2}\right)</m></label>
+                        <label at="lab-beta-quarter" anchor="(272,48)" alignment="c" scale="1.45"><m>\displaystyle\beta\!\left(\frac{1}{4}\right)</m></label>
+                        <label at="lab-beta-three-quarters" anchor="(814,48)" alignment="c" scale="1.45"><m>\displaystyle\beta\!\left(\frac{3}{4}\right)</m></label>
+                        <label at="lab-xi2-1" anchor="(122,50)" alignment="c" scale="1.8"><m>\xi_2</m></label>
+                        <label at="lab-xi2-2" anchor="(393,50)" alignment="c" scale="1.8"><m>\xi_2</m></label>
+                        <label at="lab-xi2-3" anchor="(664,50)" alignment="c" scale="1.8"><m>\xi_2</m></label>
+                        <label at="lab-xi2-4" anchor="(937,50)" alignment="c" scale="1.8"><m>\xi_2</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Das Intervall von 0 bis xi null, aus Strichen und Klammern gesetzt: in der Mitte das getilgte Intervall beta von ein halb, links und rechts je ein Intervall der Länge xi eins, jedes wieder geteilt. Vier Teile.">
+                          <annotation ref="ends" text="Die Enden des Grundintervalls: links 0, rechts xi null. Das Intervall selbst ist nicht als ein Strich gezeichnet, nur seine Teile.">
+                            <annotation ref="lab-0"/>
+                            <annotation ref="lab-xi0"/>
+                          </annotation>
+                          <annotation ref="beta-half" text="Der Strich beta von ein halb, das mittlere offene Intervall der Länge xi null minus zwei xi eins, als erstes getilgt. Er liegt zwischen den beiden Klammern xi eins.">
+                            <annotation ref="lab-beta-half"/>
+                          </annotation>
+                          <annotation ref="left-interval" text="Das linke abgeschlossene Intervall der Länge xi eins, von 0 bis zum Anfang von beta von ein halb.">
+                            <annotation ref="brace-left" text="Klammer xi eins über dem linken Intervall."><annotation ref="lab-xi1-left"/></annotation>
+                            <annotation ref="brace-1" text="Klammer xi zwei unter dem linken Teil des linken Intervalls, beginnend bei 0."><annotation ref="lab-xi2-1"/></annotation>
+                            <annotation ref="beta-eighth-1" text="Kurzer Strich in der Mitte des ersten Teils xi zwei: dessen mittleres Intervall, im Text beta von ein achtel genannt, in der Figur unbeschriftet."/>
+                            <annotation ref="beta-quarter" text="Der Strich beta von ein viertel, das mittlere offene Intervall des linken Intervalls, der Länge xi eins minus zwei xi zwei. Ohne Klammer darunter."><annotation ref="lab-beta-quarter"/></annotation>
+                            <annotation ref="brace-2" text="Klammer xi zwei unter dem rechten Teil des linken Intervalls, endend am Anfang von beta von ein halb."><annotation ref="lab-xi2-2"/></annotation>
+                            <annotation ref="beta-eighth-3" text="Kurzer Strich in der Mitte des zweiten Teils xi zwei, im Text beta von drei achtel, unbeschriftet."/>
+                          </annotation>
+                          <annotation ref="right-interval" text="Das rechte abgeschlossene Intervall der Länge xi eins, vom Ende von beta von ein halb bis xi null.">
+                            <annotation ref="brace-right" text="Klammer xi eins über dem rechten Intervall."><annotation ref="lab-xi1-right"/></annotation>
+                            <annotation ref="brace-3" text="Klammer xi zwei unter dem linken Teil des rechten Intervalls, beginnend am Ende von beta von ein halb."><annotation ref="lab-xi2-3"/></annotation>
+                            <annotation ref="beta-eighth-5" text="Kurzer Strich in der Mitte des dritten Teils xi zwei, im Text beta von fünf achtel, unbeschriftet."/>
+                            <annotation ref="beta-three-quarters" text="Der Strich beta von drei viertel, das mittlere offene Intervall des rechten Intervalls, der Länge xi eins minus zwei xi zwei. Ohne Klammer darunter."><annotation ref="lab-beta-three-quarters"/></annotation>
+                            <annotation ref="brace-4" text="Klammer xi zwei unter dem rechten Teil des rechten Intervalls, endend bei xi null."><annotation ref="lab-xi2-4"/></annotation>
+                            <annotation ref="beta-eighth-7" text="Kurzer Strich in der Mitte des vierten Teils xi zwei, im Text beta von sieben achtel, unbeschriftet."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
