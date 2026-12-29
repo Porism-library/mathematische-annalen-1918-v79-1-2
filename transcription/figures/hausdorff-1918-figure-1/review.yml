@@ -1,0 +1,15 @@
+figure: hausdorff-1918-figure-1
+findings:
+  - kind: place
+    severity: minor
+    where: "left end of the rule beta(3/4), at y = 96, near x = 718-729"
+    scan_shows: "The beta(3/4) rule begins at about x = 728, just right of where the xi_2 under-brace brace-3 ends (about x = 726). It sits in the gap between the two xi_2 braces, as beta(1/4) does on the left (brace-1 ends at about 181, rule starts at about 187)."
+    redraw_shows: "The rule starts at x = 718, about 10 units (two line widths) further left, so it reaches back over the right end of brace-3 (which ends at 729). The two halves are no longer drawn alike. The right end (871 against about 866 in the scan) is within tolerance."
+    confidence: high
+  - kind: annotation
+    severity: minor
+    where: "top-level figure annotation"
+    scan_shows: "n/a (wording)"
+    redraw_shows: "The opening text ends with the bare fragment 'Vier Teile.' and does not say what the four parts are (the four xi_2 intervals). A listener hears it without context. Something like 'zusammen vier Teile der Länge xi zwei' would be clearer."
+    confidence: medium
+summary: "The redraw is faithful: all braces, rules, short strokes and labels are present and in place, and the annotation tree matches the text. The only issues are that the beta(3/4) rule starts about 10 units too far left, overlapping the end of its xi_2 brace, and a vague 'Vier Teile.' in the top annotation."

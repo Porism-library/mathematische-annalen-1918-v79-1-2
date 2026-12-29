@@ -1,0 +1,102 @@
+# The figures of this book: redrawn in PreFigure, or still the scan's crop.
+# Written by porism-worker's figures job; the catalog reads it.  A figure is settled
+# when it is redrawn, or after 2 jobs without a redraw that passed its review.
+count: 4
+settled: 4
+figures:
+  bohr-1918-figure-1:
+    entry: bohr-1918
+    original: Fig. 1, set at the left of the text on page 146 (PDF 150); no caption beyond the label.
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.94
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.953
+      redraw_ink_matched: 0.996
+      renderer: rsvg-convert
+    note: The redraw is faithful. It has all six boundary pieces, the axis, the dashed triangle, the six dashed radii, the dots at -1, 0, 1+i and 1-i, and the seven labels, all where the scan has them and with the same crossings. The only issues are a slightly shifted end of one radius and annotation refs that point to no element.
+  hausdorff-1918-figure-1:
+    entry: hausdorff-1918
+    original: an uncaptioned diagram, set in type and rules, page 169. Cropped from the scan (redrawing is a later job).
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.98
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.85
+      redraw_ink_matched: 0.958
+      renderer: rsvg-convert
+    note: "The redraw is faithful: all braces, rules, short strokes and labels are present and in place, and the annotation tree matches the text. The only issues are that the beta(3/4) rule starts about 10 units too far left, overlapping the end of its xi_2 brace, and a vague 'Vier Teile.' in the top annotation."
+  konig-1918-figure-1:
+    entry: konig-1918
+    original: uncaptioned figure, set at the right of the following paragraph.
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.58
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.896
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: Faithful. The three cuts from O, their ends at a_1, a_2, a_s, all three crossing arrows (positions, directions, and arrowhead ends checked by zoom to within about a unit), and the counter-clockwise circuit around a_1 (start near (80,110), bottom near y=26, arrowhead near (116,85) pointing up) all match the scan. The labels and annotations agree with the text. The small speck near (95,123) in the scan is dirt and is correctly left out.
+  mohrmann-1918-figure-1:
+    entry: mohrmann-1918
+    original: uncaptioned figure at the top of page 187, cited as "Fig. S. 187", "unsere Figur", "(s. Fig.)".
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 4.39
+    review:
+      findings: 2
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: missing
+          where: inside k, below the centre C, on both sides of t1 (near x = 255..285, y = 258..280 left; mirrored on the right)
+          what: 'scan shows: Four strokes leave C on each side going toward the lower vertex: the q1 arc (almost level), then another stroke at about 20-25 degrees below horizontal (at x = 255 it is near y = 263), then t3/t2 (about 30 degrees), then the steep q2/q3 arc. The same thing appears on the right side of t1. In the overlay these strokes show red. redraw shows: Only three strokes on each side (q1 arc, t, q'
+        - job: 1
+          round: 1
+          kind: missing
+          where: angle mark at the centre, between t1 and t3, about x = 298..330, y = 290..312
+          what: 'scan shows: A dark shaded or hatched wedge close to C, between t1 and t3, inside the arc that has the arrowhead near G3, plus several short hatch strokes between the q3 lens arc and side I II (about x = 310..330, y = 320..345). redraw shows: Only the open arc mark-A, radius 41.5, with its arrowhead. No shaded wedge and no short hatch strokes.'
+        - job: 1
+          round: 1
+          kind: annotation
+          where: annotation refs G1, G2, G3, transversals, parallels, circles, marks
+          what: 'scan shows: n/a (source check) redraw shows: diagram.xml defines no element with at="G1"/"G2"/"G3" (no point is drawn there) and no <group> with at="transversals", "parallels", "circles" or "marks". The ./fig annotations walk lists them, but in PreFigure these annotations point at nothing. The tangent points and the four groups may be dropped, or the build may fail. The fix is to define the G poin'
+    match:
+      scan_ink_matched: 0.955
+      redraw_ink_matched: 0.998
+      renderer: rsvg-convert
+    note: 'Every line, circle, dot and label checks out against the scan, and so do all the incidences the text relies on: the t meet at the centroid, the p form the larger triangle, and each q passes through two vertices, the centroid and one vertex of the p-triangle. The small marks near the centroid and near I are in place, and the annotations are correct and complete. The only differences are two specks of ink that are probably printing flaws.'

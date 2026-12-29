@@ -255,10 +255,164 @@
                 <!-- Original: uncaptioned figure at the top of page 187, cited as "Fig. S. 187", "unsere Figur", "(s. Fig.)". -->
                 <figure xml:id="mohrmann-1918-fig-1">
                     <caption/>
-                    <image source="mohrmann-1918-figure-1" width="45%">
+                    <image width="45%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/mohrmann-1918-figure-1.pdf, which stays beside it. -->
                         <description>
                             <p>An equilateral triangle with vertices labelled I (top), II (lower right) and III (lower left). A small circle <m>k</m>, drawn heavier, is inscribed in the triangle and touches its sides at <m>G_1</m> (bottom side), <m>G_2</m> (left side) and <m>G_3</m> (right side). The three lines <m>t_1, t_2, t_3</m> run from the vertices through the centre. Through each vertex a line parallel to the opposite side is drawn (<m>p_1</m> at the top, <m>p_2</m> and <m>p_3</m> below); these three lines form a larger triangle. Three circles <m>q_1, q_2, q_3</m> each pass through two vertices of the small triangle and the centre, and through one vertex of the larger triangle. Short arcs and rays near the centre mark angles.</p>
                         </description>
+                        <prefigure xmlns="https://prefigure.org" label="mohrmann-1918-figure-1-diagram">
+                            <diagram dimensions="(550,483)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,550,483)">
+                                <!-- equilateral triangle I II III, centroid C -->
+                                <definition>C=(297.5,282.6)</definition>
+                                <definition>I=(297.5,386.8)</definition>
+                                <definition>III=(207.2,230.5)</definition>
+                                <definition>II=(387.8,230.5)</definition>
+                                <!-- vertices of the triangle of the parallels p -->
+                                <definition>E1=(297.5,74.2)</definition>
+                                <definition>E2=(116.8,386.8)</definition>
+                                <definition>E3=(478.2,386.8)</definition>
+
+                                <!-- tangent points of k with the sides (no dots in the scan) -->
+                                <definition>G1=(297.5,230.5)</definition>
+                                <definition>G2=(252.4,308.65)</definition>
+                                <definition>G3=(342.6,308.65)</definition>
+
+                                <!-- the parallels p -->
+                                <group at="parallels">
+                                  <line at="p1" endpoints="((58.5,386.8),(522,386.8))" thickness="1.8"/>
+                                  <line at="p2" endpoints="((504.9,433),(270.5,27.5))" thickness="1.8"/>
+                                  <line at="p3" endpoints="((91.8,430),(319.6,36))" thickness="1.8"/>
+                                </group>
+
+                                <!-- the transversals t -->
+                                <group at="transversals">
+                                  <line at="t1" endpoints="((297.5,438),(297.5,35))" thickness="1.8"/>
+                                  <line at="t2" endpoints="((73,412),(450,194.6))" thickness="1.8"/>
+                                  <line at="t3" endpoints="((151,198.6),(520,410.9))" thickness="1.8"/>
+                                </group>
+
+                                <!-- the circles q -->
+                                <group at="circles">
+                                  <circle at="q1" center="(297.5,178.4)" radius="104.2" stroke="black" thickness="1.8"/>
+                                  <circle at="q2" center="(207.2,334.7)" radius="104.2" stroke="black" thickness="1.8"/>
+                                  <circle at="q3" center="(387.8,334.7)" radius="104.2" stroke="black" thickness="1.8"/>
+                                </group>
+
+                                <!-- the coordinate triangle and its incircle -->
+                                <polygon at="triangle" points="(I,II,III)" closed="yes" stroke="black" thickness="2.6"/>
+                                <circle at="k" center="C" radius="52.1" stroke="black" thickness="3.6"/>
+
+                                <!-- small marks near the centre and near I -->
+                                <group at="marks">
+                                  <line at="mark-L" endpoints="(E3,(327,344.8))" thickness="1"/>
+                                  <line at="mark-B1" endpoints="((341,311.5),(258.8,342.2))" thickness="1.8" arrows="1"/>
+                                  <line at="mark-B2" endpoints="((281.2,352.5),(277.2,360))" thickness="1.8" arrows="1"/>
+                                  <line at="mark-B3" endpoints="((315.8,349),(319.4,354.4))" thickness="1.8" arrows="1"/>
+                                  <arc at="mark-A" center="C" radius="41.5" range="(100,31)" degrees="yes" stroke="black" thickness="2" arrows="1"/>
+                                  <!-- shaded wedge at C: from t3 round to the q3 arc, radius about 31 -->
+                                  <path at="mark-W" start="C" stroke="black" fill="#555555" thickness="1">
+                                    <lineto point="(324.3,298.1)"/>
+                                    <lineto point="(320.3,304.7)"/>
+                                    <lineto point="(314.9,308.9)"/>
+                                    <lineto point="(308.6,311.5)"/>
+                                    <lineto point="(301.5,313.3)"/>
+                                    <lineto point="(294.5,313.4)"/>
+                                    <lineto point="(287.4,311.8)"/>
+                                    <lineto point="(289.4,302.4)"/>
+                                    <lineto point="(292.8,292.5)"/>
+                                    <lineto point="C"/>
+                                  </path>
+                                  <!-- short hatch strokes between the q2 arc and side I II -->
+                                  <group at="mark-H">
+                                    <line at="mark-H1" endpoints="((315.5,326.5),(326.5,320.5))" thickness="2.5"/>
+                                    <line at="mark-H2" endpoints="((311.5,342.5),(322.5,342.5))" thickness="2"/>
+                                    <line at="mark-H3" endpoints="((310.5,350),(318.5,350))" thickness="2"/>
+                                  </group>
+                                  <!-- faint strokes from C to k between q1 and t3 / t2 -->
+                                  <group at="mark-S">
+                                    <line at="mark-S1" endpoints="(C,(249.4,262.5))" thickness="1.2"/>
+                                    <line at="mark-S2" endpoints="(C,(345.6,262.5))" thickness="1.2"/>
+                                  </group>
+                                  <!-- short oblique tick above the top of q2 -->
+                                  <line at="mark-T" endpoints="((187.5,450.6),(191.9,440.6))" thickness="3"/>
+                                </group>
+
+                                <!-- dots -->
+                                <point at="I" p="I" size="3" fill="black"/>
+                                <point at="II" p="II" size="3" fill="black"/>
+                                <point at="III" p="III" size="3" fill="black"/>
+                                <point at="C" p="C" size="3" fill="black"/>
+                                <point at="E1" p="E1" size="3" fill="black"/>
+                                <point at="E2" p="E2" size="3" fill="black"/>
+                                <point at="E3" p="E3" size="3" fill="black"/>
+
+                                <!-- labels -->
+                                <label at="lab-I" anchor="(303.5,412.5)" alignment="c"><m>I</m></label>
+                                <label at="lab-II" anchor="(423,219)" alignment="c"><m>II</m></label>
+                                <label at="lab-III" anchor="(166,223)" alignment="c"><m>III</m></label>
+                                <label at="lab-p1" anchor="(390,399)" alignment="c"><m>p_1</m></label>
+                                <label at="lab-p2" anchor="(364,163)" alignment="c"><m>p_2</m></label>
+                                <label at="lab-p3" anchor="(177,303)" alignment="c"><m>p_3</m></label>
+                                <label at="lab-t1" anchor="(304,167)" alignment="c"><m>t_1</m></label>
+                                <label at="lab-t2" anchor="(201,349)" alignment="c"><m>t_2</m></label>
+                                <label at="lab-t3" anchor="(408,330)" alignment="c"><m>t_3</m></label>
+                                <label at="lab-q1" anchor="(403,122)" alignment="c"><m>q_1</m></label>
+                                <label at="lab-q2" anchor="(115,315)" alignment="c"><m>q_2</m></label>
+                                <label at="lab-q3" anchor="(489,283)" alignment="c"><m>q_3</m></label>
+                                <group at="G1"><label at="lab-G1" anchor="(310,216)" alignment="c"><m>G_1</m></label></group>
+                                <group at="G2"><label at="lab-G2" anchor="(232,303)" alignment="c"><m>G_2</m></label></group>
+                                <group at="G3"><label at="lab-G3" anchor="(361,303)" alignment="c"><m>G_3</m></label></group>
+                                <label at="lab-k" anchor="(283,245)" alignment="c"><m>k</m></label>
+                              </coordinates>
+
+                              <annotations>
+                                <annotation ref="figure" text="Das gleichseitige Koordinatendreieck I, II, III mit seinem Inkreis k, den drei Ecktransversalen t durch den Schwerpunkt, den drei Parallelen p zu den Seiten durch die Ecken und den drei Kreisen q. Sechs Teile.">
+                                  <annotation ref="triangle" text="Das Koordinatendreieck mit den Ecken I oben, II rechts unten, III links unten, kräftig gezeichnet.">
+                                    <annotation ref="I" text="Ecke I, oben. Auf t eins, p eins, q zwei und q drei."><annotation ref="lab-I"/></annotation>
+                                    <annotation ref="II" text="Ecke II, rechts unten. Auf t zwei, p zwei, q eins und q drei."><annotation ref="lab-II"/></annotation>
+                                    <annotation ref="III" text="Ecke III, links unten. Auf t drei, p drei, q eins und q zwei."><annotation ref="lab-III"/></annotation>
+                                  </annotation>
+                                  <annotation ref="k" text="Der Inkreis k, kräftig gezeichnet, um den Schwerpunkt. Er berührt die Seiten in G eins, G zwei und G drei.">
+                                    <annotation ref="lab-k"/>
+                                    <annotation ref="G1" text="G eins, Berührungspunkt von k mit der Seite II III, auf t eins."><annotation ref="lab-G1"/></annotation>
+                                    <annotation ref="G2" text="G zwei, Berührungspunkt von k mit der Seite I III, auf t zwei."><annotation ref="lab-G2"/></annotation>
+                                    <annotation ref="G3" text="G drei, Berührungspunkt von k mit der Seite I II, auf t drei."><annotation ref="lab-G3"/></annotation>
+                                  </annotation>
+                                  <annotation ref="transversals" text="Die drei Ecktransversalen t, die sich im Schwerpunkt schneiden.">
+                                    <annotation ref="C" text="Der Schwerpunkt des Dreiecks, Mittelpunkt von k. Durch ihn gehen alle drei Geraden t und alle drei Kreise q."/>
+                                    <annotation ref="t1" text="t eins, senkrecht, von Ecke I durch den Schwerpunkt und G eins zur unteren Ecke des Dreiecks der p."><annotation ref="lab-t1"/></annotation>
+                                    <annotation ref="t2" text="t zwei, von Ecke II durch den Schwerpunkt und G zwei zur linken oberen Ecke des Dreiecks der p."><annotation ref="lab-t2"/></annotation>
+                                    <annotation ref="t3" text="t drei, von Ecke III durch den Schwerpunkt und G drei zur rechten oberen Ecke des Dreiecks der p."><annotation ref="lab-t3"/></annotation>
+                                  </annotation>
+                                  <annotation ref="parallels" text="Die drei Parallelen p zu den Seiten durch die Ecken; sie bilden ein größeres Dreieck.">
+                                    <annotation ref="p1" text="p eins, waagerecht durch Ecke I, parallel zur Seite II III."><annotation ref="lab-p1"/></annotation>
+                                    <annotation ref="p2" text="p zwei, durch Ecke II, parallel zur Seite I III."><annotation ref="lab-p2"/></annotation>
+                                    <annotation ref="p3" text="p drei, durch Ecke III, parallel zur Seite I II."><annotation ref="lab-p3"/></annotation>
+                                    <annotation ref="E1" text="Untere Ecke des Dreiecks der p, wo p zwei und p drei sich schneiden; auf t eins und q eins."/>
+                                    <annotation ref="E2" text="Linke obere Ecke des Dreiecks der p, wo p eins und p drei sich schneiden; auf t zwei und q zwei."/>
+                                    <annotation ref="E3" text="Rechte obere Ecke des Dreiecks der p, wo p eins und p zwei sich schneiden; auf t drei und q drei."/>
+                                  </annotation>
+                                  <annotation ref="circles" text="Die drei Kreise q, jeder durch zwei Ecken und den Schwerpunkt und durch eine Ecke des Dreiecks der p.">
+                                    <annotation ref="q1" text="q eins, unten, durch III, II, den Schwerpunkt und die untere Ecke des Dreiecks der p."><annotation ref="lab-q1"/></annotation>
+                                    <annotation ref="q2" text="q zwei, links oben, durch I, III, den Schwerpunkt und die linke obere Ecke des Dreiecks der p."><annotation ref="lab-q2"/></annotation>
+                                    <annotation ref="q3" text="q drei, rechts oben, durch I, II, den Schwerpunkt und die rechte obere Ecke des Dreiecks der p."><annotation ref="lab-q3"/></annotation>
+                                  </annotation>
+                                  <annotation ref="marks" text="Kleine Zeichen, meist um den Schwerpunkt und im oberen Teil des Dreiecks, im Text nicht erwähnt.">
+                                    <annotation ref="mark-A" text="Ein kurzer Bogen um den Schwerpunkt, von knapp links von t eins bis t drei, mit Pfeilspitze an t drei."/>
+                                    <annotation ref="mark-W" text="Ein dunkel schraffierter Winkel am Schwerpunkt, innerhalb dieses Bogens, zwischen t drei und dem Bogen von q drei."/>
+                                    <annotation ref="mark-H" text="Kurze Schraffurstriche zwischen dem Bogen von q zwei und der Seite I II, nahe I."/>
+                                    <annotation ref="mark-S" text="Zwei dünne Striche vom Schwerpunkt bis k, unter q eins: einer links zwischen q eins und t drei, einer rechts zwischen q eins und t zwei."/>
+                                    <annotation ref="mark-T" text="Ein kurzer schräger Strich über dem Scheitel von q zwei."/>
+                                    <annotation ref="mark-B1" text="Eine Strecke von der Seite I II quer durch k über die Seite I III hinaus, mit Pfeilspitze links außen."/>
+                                    <annotation ref="mark-B2" text="Eine kurze Pfeilspitze links außen an der Seite I III, nahe I."/>
+                                    <annotation ref="mark-B3" text="Eine kurze Pfeilspitze rechts außen an der Seite I II, nahe I."/>
+                                    <annotation ref="mark-L" text="Eine dünne Strecke von der rechten oberen Ecke des Dreiecks der p bis knapp über die Seite I II."/>
+                                  </annotation>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
 
