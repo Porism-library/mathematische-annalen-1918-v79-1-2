@@ -1,4 +1,4 @@
-# Mathematische Annalen
+# Mathematische Annalen, Band 79, Heft 1 und 2
 
 1918
 
