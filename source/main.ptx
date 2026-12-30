@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Transcribed from: Mathematische Annalen, Leipzig, B. G. Teubner, 1918. -->
+<!-- Transcribed from: Mathematische Annalen, Volume 79, Numbers 1 and 2, Leipzig, B. G. Teubner, 1918. -->
 <!-- Catalog record: books/mathematische-annalen-1918-v79-1-2.yml.  Scan: internet-archive sim_mathematische-annalen_1918_79_1-2. -->
 <!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
 <pretext xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -12,7 +12,7 @@
     </docinfo>
 
     <book xml:id="book-mathematische-annalen-1918-v79-1-2">
-        <title>Mathematische Annalen</title>
+        <title>Mathematische Annalen, Volume 79, Numbers 1 and 2</title>
 
         <frontmatter>
             <!-- The authors and the colophon's text, kept up to date by the catalog. -->
