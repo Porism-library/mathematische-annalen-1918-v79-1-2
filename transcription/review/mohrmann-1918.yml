@@ -37,7 +37,8 @@ decisions:
     where: "Satz 7, first line of printed page 196"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: "festen Gerade<!-- CORRECTED 2 -->"
     corrected: "festen Geraden<!-- CORRECTED 2 -->"
