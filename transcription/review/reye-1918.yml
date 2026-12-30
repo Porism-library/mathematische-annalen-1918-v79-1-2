@@ -23,7 +23,8 @@ decisions:
     where: "paragraph \"Als Durchmesser ...\": \"enthält die ∞³ Strahlen\""
     reviewers: [claude]
     severity: meaning
-    verdict: question
+    verdict: fixed
+    settled: "Our misreading: the full-size photograph shows ∞², which is now in the text. The reader's note is taken out."
     source: page
     printed: 'enthält die <m>\infty^3</m><!-- CORRECTED 1 --> Strahlen'
     corrected: 'enthält die <m>\infty^2</m><!-- CORRECTED 1 --> Strahlen'
@@ -44,7 +45,8 @@ decisions:
     where: "first line: \"um eine der ∞³ Symmetrieachsen u\""
     reviewers: [claude]
     severity: meaning
-    verdict: question
+    verdict: fixed
+    settled: "Our misreading: the full-size photograph shows ∞², which is now in the text. The reader's note is taken out."
     source: page
     printed: 'eine der <m>\infty^3</m><!-- CORRECTED 2 --> Symmetrieachsen'
     corrected: 'eine der <m>\infty^2</m><!-- CORRECTED 2 --> Symmetrieachsen'
