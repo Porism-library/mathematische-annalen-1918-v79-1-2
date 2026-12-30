@@ -83,9 +83,8 @@ The one reference to a part, "Im IV. Abschnitt" (PDF 194), is an xref with text 
 
 ## Looks wrong in the original (kept as printed)
 
-- PDF 186, display (3), third line: printed **D₂′ = V/U = 1/D₃**; should be D₃′. Checked at 800 dpi:
-  its subscript has the same shape as the 2 of the line above and differs from the 3 of D₃′ in (4).
-  Comment in the file.
+- PDF 186, display (3), third line: D₃′ = V/U = 1/D₃. First read as D₂′; corrected 2026-12-30
+  from the full-size photograph. The original is right.
 - PDF 188, footnote: "**Vg.** Study" for "Vgl.". Comment.
 - PDF 200, Satz 7: "zu drei festen **Gerade** g₁, g₂, g₃ gehörigen Geraden g" for "Geraden". Comment.
 - PDF 201, table row (IV): **+i** in all four places; by (16) the values are ∓i, ∓i, ±i, ±i. The
