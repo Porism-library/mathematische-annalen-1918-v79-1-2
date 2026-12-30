@@ -1830,7 +1830,7 @@
                 <md>
                     <mrow>+ \alpha_{j'}'\left[\frac{1}{\tau^{\breve{\alpha}_{j'}'}}\,\overset{\breve{a}'}{\breve{\mathfrak{E}}}{}_{j'}^{(1)}\bigl(\overset{a'}{x}_\tau, \mathfrak{a}_{j'}'\bigr)\right]_{\tau^{-1}} \cdot \mathfrak{E}_i^{(1)}(z, \mathfrak{a}_{j'}')</mrow>
                 </md>
-                und es folgt für <m>s = 0, 1, 2 \cdots</m><fn xml:id="konig-1918-corrected-26">The original prints <m>\breve{\mathfrak{E}}_{j'}</m> without a superscript in (58), second line, an apparent misprint. Compare (56).</fn>
+                und es folgt für <m>s = 0, 1, 2 \cdots</m><fn xml:id="konig-1918-corrected-26">The original prints <m>\breve{\mathfrak{E}}_{j'}</m> without a superscript in (58), second line, an apparent misprint: <m>(2)</m> is missing. Compare (56).</fn>
                 <md>
                     <mrow xml:id="konig-1918-eq-58">\tag{58} \genfrac{[}{]}{0pt}{}{-\alpha_{j'}'}{1, s+1}\underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(2+s)}}(z, \mathfrak{a}_{j'}') = \left[\frac{d}{dz}\,\frac{1}{\tau^{\breve{\alpha}_{j'}'}}\,\underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\overset{\breve{a}',-}{\breve{E}}{}_{j'i}^{(1)}}\bigl(\overset{a'}{x}_\tau, z\bigr)\right]_{\tau^s}</mrow>
                     <mrow>- \sum_{(\mathfrak{N})}\left[\frac{1}{\tau^{\breve{\alpha}_{j'}'}}\,\underset{\breve{\mathfrak{M}},\breve{\mathfrak{N}}}{\overset{\breve{a}'}{\breve{\mathfrak{E}}}{}_{j'}^{(2)}}\bigl(\overset{a'}{x}_\tau, \mathfrak{n}_\nu\bigr)\right]_{\tau^s} \cdot \underset{\mathfrak{N}}{\varphi_i^{(\mathfrak{n})}}(z) + \sum_{(\breve{\mathfrak{N}})}\left[\frac{1}{\tau^{\breve{\alpha}_{j'}'}}\,\underset{\breve{\mathfrak{N}}}{\overset{\breve{a}'}{\breve{\varphi}}{}_{j'}^{(\breve{\mathfrak{n}})}}\bigl(\overset{a'}{x}_\tau\bigr)\right]_{\tau^s} \cdot \underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_i^{(2)}}(z, \breve{\mathfrak{n}}_{\breve{\nu}})</mrow>
@@ -1999,7 +1999,7 @@
             </p>
 
             <p>
-                <m>4^{(0)}</m>. Sei <m>\mathfrak{a}_{j'}'</m> zunächst ebenfalls wieder eine von den Stellen <m>\mathfrak{a}_j^{(0)}</m>; dann folgt <xref ref="konig-1918-eq-46"/><fn xml:id="konig-1918-corrected-31">The original prints <m>\breve{F}_{kj'}</m> without a superscript in (62), an apparent misprint. It is (46) for <m>h = 1</m>.</fn>
+                <m>4^{(0)}</m>. Sei <m>\mathfrak{a}_{j'}'</m> zunächst ebenfalls wieder eine von den Stellen <m>\mathfrak{a}_j^{(0)}</m>; dann folgt <xref ref="konig-1918-eq-46"/><fn xml:id="konig-1918-corrected-31">The original prints <m>\breve{F}_{kj'}</m> without a superscript in (62), an apparent misprint: <m>(2)</m> is missing. It is (46) for <m>h = 1</m>.</fn>
                 <md>
                     <mrow xml:id="konig-1918-eq-62">\tag{62} \frac{1}{t^{\alpha_{j'}'}}\,\frac{d\overset{-,a'}{\breve{F}}_{kj'}^{(2)}\bigl(x_\tau, \overset{a'}{z}_t\bigr)}{d\tau} = \frac{1}{t}\left\{\genfrac{[}{]}{0pt}{}{\alpha_{j'}'}{1, 0}\frac{d\breve{\mathfrak{F}}_k^{(1)}(x_\tau, \mathfrak{a}_{j'}')}{d\tau} + \cdots \genfrac{[}{]}{0pt}{}{\alpha_{j'}'}{1, r}\frac{d\breve{\mathfrak{F}}_k^{(r+1)}(x_\tau, \mathfrak{a}_{j'}')}{d\tau}t^r + \cdots\right\}.</mrow>
                 </md>
@@ -2165,7 +2165,7 @@
             <corollary xml:id="konig-1918-thm-rez-I1-star">
                 <title>Reziprozitätstheorem <m>\mathrm{I}_1^*</m></title>
                 <statement>
-                    <p><fn xml:id="konig-1918-corrected-38">The original prints no minus sign after the equals sign in the fourth line, an apparent typo. The three other lines have it.</fn><fn xml:id="konig-1918-corrected-39">The original prints the superscript <m>(s+1)</m> in the third line, an apparent misprint for <m>(r+1)</m>. The right-hand side has <m>t^r</m>.</fn><fn xml:id="konig-1918-corrected-40">The original prints <m>\breve{\psi}_j</m> without a superscript in the second line, an apparent misprint. The first line has it.</fn>
+                    <p><fn xml:id="konig-1918-corrected-38">The original prints no minus sign after the equals sign in the fourth line, an apparent typo. The three other lines have it.</fn><fn xml:id="konig-1918-corrected-39">The original prints the superscript <m>(s+1)</m> in the third line, an apparent misprint for <m>(r+1)</m>. The right-hand side has <m>t^r</m>.</fn><fn xml:id="konig-1918-corrected-40">The original prints <m>\breve{\psi}_j</m> without a superscript in the second line, an apparent misprint: <m>(\mathfrak{m})</m> is missing. The first line has it.</fn>
                         <md>
                             <mrow>\left.\underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_\mu^{(s+1)}}\bigl(\overset{m}{z}_t, \mathfrak{d}_\delta\bigr)\right|_{t^{-1}} = -\left.\frac{d\underset{\mathfrak{M}}{\breve{\psi}_\delta^{(\mathfrak{m})}}\bigl(\overset{d}{x}_\tau\bigr)}{d\tau}\right|_{\tau^s}, \qquad \mathfrak{d} \neq \mathfrak{a}</mrow>
                             <mrow>\left.\underset{\mathfrak{M},\mathfrak{N}}{\mathfrak{E}_\mu^{(s+1)}}\bigl(\overset{m}{z}_t, \mathfrak{a}_j\bigr)\right|_{t^{-1}} = -\left[\tau^{\varepsilon_j} \cdot \frac{1}{\tau^{\breve{\alpha}_j}}\,\frac{d\underset{\mathfrak{M}}{\overset{\breve{a}}{\breve{\psi}}_j^{(\mathfrak{m})}}\bigl(\overset{a}{x}_\tau\bigr)}{d\tau}\right]_{\tau^s}.</mrow>
