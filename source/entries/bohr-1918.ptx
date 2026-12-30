@@ -1047,7 +1047,7 @@
                 <!-- The exponents v_1, v_2, ..., v_m are read as Latin v (round-bottomed, like the v of |v - u| on PDF 146); see notes. -->
                 <mrow>\lambda_n = \log n = v_1 \log p_{n_1} + v_2 \log p_{n_2} + \cdots + v_m \log p_{n_m}</mrow>
             </md>
-            gegeben, wo <m>p_{n_1}^{v_1} \cdot p_{n_2}^{v_2} \cdots p_{n_m}^{v_m}</m> die Zerlegung von <m>n</m> in Primfaktoren<fn xml:id="bohr-1918-corrected-1">The original prints <q>im</q>, an apparent typo.</fn> bedeutet. Die allgemeine Form einer zu einer gegebenen Dirichletschen Reihe <m>\sum a_n e^{-s \log n}</m> äquivalenten Dirichletschen Reihe <m>\sum b_n e^{-s \log n}</m> ist also durch
+            gegeben, wo <m>p_{n_1}^{v_1} \cdot p_{n_2}^{v_2} \cdots p_{n_m}^{v_m}</m> die Zerlegung von <m>n</m> in Primfaktoren<fn xml:id="bohr-1918-corrected-1">The original prints <q>im</q>, an apparent typo for <q>in</q>.</fn> bedeutet. Die allgemeine Form einer zu einer gegebenen Dirichletschen Reihe <m>\sum a_n e^{-s \log n}</m> äquivalenten Dirichletschen Reihe <m>\sum b_n e^{-s \log n}</m> ist also durch
             <md>
                 <mrow>\sum b_n e^{-s \log n} = \sum a_n e^{-i(v_1 \varphi_{n_1} + v_2 \varphi_{n_2} + \cdots + v_m \varphi_{n_m})} \cdot e^{-s \log n}</mrow>
             </md>

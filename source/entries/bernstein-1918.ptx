@@ -205,7 +205,7 @@
                 <mrow>P_{2n}(x) \amp = -x</mrow>
                 <mrow>\amp + 2\sum_{i=1}^{i=n} \frac{(-1)^{i-1} n^{n+i}}{(n+i)(n+i-1) \cdot n!\,(i-1)!} \cdot (x+1)\cdots x\left(x - \frac{1}{n}\right)\cdots\left(x - \frac{i-1}{n}\right).</mrow>
             </md>
-            A cause de la symétrie de <m>|x|</m> nous pouvons nous borner à considérer les valeurs négatives de <m>x</m> et nous remarquons alors que tous les termes sous la somme sont de même signe. Donc, pour reconnaître que <m>|P_{2n}(x)|</m>,<fn xml:id="bernstein-1918-corrected-1">The original prints <m>P_{2n}(x)</m> with only the first of its two bars, an apparent misprint.</fn> croît au delà de toute limite dans tout intervalle, il suffit de constater que le seul terme
+            A cause de la symétrie de <m>|x|</m> nous pouvons nous borner à considérer les valeurs négatives de <m>x</m> et nous remarquons alors que tous les termes sous la somme sont de même signe. Donc, pour reconnaître que <m>|P_{2n}(x)|</m>,<fn xml:id="bernstein-1918-corrected-1">The original prints <m>P_{2n}(x)</m> with only the first of its two bars, an apparent misprint for <m>|P_{2n}(x)|</m>.</fn> croît au delà de toute limite dans tout intervalle, il suffit de constater que le seul terme
             <md>
                 <mrow>I_n(x) = \frac{2n^{2n}(x+1)\cdots x\left(x - \frac{1}{n}\right)\cdots\left(x - \frac{n-1}{n}\right)}{2n(2n-1)\, n!\,(n-1)!}</mrow>
             </md>
@@ -370,7 +370,7 @@
             <md>
                 <mrow>\cos\frac{k\pi}{2^{n+1}},\ \cos\frac{(k+1)\pi}{2^{n+1}},\ \cdots,\ \cos\frac{k+2^n-1}{2^{n+1}}\pi</mrow>
             </md>
-            du segment <m>\left(\cos\frac{k\pi}{2^{n+1}}, \sin\frac{(k-1)\pi}{2^{n+1}}\right)</m> qui, quel que soit <m>k</m>, n'occupe qu'une partie du segment <m>(-1, +1)</m>. Parmi les exemples de fonctions extrapolables nous pourrions indiquer aussi la fonction de Weierstrass<!-- Original: footnote *), page 9 --><fn xml:id="bernstein-1918-fn-weierstrass">Voir le § 7 de mon article <q>Sur la valeur asymptotique de la meilleure approximation des fonctions analytiques</q> (en russe). <pubtitle>Communications de la Soc. Math. de Kharkow</pubtitle>, t. 13.<!-- XREF: outside this book (Communications de la Société Mathématique de Kharkow, t. 13) --></fn> sans dérivée. Mais il sera impossible, en général, de faire tendre vers <m>0</m> la partie du segment où se trouvent tous les nœuds donnés. En effet, si le polynome de Lagrange de degré donné <m>n_k</m> tendait dans ce cas vers un polynome limite, ce serait nécessairement le polynome de Taylor, et la fonction serait analytique (en admettant que les degrés de ces polynomes <m>n_k</m> soient tels<fn xml:id="bernstein-1918-corrected-2">The original prints <q>soint</q>, an apparent typo.</fn> que <m>\frac{n_{k+1}}{n_k}</m> reste borné) ou tout au moins indéfiniment dérivable et développable en série de Taylor, dont la sommation pourrait être faite par groupement de termes.
+            du segment <m>\left(\cos\frac{k\pi}{2^{n+1}}, \sin\frac{(k-1)\pi}{2^{n+1}}\right)</m> qui, quel que soit <m>k</m>, n'occupe qu'une partie du segment <m>(-1, +1)</m>. Parmi les exemples de fonctions extrapolables nous pourrions indiquer aussi la fonction de Weierstrass<!-- Original: footnote *), page 9 --><fn xml:id="bernstein-1918-fn-weierstrass">Voir le § 7 de mon article <q>Sur la valeur asymptotique de la meilleure approximation des fonctions analytiques</q> (en russe). <pubtitle>Communications de la Soc. Math. de Kharkow</pubtitle>, t. 13.<!-- XREF: outside this book (Communications de la Société Mathématique de Kharkow, t. 13) --></fn> sans dérivée. Mais il sera impossible, en général, de faire tendre vers <m>0</m> la partie du segment où se trouvent tous les nœuds donnés. En effet, si le polynome de Lagrange de degré donné <m>n_k</m> tendait dans ce cas vers un polynome limite, ce serait nécessairement le polynome de Taylor, et la fonction serait analytique (en admettant que les degrés de ces polynomes <m>n_k</m> soient tels<fn xml:id="bernstein-1918-corrected-2">The original prints <q>soint</q>, an apparent typo for <q>soient</q>.</fn> que <m>\frac{n_{k+1}}{n_k}</m> reste borné) ou tout au moins indéfiniment dérivable et développable en série de Taylor, dont la sommation pourrait être faite par groupement de termes.
         </p>
     </section>
 
@@ -384,7 +384,7 @@
             <md>
                 <mrow>I = \int_a^b f(x)\, dx</mrow>
             </md>
-            l'intégrale à calculer, où <m>f(x)</m> est une fonction continue, et soit <m>E_n f(x)</m> la meilleure approximation de <m>f(x)</m> au moyen d'un polynome de degré <m>n</m> sur <m>ab</m>. Ecrivons <m>f(x) = P_{2n+1}(x) + [f(x) - P_{2n+1}(x)]</m>, où <m>P_{2n+1}(x)</m><fn xml:id="bernstein-1918-corrected-3">The original prints <q>ou</q>, an apparent typo.</fn> est le polynome d'approximation de degré <m>(2n+1)</m> de <m>f(x)</m>. Ceci posé, pour calculer
+            l'intégrale à calculer, où <m>f(x)</m> est une fonction continue, et soit <m>E_n f(x)</m> la meilleure approximation de <m>f(x)</m> au moyen d'un polynome de degré <m>n</m> sur <m>ab</m>. Ecrivons <m>f(x) = P_{2n+1}(x) + [f(x) - P_{2n+1}(x)]</m>, où <m>P_{2n+1}(x)</m><fn xml:id="bernstein-1918-corrected-3">The original prints <q>ou</q>, an apparent typo for <q>où</q>.</fn> est le polynome d'approximation de degré <m>(2n+1)</m> de <m>f(x)</m>. Ceci posé, pour calculer
             <!-- page 10 (PDF 14) -->
             l'intégrale <m>I</m>, appliquons le procédé de Gauss, en désignant par <m>I_{n+1}</m> la valeur approchée
             <md>
@@ -394,7 +394,7 @@
             <md>
                 <mrow>\sum_{i=0}^{i=n} A_i a_i^k = \frac{b^{k+1} - a^{k+1}}{k+1} \qquad (\text{si } 0 \leqq k \leqq 2n+1).</mrow>
             </md>
-            Donc,<fn xml:id="bernstein-1918-corrected-4">The original prints <m>n+1</m> as the upper limit, an apparent misprint. The sums before and after it end with <m>n</m>.</fn>
+            Donc,<fn xml:id="bernstein-1918-corrected-4">The original prints <m>n+1</m> as the upper limit, an apparent misprint for <m>n</m>. The sums before and after it end with <m>n</m>.</fn>
             <md>
                 <mrow>\sum_{i=0}^{i=n} A_i P_{2n+1}(a_i) = \int_a^b P_{2n+1}(x)\, dx,</mrow>
             </md>
