@@ -108,9 +108,9 @@
                     <mrow xml:id="mohrmann-1918-eq-2" number="yes">U = (g g_1)(g_2 g_3), \quad V = (g g_2)(g_3 g_1), \quad W = (g g_3)(g_1 g_2)</mrow>
                 </md>
                 <!-- page 182 (PDF 186) -->
-                bilden kann:<fn xml:id="mohrmann-1918-reading-1">The original prints <m>D_2' = \frac{V}{U}</m>, perhaps a misprint for <m>D_3' = \frac{V}{U}</m>. The line defines the reciprocal of <m>D_3</m>, <m>D_2'</m> is already defined in the line above, and <xref ref="mohrmann-1918-eq-4"/> uses <m>D_3'</m>. <url href="https://github.com/Porism-library/mathematische-annalen-1918-v79-1-2/issues/18" visual="the question on GitHub">See the question on GitHub</url></fn>
+                bilden kann:
                 <md>
-                    <mrow xml:id="mohrmann-1918-eq-3" number="yes">\left\{ \begin{aligned} D_1 \amp = \frac{V}{W}, \amp D_1' \amp = \frac{W}{V} = \frac{1}{D_1} \\ D_2 \amp = \frac{W}{U}, \amp D_2' \amp = \frac{U}{W} = \frac{1}{D_2} \\ D_3 \amp = \frac{U}{V}, \amp D_2' \amp = \frac{V}{U} = \frac{1}{D_3} \end{aligned} \right.</mrow>
+                    <mrow xml:id="mohrmann-1918-eq-3" number="yes">\left\{ \begin{aligned} D_1 \amp = \frac{V}{W}, \amp D_1' \amp = \frac{W}{V} = \frac{1}{D_1} \\ D_2 \amp = \frac{W}{U}, \amp D_2' \amp = \frac{U}{W} = \frac{1}{D_2} \\ D_3 \amp = \frac{U}{V}, \amp D_3' \amp = \frac{V}{U} = \frac{1}{D_3} \end{aligned} \right.</mrow>
                 </md>
                 nach Graßmann nicht nur unabhängig von der Länge und Richtung der angenommenen Stäbe, sondern auch invariant gegenüber kollinearen (und dualistischen) Transformationen des Raumes. Sie sind zugleich die <em>einfachsten liniengeometrischen (absoluten) Invarianten</em>, wenn man mit Plücker die gerade Linie als Raumelement ansieht.
             </p>

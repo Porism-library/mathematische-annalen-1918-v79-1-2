@@ -4,16 +4,9 @@ decisions:
     where: "display (3), third line"
     reviewers: [claude]
     severity: meaning
-    verdict: question
-    source: page
-    printed: "D_2' \\amp = \\frac{V}{U}"
-    corrected: "D_3' \\amp = \\frac{V}{U}"
-    prints: "$D_2' = \\frac{V}{U}$"
-    means: "$D_3' = \\frac{V}{U}$"
-    reason: "The line defines the reciprocal of $D_3$, $D_2'$ is already defined in the line above, and [[mohrmann-1918-eq-4]] uses $D_3'$."
-    note: "the zoom shows the same subscript 2 as the line above (the 3 of D_3 in the same line looks different); V/U = 1/D_3 and (4) force D_3'. The old 'as printed' comment was removed. Left as printed: a second reviewer does not read the page so (In the 400 dpi photograph the subscript in the third line of (3) is a 3: it has the same rounded, open-bottomed shape as the 3 in D_3 and 1/D_3 on that line, and not the flat-based 2 of D_2' in the line above. The page prints D_3' = V/U = 1/D_3, which is right (D_3' = 1/D_3, and (4) and the text use D_1', D_2', D_3'). The D_2' is a slip in the transcription, not a misprint in the original. The source should read D_3' there, with no corrected-misprint footnote)."
-    reading: 1
-    reader_note: The original prints $D_2' = \frac{V}{U}$, perhaps a misprint for $D_3' = \frac{V}{U}$. The line defines the reciprocal of $D_3$, $D_2'$ is already defined in the line above, and [[mohrmann-1918-eq-4]] uses $D_3'$.
+    verdict: fixed
+    cause: misread
+    note: "The subscript in the third line is a 3, like the 3 of D_3 on that line and unlike the 2 of D_2' above it. Our misreading, not a slip of the original: the note that said so is taken out. Checked again on the full-size photograph, 2026-12-30."
   - pdf_page: 188
     where: "footnote *) to Satz 1 (printed page 184)"
     reviewers: [claude]
